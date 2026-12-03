@@ -1,0 +1,17 @@
+# Structure DFU Cache 2.0 configuration
+# Changes take effect on the next world load or /reload.
+
+# Master switch. When false, Structure DFU Cache bypasses the overlay and uses vanilla resources directly.
+enabled = true
+
+# Maximum worker threads used during cold/incremental cache builds.
+# 0 = auto-adaptive (1..4 workers based on available JVM heap headroom).
+# 1..8 = explicit worker cap.
+maxWorkers = 0
+
+# When true, logs extra fingerprint and build diagnostics at INFO level.
+verboseLogging = false
+
+# When true, sends a single concise cache status notice in chat to joining ops / singleplayer host.
+# Defaults to true; set false for completely silent chat.
+notifyInChat = false
