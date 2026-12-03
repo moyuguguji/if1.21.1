@@ -36,5 +36,8 @@
   "entity.tconstruct.glow_ball": "荧光球",
   "entity.tconstruct.efln_ball": "EFLN",
   "entity.tconstruct.flint_shuriken": "燧石手里剑",
-  "entity.tconstruct.quartz_shuriken": "石英手里剑"
+  "entity.tconstruct.quartz_shuriken": "石英手里剑",
+  "config.jade.plugin_jadeaddons.computercraft.computer_id": "电脑 ID",
+  "jadeaddons.computercraft.computer_id": "电脑 ID：%s",
+  "jade.modName.jadeaddons.computercraft": "CC: Tweaked"
 }

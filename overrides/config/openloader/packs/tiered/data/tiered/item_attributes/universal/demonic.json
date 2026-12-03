@@ -1,0 +1,39 @@
+{
+  "id": "tiered:demonic",
+  "verifiers": [
+    {
+      "tag": "minecraft:swords"
+    },
+    {
+      "tag": "tiered:melee_weapons"
+    }
+  ],
+  "weight": 75,
+  "style": {
+    "color": "dark_purple"
+  },
+  "attributes": [
+    {
+      "type": "combatevolved:crit_chance",
+      "modifier": {
+        "id": "tiered:demonic_crit_chance",
+        "operation": "ADD_VALUE",
+        "amount": 0.05
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "minecraft:generic.attack_damage",
+      "modifier": {
+        "id": "tiered:demonic_generic_attack_damage",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": 0.15
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    }
+  ]
+}

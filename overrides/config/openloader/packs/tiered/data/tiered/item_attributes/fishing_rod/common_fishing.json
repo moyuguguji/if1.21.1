@@ -1,0 +1,28 @@
+{
+  "id": "tiered:common_fishing",
+  "verifiers": [
+    {
+      "tag": "c:tools/fishing_rod"
+    },
+    {
+      "tag": "minecraft:enchantable/fishing"
+    }
+  ],
+  "weight": 450,
+  "style": {
+    "color": "gray"
+  },
+  "attributes": [
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "id": "tiered:common_fishing_generic_durable",
+        "operation": "ADD_VALUE",
+        "amount": 50
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    }
+  ]
+}

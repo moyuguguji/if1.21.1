@@ -3,7 +3,11 @@
     "screenWhitelist": [
       "com.evandev.fieldguide.client.gui.screens.FieldGuideJournalScreen",
       "com.evandev.fieldguide.client.gui.screens.FieldGuideCategoryScreen",
-      "com.evandev.fieldguide.client.gui.screens.FieldGuideEntryScreen"
+      "com.evandev.fieldguide.client.gui.screens.FieldGuideEntryScreen",
+      "net.mehvahdjukaar.supplementaries.client.screens.TextHolderEditScreen",
+      "net.minecraft.client.gui.screens.inventory.BookEditScreen",
+      "net.minecraft.client.gui.screens.inventory.AbstractSignEditScreen",
+      "com.sighs.generalfeedback.client.FeedbackScreen"
     ],
     "enableScreenRecovering": false,
     "recoveredScreens": [
@@ -54,20 +58,13 @@
     "primaryEnglishState": "CJK"
   },
   "advanceSettings": {
-    "enableCharSimulation": false
+    "charSimulationScreens": [],
+    "commandPrefixRegex": "^/"
   },
   "windowsCompatibilitySettings": {
     "enableConversionStatusApi": true,
     "enableCursorPositionTracking": true,
     "enableCompositionFontTweaks": true,
     "enableIngameIME": false
-  },
-  "linuxCompatibilitySettings": {
-    "enableKeyboardPatch": true,
-    "ibusOnArgName": "libpinyin",
-    "ibusOffArgName": "xkb:us::eng",
-    "fcitx5OnArgName": "-o",
-    "fcitx5OffArgName": "-c",
-    "fcitx5OnStateName": "2"
   }
 }

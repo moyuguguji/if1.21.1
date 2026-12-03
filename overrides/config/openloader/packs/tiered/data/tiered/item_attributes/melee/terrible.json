@@ -1,0 +1,47 @@
+{
+  "id": "tiered:terrible",
+  "verifiers": [
+    {
+      "tag": "tiered:melee_weapons"
+    }
+  ],
+  "weight": 60,
+  "style": {
+    "color": "dark_gray"
+  },
+  "attributes": [
+    {
+      "type": "minecraft:generic.attack_damage",
+      "modifier": {
+        "id": "tiered:terrible_generic_attack_damage",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": -0.15
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "cataclysm:additional_critical_damage",
+      "modifier": {
+        "id": "tiered:terrible_additional_critical_damage",
+        "operation": "ADD_VALUE",
+        "amount": -13
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "id": "tiered:terrible_generic_durable",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": -0.15
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    }
+  ]
+}

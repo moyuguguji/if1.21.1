@@ -1,0 +1,25 @@
+{
+  "id": "tiered:common_multi_tool",
+  "verifiers": [
+    {
+      "tag": "tiered:multi_tool"
+    }
+  ],
+  "weight": 300,
+  "style": {
+    "color": "gray"
+  },
+  "attributes": [
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "id": "tiered:common_multi_tool_generic_durable",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": 0.1
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    }
+  ]
+}

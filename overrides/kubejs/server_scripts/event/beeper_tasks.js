@@ -1,9 +1,16 @@
-// 哔哔机 - 任务完成检测
-// Java 类引用见 util/import.js($SoundEvent/$ResLoc), 顶层不创建(加载顺序不可靠, 惰性到函数内)
+// 哔哔机 - 任务完成检测(按事件类型合并分发, 减少高频事件重复派发)
+// Java 类引用见 util/import.js($SoundEvent / $ResLoc)
+// 常量见 util/constdef.js(PD_KEY_BEEPER_* / BEEPER_TASKS / CP_MAX)
 
-function beeperCompleteSound() {
-    return $SoundEvent.createVariableRangeEvent($ResLoc.parse('kubejs:beeper_complete'))
-}
+let BEEPER_SOUND_COMPLETE = $SoundEvent.createVariableRangeEvent($ResLoc.parse('kubejs:beeper_complete'))
+
+let BEEPER_GRASS_BLOCKS = ['minecraft:short_grass', 'minecraft:tall_grass', 'minecraft:fern', 'minecraft:large_fern', 'minecraft:dead_bush', 'minecraft:seagrass', 'minecraft:tall_seagrass']
+let BEEPER_MUSHROOM_BLOCKS = ['minecraft:brown_mushroom', 'minecraft:red_mushroom', 'minecraft:brown_mushroom_block', 'minecraft:red_mushroom_block', 'minecraft:mushroom_stem']
+let BEEPER_DIG_BLOCKS = ['minecraft:dirt', 'minecraft:grass_block', 'minecraft:stone', 'minecraft:cobblestone', 'minecraft:gravel', 'minecraft:sand', 'minecraft:sandstone', 'minecraft:andesite', 'minecraft:diorite', 'minecraft:granite', 'minecraft:deepslate', 'minecraft:tuff', 'minecraft:netherrack', 'minecraft:end_stone']
+let BEEPER_PATH_BLOCKS = ['minecraft:grass_block', 'minecraft:dirt', 'minecraft:podzol', 'minecraft:mycelium', 'minecraft:rooted_dirt', 'minecraft:coarse_dirt']
+let BEEPER_ZOMBIE_MOBS = ['minecraft:zombie', 'minecraft:zombie_villager', 'minecraft:husk', 'minecraft:drowned', 'minecraft:zombified_piglin']
+let BEEPER_SKELETON_MOBS = ['minecraft:skeleton', 'minecraft:stray', 'minecraft:wither_skeleton', 'minecraft:bogged']
+let BEEPER_FISH_ITEMS = ['minecraft:cod', 'minecraft:salmon', 'minecraft:pufferfish', 'minecraft:tropical_fish']
 
 // ============================================================
 // 辅助函数
@@ -19,7 +26,7 @@ function getActiveTask(player) {
     return idx
 }
 
-/** 将任务标记为完成，累计 10 种不同任务时重置掩码 */
+/** 将任务标记为完成, 累计一半不同任务时重置掩码 */
 function markCompleted(player, taskIdx) {
     if (taskIdx < 0 || taskIdx >= BEEPER_TASKS.length) return
     let mask = player.persistentData.getInt(PD_KEY_BEEPER_COMPLETED_MASK) | (1 << taskIdx)
@@ -40,172 +47,143 @@ function completeTask(player) {
     player.persistentData.putInt(PD_KEY_BEEPER_TASK, -1)
     player.persistentData.putInt(PD_KEY_BEEPER_PROGRESS, 0)
     player.persistentData.putInt(PD_KEY_BEEPER_RESULT_TYPE, 1)
-    player.level.playSound(null, player.x, player.y, player.z, beeperCompleteSound(), 'players', 1.0, 1.0)
+    player.level.playSound(null, player.x, player.y, player.z, BEEPER_SOUND_COMPLETE, 'players', 1.0, 1.0)
     player.persistentData.putInt(PD_KEY_BEEPER_GARBLED_END, player.server.tickCount + 20)
 }
 
-// ============================================================
-// 任务事件检测
-// ============================================================
-
-// 0: destroy_grass — 破坏任意草/蕨/灌木/海草
-BlockEvents.broken(event => {
-    const { block, player } = event
-    if (!player || getActiveTask(player) !== 0) return
-    const targets = ['minecraft:short_grass', 'minecraft:tall_grass', 'minecraft:fern', 'minecraft:large_fern', 'minecraft:dead_bush', 'minecraft:seagrass', 'minecraft:tall_seagrass']
-    if (targets.includes(block.id)) completeTask(player)
-})
-
-// 1: kill_zombie — 击杀僵尸/僵尸村民/尸壳/溺尸/僵尸猪灵
-EntityEvents.death(event => {
-    const { entity, source } = event
-    const killer = source.player
-    if (!killer || getActiveTask(killer) !== 1) return
-    const targets = ['minecraft:zombie', 'minecraft:zombie_villager', 'minecraft:husk', 'minecraft:drowned', 'minecraft:zombified_piglin']
-    if (targets.includes(entity.type)) completeTask(killer)
-})
-
-// 2: collect_flower — 拾取小花或高花
-PlayerEvents.inventoryChanged(event => {
-    const { player, item } = event
-    if (!item || item.isEmpty() || getActiveTask(player) !== 2) return
-    if (item.hasTag('minecraft:small_flowers') || item.hasTag('minecraft:tall_flowers')) completeTask(player)
-})
-
-// 3: eat_bread — 吃掉一个面包
-ItemEvents.foodEaten(event => {
-    const { player, item } = event
-    if (getActiveTask(player) !== 3) return
-    if (item.id === 'minecraft:bread') completeTask(player)
-})
-
-// 4: chop_tree — 破坏任意原木
-BlockEvents.broken(event => {
-    const { block, player } = event
-    if (!player || getActiveTask(player) !== 4) return
-    if (block.hasTag('minecraft:logs')) completeTask(player)
-})
-
-// 5: catch_fish — 拾取鳕鱼/鲑鱼/河豚/热带鱼
-PlayerEvents.inventoryChanged(event => {
-    const { player, item } = event
-    if (!item || item.isEmpty() || getActiveTask(player) !== 5) return
-    const targets = ['minecraft:cod', 'minecraft:salmon', 'minecraft:pufferfish', 'minecraft:tropical_fish']
-    if (targets.includes(item.id)) completeTask(player)
-})
-
-// 6: dig_gravel — 挖掘3个沙砾（累计）
-BlockEvents.broken(event => {
-    const { block, player } = event
-    if (!player || getActiveTask(player) !== 6 || block.id !== 'minecraft:gravel') return
-    const p = player.persistentData.getInt(PD_KEY_BEEPER_PROGRESS) + 1
-    if (p >= 3) { completeTask(player) }
-    else {
+/** 计数型任务推进辅助 */
+function advanceProgress(player, targetCount) {
+    let p = player.persistentData.getInt(PD_KEY_BEEPER_PROGRESS) + 1
+    if (p >= targetCount) {
+        completeTask(player)
+    } else {
         player.persistentData.putInt(PD_KEY_BEEPER_PROGRESS, p)
-        player.setStatusMessage(Text.translate('msg.beeper.progress', p, 3).color(0xFFFF55))
+        player.setStatusMessage(Text.translate('msg.beeper.progress', p, targetCount).color(0xFFFF55))
+    }
+}
+
+// ============================================================
+// 任务事件检测(按事件类型合并)
+// ============================================================
+
+// 破坏方块类: 0 destroy_grass / 4 chop_tree / 6 dig_gravel / 10 mine_coal / 15 collect_mushroom / 19 dig_hole
+BlockEvents.broken(event => {
+    const { block, player } = event
+    if (!player) return
+    let task = getActiveTask(player)
+    switch (task) {
+        case 0:
+            if (BEEPER_GRASS_BLOCKS.includes(block.id)) completeTask(player)
+            break
+        case 4:
+            if (block.hasTag('minecraft:logs')) completeTask(player)
+            break
+        case 6:
+            if (block.id === 'minecraft:gravel') advanceProgress(player, 3)
+            break
+        case 10:
+            if (block.id === 'minecraft:coal_ore' || block.id === 'minecraft:deepslate_coal_ore') completeTask(player)
+            break
+        case 15:
+            if (BEEPER_MUSHROOM_BLOCKS.includes(block.id)) completeTask(player)
+            break
+        case 19:
+            if (block.y < player.y && BEEPER_DIG_BLOCKS.includes(block.id)) advanceProgress(player, 3)
+            break
     }
 })
 
-// 7: craft_table — 制作一个工作台
-ItemEvents.crafted(event => {
-    const { player, item } = event
-    if (getActiveTask(player) !== 7) return
-    if (item.id === 'minecraft:crafting_table') completeTask(player)
-})
-
-// 8: shear_sheep — 用剪刀右键羊
-ItemEvents.entityInteracted(event => {
-    const { player, target, item } = event
-    if (!player || getActiveTask(player) !== 8) return
-    if (item.id === 'minecraft:shears' && target.type === 'minecraft:sheep') completeTask(player)
-})
-
-// 9: kill_skeleton — 击杀骷髅/流浪者/凋零骷髅/沼骸
+// 击杀生物类: 1 kill_zombie / 9 kill_skeleton / 14 kill_creeper
 EntityEvents.death(event => {
     const { entity, source } = event
     const killer = source.player
-    if (!killer || getActiveTask(killer) !== 9) return
-    const targets = ['minecraft:skeleton', 'minecraft:stray', 'minecraft:wither_skeleton', 'minecraft:bogged']
-    if (targets.includes(entity.type)) completeTask(killer)
+    if (!killer) return
+    let task = getActiveTask(killer)
+    switch (task) {
+        case 1:
+            if (BEEPER_ZOMBIE_MOBS.includes(entity.type)) completeTask(killer)
+            break
+        case 9:
+            if (BEEPER_SKELETON_MOBS.includes(entity.type)) completeTask(killer)
+            break
+        case 14:
+            if (entity.type === 'minecraft:creeper') completeTask(killer)
+            break
+    }
 })
 
-// 10: mine_coal — 挖掘煤矿石或深层煤矿石
-BlockEvents.broken(event => {
-    const { block, player } = event
-    if (!player || getActiveTask(player) !== 10) return
-    if (block.id === 'minecraft:coal_ore' || block.id === 'minecraft:deepslate_coal_ore') completeTask(player)
+// 背包获得物品类: 2 collect_flower / 5 catch_fish
+PlayerEvents.inventoryChanged(event => {
+    const { player, item } = event
+    if (!item || item.isEmpty()) return
+    let task = getActiveTask(player)
+    switch (task) {
+        case 2:
+            if (item.hasTag('minecraft:small_flowers') || item.hasTag('minecraft:tall_flowers')) completeTask(player)
+            break
+        case 5:
+            if (BEEPER_FISH_ITEMS.includes(item.id)) completeTask(player)
+            break
+    }
 })
 
-// 11: plant_sapling — 手持树苗右键泥土类方块
-BlockEvents.rightClicked(event => {
-    const { player, block, item } = event
-    if (!player || getActiveTask(player) !== 11) return
-    if (item && item.hasTag('minecraft:saplings') && block.hasTag('minecraft:dirt')) completeTask(player)
-})
-
-// 12: drink_water — 喝下任意药水（含水瓶）
+// 食用/饮用类: 3 eat_bread / 12 drink_water
 ItemEvents.foodEaten(event => {
     const { player, item } = event
-    if (getActiveTask(player) !== 12) return
-    if (item.id === 'minecraft:potion') completeTask(player)
+    let task = getActiveTask(player)
+    switch (task) {
+        case 3:
+            if (item.id === 'minecraft:bread') completeTask(player)
+            break
+        case 12:
+            if (item.id === 'minecraft:potion') completeTask(player)
+            break
+    }
 })
 
-// 13: trade_villager — 右键村民/流浪商人打开交易界面
-ItemEvents.entityInteracted(event => {
-    const { player, target } = event
-    if (!player || getActiveTask(player) !== 13) return
-    if (target.type === 'minecraft:villager' || target.type === 'minecraft:wandering_trader') completeTask(player)
-})
-
-// 14: kill_creeper — 击杀苦力怕
-EntityEvents.death(event => {
-    const { entity, source } = event
-    const killer = source.player
-    if (!killer || getActiveTask(killer) !== 14) return
-    if (entity.type === 'minecraft:creeper') completeTask(killer)
-})
-
-// 15: collect_mushroom — 破坏蘑菇或蘑菇方块
-BlockEvents.broken(event => {
-    const { block, player } = event
-    if (!player || getActiveTask(player) !== 15) return
-    const targets = ['minecraft:brown_mushroom', 'minecraft:red_mushroom', 'minecraft:brown_mushroom_block', 'minecraft:red_mushroom_block', 'minecraft:mushroom_stem']
-    if (targets.includes(block.id)) completeTask(player)
-})
-
-// 16: build_path — 手持锹右键草方块/泥土等使之变为土径
-BlockEvents.rightClicked(event => {
-    const { player, block, item } = event
-    if (!player || getActiveTask(player) !== 16) return
-    const targets = ['minecraft:grass_block', 'minecraft:dirt', 'minecraft:podzol', 'minecraft:mycelium', 'minecraft:rooted_dirt', 'minecraft:coarse_dirt']
-    if (item && item.hasTag('minecraft:shovels') && targets.includes(block.id)) completeTask(player)
-})
-
-// 17: milk_cow — 手持桶右键牛/哞菇
-ItemEvents.entityInteracted(event => {
-    const { player, target, item } = event
-    if (!player || getActiveTask(player) !== 17) return
-    if (item.id === 'minecraft:bucket' && (target.type === 'minecraft:cow' || target.type === 'minecraft:mooshroom')) completeTask(player)
-})
-
-// 18: craft_chest — 制作一个箱子
+// 合成类: 7 craft_table / 18 craft_chest
 ItemEvents.crafted(event => {
     const { player, item } = event
-    if (getActiveTask(player) !== 18) return
-    if (item.id === 'minecraft:chest') completeTask(player)
+    let task = getActiveTask(player)
+    switch (task) {
+        case 7:
+            if (item.id === 'minecraft:crafting_table') completeTask(player)
+            break
+        case 18:
+            if (item.id === 'minecraft:chest') completeTask(player)
+            break
+    }
 })
 
-// 19: dig_hole — 向脚下方向挖掘3格（累计）
-BlockEvents.broken(event => {
-    const { block, player } = event
-    if (!player || getActiveTask(player) !== 19) return
-    if (block.y >= player.y) return
-    const targets = ['minecraft:dirt', 'minecraft:grass_block', 'minecraft:stone', 'minecraft:cobblestone', 'minecraft:gravel', 'minecraft:sand', 'minecraft:sandstone', 'minecraft:andesite', 'minecraft:diorite', 'minecraft:granite', 'minecraft:deepslate', 'minecraft:tuff', 'minecraft:netherrack', 'minecraft:end_stone']
-    if (!targets.includes(block.id)) return
-    const p = player.persistentData.getInt(PD_KEY_BEEPER_PROGRESS) + 1
-    if (p >= 3) { completeTask(player) }
-    else {
-        player.persistentData.putInt(PD_KEY_BEEPER_PROGRESS, p)
-        player.setStatusMessage(Text.translate('msg.beeper.progress', p, 3).color(0xFFFF55))
+// 实体交互类: 8 shear_sheep / 13 trade_villager / 17 milk_cow
+ItemEvents.entityInteracted(event => {
+    const { player, target, item } = event
+    if (!player) return
+    let task = getActiveTask(player)
+    switch (task) {
+        case 8:
+            if (item.id === 'minecraft:shears' && target.type === 'minecraft:sheep') completeTask(player)
+            break
+        case 13:
+            if (target.type === 'minecraft:villager' || target.type === 'minecraft:wandering_trader') completeTask(player)
+            break
+        case 17:
+            if (item.id === 'minecraft:bucket' && (target.type === 'minecraft:cow' || target.type === 'minecraft:mooshroom')) completeTask(player)
+            break
+    }
+})
+
+// 右键方块类: 11 plant_sapling / 16 build_path
+BlockEvents.rightClicked(event => {
+    const { player, block, item } = event
+    if (!player || !item) return
+    let task = getActiveTask(player)
+    switch (task) {
+        case 11:
+            if (item.hasTag('minecraft:saplings') && block.hasTag('minecraft:dirt')) completeTask(player)
+            break
+        case 16:
+            if (item.hasTag('minecraft:shovels') && BEEPER_PATH_BLOCKS.includes(block.id)) completeTask(player)
+            break
     }
 })

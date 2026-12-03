@@ -392,5 +392,6 @@
   "task.exposure.export.status.exporting": "正在导出“%s”-[%s/%s]",
   "task.exposure.export.status.requesting": "正在请求“%s”-[%s/%s]",
   "task.exposure.export.stopped": "导出中止",
-  "tooltip.exposure.hold_for_details": "§8按住[§7Shift§8]显示详细信息"
+  "tooltip.exposure.hold_for_details": "§8按住[§7Shift§8]显示详细信息",
+  "exposure.configuration.photograph_frame_image_offset": "相框 - 图像偏移"
 }

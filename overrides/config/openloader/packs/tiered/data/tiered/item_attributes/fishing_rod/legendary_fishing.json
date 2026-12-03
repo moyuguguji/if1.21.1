@@ -1,0 +1,39 @@
+{
+  "id": "tiered:legendary_fishing",
+  "verifiers": [
+    {
+      "tag": "c:tools/fishing_rod"
+    },
+    {
+      "tag": "minecraft:enchantable/fishing"
+    }
+  ],
+  "weight": 15,
+  "style": {
+    "color": "gold"
+  },
+  "attributes": [
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "id": "tiered:legendary_fishing_generic_durable",
+        "operation": "ADD_VALUE",
+        "amount": 500
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "minecraft:generic.luck",
+      "modifier": {
+        "id": "tiered:legendary_fishing_generic_luck",
+        "operation": "ADD_VALUE",
+        "amount": 2.5
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    }
+  ]
+}

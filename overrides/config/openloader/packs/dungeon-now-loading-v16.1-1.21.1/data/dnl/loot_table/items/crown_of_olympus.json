@@ -55,6 +55,10 @@
             {
               "function": "minecraft:set_custom_data",
               "tag": "{dnl.item:1b,dnl.crown_of_olympus:1b}"
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{dnl:{name:\"crown_of_olympus\",item:1,id:3001}}"
             }
           ]
         }

@@ -1,0 +1,80 @@
+{
+  "id": "tiered:unique_shield",
+  "verifiers": [
+    {
+      "tag": "c:tools/shield"
+    }
+  ],
+  "weight": 10,
+  "style": {
+    "color": "red"
+  },
+  "attributes": [
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "id": "tiered:unique_shield_generic_durable",
+        "operation": "ADD_VALUE",
+        "amount": 800
+      },
+      "optional_equipment_slots": [
+        "offhand"
+      ]
+    },
+    {
+      "type": "additionalentityattributes:generic.magic_protection",
+      "modifier": {
+        "id": "tiered:unique_shield_generic_magic_protection",
+        "operation": "ADD_VALUE",
+        "amount": 7
+      },
+      "optional_equipment_slots": [
+        "offhand"
+      ]
+    },
+    {
+      "type": "lyra:health_regen",
+      "modifier": {
+        "id": "tiered:unique_shield_health_regen",
+        "operation": "ADD_VALUE",
+        "amount": 10
+      },
+      "optional_equipment_slots": [
+        "offhand"
+      ]
+    },
+    {
+      "type": "minecraft:generic.burning_time",
+      "modifier": {
+        "id": "tiered:unique_shield_generic_burning_time",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": -0.8
+      },
+      "optional_equipment_slots": [
+        "offhand"
+      ]
+    },
+    {
+      "type": "minecraft:generic.knockback_resistance",
+      "modifier": {
+        "id": "tiered:unique_shield_generic_knockback_resistance",
+        "operation": "ADD_VALUE",
+        "amount": 0.5
+      },
+      "optional_equipment_slots": [
+        "offhand"
+      ]
+    },
+    {
+      "type": "minecraft:generic.explosion_knockback_resistance",
+      "modifier": {
+        "id": "tiered:unique_shield_generic_explosion_knockback_resistance",
+        "operation": "ADD_VALUE",
+        "amount": 0.5
+      },
+      "optional_equipment_slots": [
+        "offhand"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:player_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:custom_name": "{\"translate\":\"OtherMongrel's Head\",\"color\":\"yellow\",\"italic\":false}",
+                "minecraft:lore": [
+                  "{\"translate\":\"I wish upon you not to suffer the same\",\"color\":\"gray\",\"italic\":false}",
+                  "{\"translate\":\"fate as I, dying a thousand deaths is\",\"color\":\"gray\",\"italic\":false}",
+                  "{\"translate\":\"not a fun ordeal.\",\"color\":\"gray\",\"italic\":false}"
+                ],
+                "minecraft:profile": {
+                  "name": "OtherMongrel"
+                }
+              }
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{dnl:{name:\"checkpoint_player_head\",item:1,id:4001}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

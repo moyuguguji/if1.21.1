@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:goat_horn",
+      "components": {
+        "minecraft:custom_model_data": 4044005
+      }
+    },
+    "title": "营地首领",
+    "description": "击败掠夺者营地首领",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "dnl:story/structures/pillager_camp/locate",
+  "criteria": {
+    "killed_camp_chief": {
+      "trigger": "minecraft:impossible",
+      "conditions": {}
+    }
+  },
+  "requirements": [
+    [
+      "killed_camp_chief"
+    ]
+  ]
+}

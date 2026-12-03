@@ -1,0 +1,47 @@
+{
+  "id": "tiered:epic_shield",
+  "verifiers": [
+    {
+      "tag": "c:tools/shield"
+    }
+  ],
+  "weight": 100,
+  "style": {
+    "color": "dark_purple"
+  },
+  "attributes": [
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "id": "tiered:epic_shield_generic_durable",
+        "operation": "ADD_VALUE",
+        "amount": 280
+      },
+      "optional_equipment_slots": [
+        "offhand"
+      ]
+    },
+    {
+      "type": "additionalentityattributes:generic.magic_protection",
+      "modifier": {
+        "id": "tiered:epic_shield_generic_magic_protection",
+        "operation": "ADD_VALUE",
+        "amount": 3
+      },
+      "optional_equipment_slots": [
+        "offhand"
+      ]
+    },
+    {
+      "type": "lyra:health_regen",
+      "modifier": {
+        "id": "tiered:epic_shield_health_regen",
+        "operation": "ADD_VALUE",
+        "amount": 1
+      },
+      "optional_equipment_slots": [
+        "offhand"
+      ]
+    }
+  ]
+}

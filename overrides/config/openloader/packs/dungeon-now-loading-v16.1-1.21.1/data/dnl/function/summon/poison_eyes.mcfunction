@@ -1,0 +1,1 @@
+summon cave_spider ~ ~ ~ {DeathLootTable:"dnl:entity/poison_eyes/death",Tags:["dnl.boss","dnl.mob","dnl.tick","dnl.poison_eyes"],PersistenceRequired:1b,Health:180.0f,attributes:[{id:"minecraft:generic.max_health",base:180},{id:"minecraft:generic.movement_speed",base:0.45d},{id:"minecraft:generic.attack_damage",base:5.0d}]}

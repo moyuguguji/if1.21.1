@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:player_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:custom_name": "{\"translate\":\"NikosBlackwood's Head\",\"color\":\"yellow\",\"italic\":false}",
+                "minecraft:lore": [
+                  "{\"translate\":\"Rockin, rockin and rollin, down to the\",\"color\":\"gray\",\"italic\":false}",
+                  "{\"translate\":\"dungeons I'm strollin\",\"color\":\"gray\",\"italic\":false}"
+                ],
+                "minecraft:profile": {
+                  "name": "NikosBlackwood"
+                }
+              }
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{dnl:{name:\"checkpoint_player_head\",item:1,id:4001}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

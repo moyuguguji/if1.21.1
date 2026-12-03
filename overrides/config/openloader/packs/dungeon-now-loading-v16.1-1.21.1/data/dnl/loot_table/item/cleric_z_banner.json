@@ -1,0 +1,63 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:white_banner",
+          "functions": [
+            {
+              "function": "minecraft:set_name",
+              "entity": "this",
+              "name": {
+                "translate": "Cleric Z Banner",
+                "color": "#FFAA00",
+                "italic": false
+              }
+            },
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:banner_patterns": [
+                  {
+                    "pattern": "minecraft:rhombus",
+                    "color": "red"
+                  },
+                  {
+                    "pattern": "minecraft:stripe_bottom",
+                    "color": "green"
+                  },
+                  {
+                    "pattern": "minecraft:stripe_center",
+                    "color": "gray"
+                  },
+                  {
+                    "pattern": "minecraft:border",
+                    "color": "green"
+                  },
+                  {
+                    "pattern": "minecraft:stripe_middle",
+                    "color": "black"
+                  },
+                  {
+                    "pattern": "minecraft:half_horizontal",
+                    "color": "green"
+                  },
+                  {
+                    "pattern": "minecraft:circle",
+                    "color": "green"
+                  },
+                  {
+                    "pattern": "minecraft:border",
+                    "color": "black"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

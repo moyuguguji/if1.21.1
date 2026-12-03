@@ -354,5 +354,12 @@
   "waystones.configuration.blueMap.includeUndiscoveredWaystones.tooltip": "开启后在BlueMap中标记所有未发现的传送石碑位置",
   "waystones.iconCredits": "图标作者:JoeCreates (CC-BY-SA 3.0)",
   "waystones.map.untitled_waystone": "未命名的传送石碑",
-  "config.jade.plugin_waystones.waystone": "传送石碑"
+  "config.jade.plugin_waystones.waystone": "传送石碑",
+  "gui.waystones.manage_waystones.hide_waystone": "隐藏传送石碑",
+  "gui.waystones.manage_waystones.show_waystone": "显示传送石碑",
+  "gui.waystones.manage_groups.limit_reached": "已达到分组上限",
+  "commands.waystones.cooldown.add.success.single": "已增加 %d 秒到冷却 %s（目标：%s）",
+  "commands.waystones.cooldown.add.success.multiple": "已增加 %d 秒到冷却 %s（共 %d 名玩家）",
+  "commands.waystones.cooldown.set.success.single": "已将冷却 %s 设为 %d 秒（目标：%s）",
+  "commands.waystones.cooldown.set.success.multiple": "已将冷却 %s 设为 %d 秒（共 %d 名玩家）"
 }

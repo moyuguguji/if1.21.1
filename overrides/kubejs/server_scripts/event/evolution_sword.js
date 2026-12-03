@@ -1,12 +1,13 @@
 // 进化之剑 - 服务端逻辑
 // 手持时按已击杀 BOSS 数给玩家攻击伤害属性加动态 modifier(面板可见): 每击杀一个 BOSS +5。
-// 击杀记录**完全来自玩家 persistentData 的 epiphany:boss_killed_* 键(由 epiphany.js 统一写入,
-// 近战/弓箭/仆从等任何方式击杀都会追溯记录), 本脚本不自行判定 boss、不监听死亡事件。
-// tooltip 数据改为 sendData 发包给客户端(物品组件同步在手持/背包场景不可靠, 已弃用):
-//   每 20 tick(1 秒)检查一次, 玩家身上有剑时发送 'evo_sword_info' 通道的 boss 击杀列表。
+// 击杀记录完全来自玩家 persistentData 的 epiphany:boss_killed_* 键(由 epiphany.js 统一写入)。
+// 优化:
+//   - 属性加成仅在「当前应得 bonus 发生变化」时才调用 addOrReplacePermanentModifier;
+//   - 客户端 tooltip 数据只在登录、首杀新 Boss(epiphany.js 调用 syncEvolutionSword)或击杀数变化时发包,
+//     不再每秒遍历整个背包与重复发全量列表包。
 // ⚠️ Rhino 坑: AttributeInstance.removeModifier 有重载歧义不可用;
-//    改无条件 addOrReplacePermanentModifier(单参无歧义), 非手持时值为 0 即无加成
-// Java 类引用见 util/import.js($AttributeModifier/$ResLoc)
+//    改 addOrReplacePermanentModifier(单参无歧义), 非手持时值为 0 即无加成
+// Java 类引用见 util/import.js($AttributeModifier / $ResLoc)
 
 let SWORD_ID = 'kubejs:evolution_sword'
 let BOSS_PD_PREFIX = 'epiphany:boss_killed_'
@@ -14,7 +15,10 @@ let BONUS_PER_BOSS = 5
 let BONUS_MODIFIER_ID = 'kubejs:evolution_sword_bonus'
 let SWORD_CHANNEL = 'evo_sword_info'
 
-// Boss 中文名映射(仅已安装模组; 灾变取自 MC百科) - 与客户端历史版本一致, 服务端直接按 id 查好名字发包
+// 每玩家状态缓存(uuid -> { bonus: number, killCount: number }), 脚本 reload 自动清空
+let EVO_PLAYER_CACHE = Object.create(null)
+
+// Boss 中文名映射(仅已安装模组; 灾变取自 MC百科) - 服务端直接按 id 查好名字发包
 let BOSS_NAME_MAP = {
     "cataclysm:ancient_remnant": "远古遗魂",
     "cataclysm:ender_golem": "末影傀儡",
@@ -72,42 +76,64 @@ function getBossKillNames(player) {
     return names
 }
 
-/** 玩家主手/副手/背包中是否有进化之剑 */
-function hasAnySword(player) {
-    let hand = player.getMainHandItem()
-    if (hand && !hand.isEmpty() && hand.id === SWORD_ID) return true
-    hand = player.getOffHandItem()
-    if (hand && !hand.isEmpty() && hand.id === SWORD_ID) return true
-    let inv = player.inventory
-    for (let i = 0; i < inv.getSlots(); i++) {
-        let s = inv.getStackInSlot(i)
-        if (s && !s.isEmpty() && s.id === SWORD_ID) return true
-    }
-    return false
+/** 立即推送已击杀 Boss 列表给客户端(登录 / 首杀 Boss / 击杀数变化时调用) */
+function syncEvolutionSword(player) {
+    if (!player || player.level.isClientSide()) return
+    let names = getBossKillNames(player)
+    player.sendData(SWORD_CHANNEL, { boss_names: names })
+    let uid = String(player.uuid)
+    if (!EVO_PLAYER_CACHE[uid]) EVO_PLAYER_CACHE[uid] = { bonus: -1, killCount: -1 }
+    EVO_PLAYER_CACHE[uid].killCount = names.length
 }
 
-/** 刷新手持攻击伤害加成 modifier: 无条件 addOrReplace(同 id 替换), 非手持时值为 0 即无加成 */
-function applyDamageBonus(player) {
+/** 按需刷新手持攻击伤害加成 modifier(仅当加成数值变化时写入属性) */
+function applyDamageBonus(player, count, cache) {
+    let hand = player.getMainHandItem()
+    let bonus = (hand && !hand.isEmpty() && hand.id === SWORD_ID && count > 0) ? BONUS_PER_BOSS * count : 0
+    if (cache.bonus === bonus) return
+
     let attr = player.getAttribute('minecraft:generic.attack_damage')
     if (!attr) return
-    let hand = player.getMainHandItem()
-    let count = countBossKills(player)
-    let bonus = (hand && !hand.isEmpty() && hand.id === SWORD_ID && count > 0) ? BONUS_PER_BOSS * count : 0
     attr.addOrReplacePermanentModifier(new $AttributeModifier(
         $ResLoc.parse(BONUS_MODIFIER_ID),
         bonus,
         'add_value'
     ))
+    cache.bonus = bonus
 }
 
-// tick 定期维护(每 20 tick = 1 秒): 属性 modifier + 给持剑玩家发包同步 boss 记录
+// 登录时同步一次 Boss 记录并重置缓存
+PlayerEvents.loggedIn(event => {
+    const { player } = event
+    if (!player || player.level.isClientSide()) return
+    let uid = String(player.uuid)
+    EVO_PLAYER_CACHE[uid] = { bonus: -1, killCount: -1 }
+    syncEvolutionSword(player)
+})
+
+// 退出清理缓存
+PlayerEvents.loggedOut(event => {
+    const { player } = event
+    if (!player) return
+    delete EVO_PLAYER_CACHE[String(player.uuid)]
+})
+
+// 每 20 tick(1 秒)仅检查手持状态与击杀数变化, 无变化不写属性不发包
 PlayerEvents.tick(event => {
     const { player } = event
     if (!player || player.level.isClientSide()) return
     if (player.server.tickCount % 20 !== 0) return
-    applyDamageBonus(player)
-    if (hasAnySword(player)) {
-        // 直接发包中文名, 客户端无需再匹配
-        player.sendData(SWORD_CHANNEL, { boss_names: getBossKillNames(player) })
+
+    let uid = String(player.uuid)
+    let cache = EVO_PLAYER_CACHE[uid]
+    if (!cache) {
+        cache = { bonus: -1, killCount: -1 }
+        EVO_PLAYER_CACHE[uid] = cache
+    }
+
+    let count = countBossKills(player)
+    applyDamageBonus(player, count, cache)
+    if (cache.killCount !== count) {
+        syncEvolutionSword(player)
     }
 })

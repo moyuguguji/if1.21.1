@@ -10,26 +10,44 @@
 // Java 类引用见 util/import.js($ServerPlayer/$Component/$ResLoc/$TagKey/$Registries/$BuiltInRegistries)
 // ============================================================
 
-const EPI_PD_BOSS_PREFIX = 'epiphany:boss_killed_'
+let EPI_PD_BOSS_PREFIX = 'epiphany:boss_killed_'
 
 // boss 标签（.probe 获取）：c:bosses、twilightforest:bosses、dungeonnowloading:bosses、fieldguide:bosses
-const BOSS_TAGS = ['c:bosses', 'twilightforest:bosses', 'dungeonnowloading:bosses', 'fieldguide:bosses']
+let BOSS_TAGS = ['c:bosses', 'twilightforest:bosses', 'dungeonnowloading:bosses', 'fieldguide:bosses']
+
+// entityType ID -> 是否属于 boss 标签（缓存；脚本 reload 会重新求值本文件，缓存随之清空）
+let BOSS_TAG_CACHE = Object.create(null)
 
 function isBossByTag(entity) {
-    // entity.getType() 在 KubeJS wrapper 上返回 ID 字符串，需经 BuiltInRegistries 取 Java EntityType
-    const type = $BuiltInRegistries.ENTITY_TYPE.get($ResLoc.parse(entity.type))
-    if (!type) return false
-    for (const tag of BOSS_TAGS) {
-        const parts = tag.split(':')
-        const tagKey = $TagKey.create($Registries.ENTITY_TYPE, $ResLoc.fromNamespaceAndPath(parts[0], parts[1]))
-        if (type.is(tagKey)) return true
+    // entity.type 是 ID 字符串（不是 EntityType 对象），需经 BuiltInRegistries 取回 Java EntityType
+    const typeId = entity && entity.type
+    if (!typeId) return false
+    if (BOSS_TAG_CACHE[typeId] !== undefined) return BOSS_TAG_CACHE[typeId]
+    let result = false
+    try {
+        // ⚠️ try 块内只能用 let: 本版 Rhino 的 const 在 try/循环块里会抛
+        //    "TypeError: redeclaration of var X", 且被下面的 catch 吞掉 -> 整段 try 永远不执行
+        let type = $BuiltInRegistries.ENTITY_TYPE.get($ResLoc.parse(typeId))
+        if (type) {
+            // ⚠ 不要写 type.is(tagKey)：EntityType 同时有 is(HolderSet) / is(TagKey) 两个重载，
+            //   新版 Rhino 判定不了 → "The choice of Java method ... is ambiguous" 直接抛异常。
+            // Holder.tags() 无重载，取出该类型所属的全部标签 ID 再比对。
+            let typeTags = type.builtInRegistryHolder().tags().toList()
+            for (let i = 0; i < typeTags.size(); i++) {
+                if (BOSS_TAGS.includes(typeTags.get(i).location().toString())) { result = true; break }
+            }
+        }
+    } catch (e) {
+        console.warn(`[epiphany] 查询 boss 标签失败(${typeId}): ${e}`)
     }
-    return false
+    BOSS_TAG_CACHE[typeId] = result
+    return result
 }
 
 // 首次击杀 Boss → 心得点 +1（KubeJS 自带死亡事件）
 EntityEvents.death(event => {
     const { entity } = event
+    if (entity.type == 'cataclysm:the_watcher') return
     if (!LIST_BOSSES.includes(entity.type) && !isBossByTag(entity)) return
     const source = event.getSource()
     // 直接来源（仆从/箭/玩家近战），servantry/spectrum mixin 后 Rhino 中方法名为 getActual
@@ -38,19 +56,21 @@ EntityEvents.death(event => {
     // 直接来源非玩家时，追溯其主人（servantry 仆从 getOwner()、箭 Projectile.getOwner()）
     if (killer && !(killer instanceof $ServerPlayer)) {
         try {
-            const owner = killer.getOwner()
+            let owner = killer.getOwner()          // try 块内不能用 const(见 isBossByTag 的注释)
             if (owner instanceof $ServerPlayer) killer = owner
         } catch (e) {
             console.info(`[epiphany] 击杀来源无 getOwner: ${killer}`)
         }
     }
     if (!(killer instanceof $ServerPlayer)) return
-    const pd = killer.getPersistentData()
+    const pd = killer.persistentData          // KubeJS 注入的属性访问(等价 kjs$getPersistentData), 与全仓其它脚本一致
     const bossKey = EPI_PD_BOSS_PREFIX + entity.type
     if (pd.getBoolean(bossKey)) return
     pd.putBoolean(bossKey, true)
     Epiphany.addInsightPoints(killer, 1)
     killer.sendSystemMessage($Component.translatable('msg.chat.epiphany.boss_first'))
+    // 实时同步进化之剑客户端 Boss 清单
+    if (typeof syncEvolutionSword === 'function') syncEvolutionSword(killer)
 })
 
 // ============================================================
@@ -59,19 +79,17 @@ EntityEvents.death(event => {
 //   twilightforest:twilight_forest、cataclysm_dimension:cataclysm_abyssal_depths /
 //   bastion_lost / eternal_frosthold / forge_of_aeons / infernos_maw /
 //   pharaohs_bane / sanctum_fallen / souls_anvil
-// 顶层 NativeEvents 注册所需类本地声明(不依赖加载顺序)
+// Java 类引用见 util/import.js($PlayerChangedDimensionEvent)
 // ============================================================
 
-const $PlayerChangedDimensionEvent = Java.loadClass('net.neoforged.neoforge.event.entity.player.PlayerEvent$PlayerChangedDimensionEvent')
-
-const EPI_PD_DIM_PREFIX = 'epiphany:dim_visited_'
+let EPI_PD_DIM_PREFIX = 'epiphany:dim_visited_'
 
 NativeEvents.onEvent($PlayerChangedDimensionEvent, event => {
     const player = event.entity
     if (!player) return
     const dimId = event.to.location().toString()
     const key = EPI_PD_DIM_PREFIX + dimId
-    const pd = player.getPersistentData()
+    const pd = player.persistentData          // 同上
     if (pd.getBoolean(key)) return
     pd.putBoolean(key, true)
     Epiphany.addInsightPoints(player, 1)

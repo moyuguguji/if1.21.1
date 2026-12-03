@@ -1,0 +1,1 @@
+summon illusioner ~ ~ ~ {DeathLootTable:"dnl:entity/illusioner/death",Tags:["dnl.boss","dnl.mob","dnl.tick","dnl.illusioner"],PersistenceRequired:1b,Health:250.0f,HandItems:[{id:"minecraft:bow",count:1,components:{"minecraft:enchantments":{levels:{"minecraft:power":5}}}},{}],HandDropChances:[0.0f,0.0f],attributes:[{id:"minecraft:generic.max_health",base:250}]}

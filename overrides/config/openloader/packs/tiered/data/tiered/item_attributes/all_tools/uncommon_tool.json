@@ -1,0 +1,45 @@
+{
+  "id": "tiered:uncommon_tool",
+  "verifiers": [
+    {
+      "tag": "minecraft:axes"
+    },
+    {
+      "tag": "minecraft:pickaxes"
+    },
+    {
+      "tag": "minecraft:shovels"
+    },
+    {
+      "tag": "minecraft:hoes"
+    }
+  ],
+  "weight": 100,
+  "style": {
+    "color": "dark_green"
+  },
+  "attributes": [
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "id": "tiered:uncommon_tool_generic_durable",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": 0.15
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "tiered:generic.dig_speed",
+      "modifier": {
+        "id": "tiered:uncommon_tool_generic_dig_speed",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": 0.1
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    }
+  ]
+}

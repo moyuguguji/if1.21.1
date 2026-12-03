@@ -9,10 +9,8 @@
               "items": [
                 "minecraft:bow"
               ],
-              "components": {
-                "minecraft:custom_data": {
-                  "dnl.broken_bow": 1
-                }
+              "predicates": {
+                "minecraft:custom_data": "{\"dnl.broken_bow\":1}"
               }
             }
           }
@@ -32,10 +30,8 @@
               "items": [
                 "minecraft:bow"
               ],
-              "components": {
-                "minecraft:custom_data": {
-                  "dnl.broken_bow": 1
-                }
+              "predicates": {
+                "minecraft:custom_data": "{\"dnl.broken_bow\":1}"
               }
             }
           }

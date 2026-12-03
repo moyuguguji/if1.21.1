@@ -1,14 +1,23 @@
 {
 	chapter.047C69C01183971C.title: "顿悟系统"
+	chapter.0B7315F6F0EE99FC.chapter_subtitle: ["{chapter.17.subtitle}"]
+	chapter.0B7315F6F0EE99FC.title: "{chapter.17.title}"
 	chapter.131547FE8F2C0CF7.title: "灾厄 Cataclysm"
 	chapter.194EB3EF0DBDC513.title: "灾厄 Cataclysm"
+	chapter.1D7B20530FC2F4D8.chapter_subtitle: ["{chapter.16.subtitle}"]
+	chapter.1D7B20530FC2F4D8.title: "{chapter.16.title}"
+	chapter.2412CB977AEF6F07.chapter_subtitle: ["{chapter.19.subtitle}"]
+	chapter.2412CB977AEF6F07.title: "{chapter.19.title}"
+	chapter.262F5E783D39E163.title: "{chapter.9.title}"
 	chapter.2885AFA02D057AD4.title: "玩法指南"
 	chapter.30877432D1026706.title: "新手教程"
 	chapter.36103BCC5F46D112.title: "一些操作"
 	chapter.3A5E393142121544.title: "Artifacts 神器"
 	chapter.4E3D324CAD623C98.title: "其他模组"
 	chapter.506DA1445B018357.title: "{chapter.12.title}"
+	chapter.50B517D4B2FF7057.title: "{chapter.4.title}"
 	chapter.50C72ECC4F2C9C03.title: "新手教程"
+	chapter.54A143AC00492D8E.title: "{chapter.5.title}"
 	chapter.5C718540177558D5.title: "主世界探索"
 	chapter.5E1C70EDB8DA0F44.title: "商店"
 	chapter.6465ADA1103EA622.title: "KubeJS 定制"
@@ -17,6 +26,8 @@
 	chapter.6CC2229E5B049045.title: "装备与饰品"
 	chapter.6CD34BC650723C10.title: "光谱 Spectrum"
 	chapter.7370EC6FD8C3FB4E.title: "特色系统"
+	chapter.756E510EB54A40A9.chapter_subtitle: ["{chapter.15.subtitle}"]
+	chapter.756E510EB54A40A9.title: "{chapter.15.title}"
 	chapter.7826939E50B6D5FF.title: "魂石"
 	chapter.79317DE23F0749D0.title: "下界"
 	chapter.85F466B30A2BB592.title: "新手教程"
@@ -48,7 +59,11 @@
 	]
 	quest.00596BA4ED087A90.quest_subtitle: "注视一切"
 	quest.00596BA4ED087A90.title: "观测者"
+	quest.006400DA28DBE1F5.quest_desc: ["{chapter.19.quest.40.description.1}"]
 	quest.00A78BD1F10BE5D5.quest_desc: ["{chapter.12.quest.4.description.1}"]
+	quest.00FF658D8A728CA0.quest_desc: ["{chapter.9.quest.9.description.1}"]
+	quest.00FF658D8A728CA0.quest_subtitle: "{chapter.9.quest.9.subtitle}"
+	quest.00FF658D8A728CA0.title: "{chapter.9.quest.9.title}"
 	quest.02AEC569D0486F89.quest_desc: ["{chapter.12.quest.40.description.1}"]
 	quest.02E6CAED08671CD3.quest_desc: [
 		"光谱（Spectrum）是一套深度魔法系统。"
@@ -57,6 +72,8 @@
 	]
 	quest.02E6CAED08671CD3.quest_subtitle: "魔法的开始"
 	quest.02E6CAED08671CD3.title: "光谱指南"
+	quest.0363D2DF18E5F504.quest_desc: ["{chapter.19.quest.38.description.1}"]
+	quest.0363D2DF18E5F504.quest_subtitle: "{chapter.19.quest.38.subtitle}"
 	quest.036AE68A182F07A6.quest_desc: [
 		"用灾厄材料合成 Ignitium 系列装备。"
 		"灾厄装备属性强大，是后期核心。"
@@ -72,6 +89,9 @@
 	]
 	quest.03B86DF7F13FFE73.quest_subtitle: "定制合成"
 	quest.03B86DF7F13FFE73.title: "KubeJS 配方"
+	quest.03D0B0978BF86FB0.quest_desc: ["{chapter.9.quest.6.description.1}"]
+	quest.03D0B0978BF86FB0.quest_subtitle: "{chapter.9.quest.6.subtitle}"
+	quest.03D0B0978BF86FB0.title: "{chapter.9.quest.6.title}"
 	quest.04BF6A22E80AA0A1.quest_desc: [
 		"暮初恶魂是暮色的最终 Boss，漂浮在暗黑高塔之上。"
 		"它召唤火球与爪牙，血量极高。"
@@ -137,6 +157,7 @@
 	]
 	quest.06F247E00A3D4F27.quest_subtitle: "暮初恶魂"
 	quest.06F247E00A3D4F27.title: "暗黑高塔"
+	quest.074101B012EFA0D0.quest_desc: ["{chapter.19.quest.17.description.1}"]
 	quest.07E865C19F2BE25F.quest_desc: [
 		"Comforts 提供睡袋与吊床，可在户外睡觉。"
 		"旅行途中不再需要担心夜晚。"
@@ -176,6 +197,8 @@
 	]
 	quest.0B0A492803DA084D.quest_subtitle: "丧尸与骷髅"
 	quest.0B0A492803DA084D.title: "亡灵生态"
+	quest.0B322F0C26B487EF.quest_desc: ["{chapter.9.quest.28.description.1}"]
+	quest.0B322F0C26B487EF.title: "{chapter.9.quest.28.title}"
 	quest.0BC3BEA171B52A6F.quest_desc: [
 		"整合包还有更多内容等你发掘："
 		"烹饪模组（万花筒厨艺）、更多下界生物、环境音效、天气系统等。"
@@ -198,6 +221,7 @@
 	]
 	quest.0C4D54711D5DA01A.quest_subtitle: "探索战利品"
 	quest.0C4D54711D5DA01A.title: "神器饰品 Artifacts"
+	quest.0E25E1420827424B.quest_subtitle: "{chapter.19.quest.33.subtitle}"
 	quest.0E4B5A4A81630D9D.quest_desc: [
 		"熔岩之靴免疫火焰伤害。"
 		"下界探险神器。"
@@ -205,6 +229,8 @@
 	]
 	quest.0E4B5A4A81630D9D.quest_subtitle: "踏火而行"
 	quest.0E4B5A4A81630D9D.title: "熔岩之靴"
+	quest.0EDDF9E0B7569322.quest_desc: ["{chapter.19.quest.24.description.1}"]
+	quest.0EDDF9E0B7569322.quest_subtitle: "你需要获得竹子来解锁配方"
 	quest.0F39D234B9AE6FBF.quest_desc: [
 		"娜迦鳞片合成娜迦鳞甲。"
 		"鳞甲是暮色中期防具。"
@@ -234,6 +260,7 @@
 	quest.1114AFE44AA5C9AF.quest_subtitle: "史莱姆与酿造"
 	quest.1114AFE44AA5C9AF.title: "岩浆膏"
 	quest.116BF87094EA4E42.quest_desc: ["{chapter.12.quest.22.description.1}"]
+	quest.116BF87094EA4E42.quest_subtitle: "{chapter.12.quest.22.subtitle}"
 	quest.118012A7C72F766C.quest_desc: ["在非疾跑模式下连按两下潜行键(左SHIFT),即可趴下,可以降低可见度"]
 	quest.118012A7C72F766C.title: "匍匐"
 	quest.11A11F5125227C37.quest_desc: [
@@ -266,6 +293,8 @@
 	quest.1260255A7D43E8E4.title: "欢迎来到 if-1.3"
 	quest.12766F7759AA7EE6.quest_desc: [""]
 	quest.12766F7759AA7EE6.quest_subtitle: "{chapter.12.quest.13.subtitle}"
+	quest.127E60F0B9B02FA1.quest_desc: ["用于传输物品"]
+	quest.127E60F0B9B02FA1.quest_subtitle: "给我干哪来了,这还是xx包吗?"
 	quest.12A3A0E72B79AE96.quest_desc: [
 		"下界合金构成，防御极高。"
 		"灾厄终局 Boss 之一。"
@@ -293,6 +322,7 @@
 	]
 	quest.152C94B2BEB2F234.quest_subtitle: "古老存在"
 	quest.152C94B2BEB2F234.title: "远古遗魂"
+	quest.167DC6260F08F575.quest_desc: ["{chapter.9.quest.5.description.1}"]
 	quest.16F2AA5B627A73D7.quest_desc: ["瞬移与范围伤害。"]
 	quest.16F2AA5B627A73D7.quest_subtitle: "末影造物"
 	quest.16F2AA5B627A73D7.title: "末影傀儡"
@@ -350,6 +380,9 @@
 	]
 	quest.199BDB49DFDF0EC9.quest_subtitle: "冰川宫殿"
 	quest.199BDB49DFDF0EC9.title: "冰雪女王"
+	quest.1A7831E3B72C20BC.quest_desc: ["{chapter.9.quest.15.description.1}"]
+	quest.1A7831E3B72C20BC.quest_subtitle: "{chapter.9.quest.15.subtitle}"
+	quest.1A7831E3B72C20BC.title: "{chapter.9.quest.15.title}"
 	quest.1AEF781EE1C71C31.quest_desc: [
 		"阅历可以从多种行为获得："
 		"击杀 Boss（+心得点）、首次进维度、首次吃新食物、解锁新图鉴（+2）。"
@@ -429,6 +462,9 @@
 	]
 	quest.22360EF6CFC10023.quest_subtitle: "魔法对决"
 	quest.22360EF6CFC10023.title: "巫妖塔"
+	quest.22F2C96C2130885B.quest_desc: ["{chapter.15.quest.104.description.1}"]
+	quest.22F2C96C2130885B.quest_subtitle: "{chapter.15.quest.104.subtitle}"
+	quest.22F2C96C2130885B.title: "{chapter.15.quest.104.title}"
 	quest.238C937E4DF8D960.quest_desc: [
 		"整合包包含多个维度："
 		"主世界/下界/末地 + 暮色森林 + 灾厄 8 维。"
@@ -448,6 +484,7 @@
 	quest.248525855A8CE23B.quest_subtitle: "蘑菇迷宫之主"
 	quest.248525855A8CE23B.title: "米诺菇"
 	quest.24CC5CBAFC6DB119.quest_desc: ["用于解锁背包内容,拿起对着背包中的锁右键即可解锁"]
+	quest.25C519F9D655D18F.quest_desc: ["{chapter.19.quest.7.description.1}"]
 	quest.25F6F8B72A56AD84.quest_desc: [
 		"哔哔机是一件 Curios 饰品。"
 		"完成各种任务时会发出提示音效。"
@@ -471,6 +508,8 @@
 	]
 	quest.26A1C2632410801B.quest_subtitle: "学习手册"
 	quest.26A1C2632410801B.title: "指南书 Modonomicon"
+	quest.26A99350D57ADE4A.quest_desc: ["{chapter.9.quest.26.description.1}"]
+	quest.26A99350D57ADE4A.quest_subtitle: "{chapter.9.quest.26.subtitle}"
 	quest.271877E8E7393D05.quest_desc: ["{chapter.12.quest.1.description.1}"]
 	quest.271877E8E7393D05.quest_subtitle: "{chapter.12.quest.1.subtitle}"
 	quest.2736671C13390278.quest_desc: [
@@ -489,6 +528,7 @@
 	]
 	quest.2790966C917FC37F.quest_subtitle: "暮色顶级材料"
 	quest.2790966C917FC37F.title: "炽热锭"
+	quest.2811B7791BA407FF.quest_desc: ["{chapter.19.quest.25.description.1}"]
 	quest.288285DBDAB1C5FD.quest_desc: ["{chapter.12.quest.7.description.1}"]
 	quest.288285DBDAB1C5FD.quest_subtitle: "{chapter.12.quest.7.subtitle}"
 	quest.289C10B2FFA438A6.quest_desc: [
@@ -533,6 +573,8 @@
 	]
 	quest.2B72EC5F5BC4294C.quest_subtitle: "有一秒的冷却"
 	quest.2B72EC5F5BC4294C.title: "翻滚"
+	quest.2BCE8921C56DFD6B.quest_desc: ["{chapter.19.quest.31.description.1}"]
+	quest.2BCE8921C56DFD6B.quest_subtitle: "{chapter.19.quest.31.subtitle}"
 	quest.2C0A6D0EC40C766A.quest_desc: [
 		"Artifacts 模组的神器：无尽的牛肉、熔岩之靴、羊驼披风等。"
 		"它们散落在遗迹宝箱中。"
@@ -692,6 +734,9 @@
 	]
 	quest.34F02BD7100DC8B2.quest_subtitle: "成长的武器"
 	quest.34F02BD7100DC8B2.title: "进化之剑养成"
+	quest.35E4EEBF2966F7DB.quest_desc: ["{chapter.9.quest.4.description.1}"]
+	quest.35E4EEBF2966F7DB.quest_subtitle: "{chapter.9.quest.4.subtitle}"
+	quest.35E4EEBF2966F7DB.title: "{chapter.9.quest.4.title}"
 	quest.35EEEB73D2022C20.quest_desc: [
 		"第一天：砍树、造工具、挖石头。"
 		"尽快做出石制装备并找到食物来源。"
@@ -710,6 +755,7 @@
 		"{chapter.12.quest.53.description.1}"
 		"{image:kubejs:textures/ftbq/jiyan.png width:180 height:100 align:1}"
 	]
+	quest.3660C7ACAF4E08ED.quest_subtitle: "你可以在rei里对保护石按r查看在哪层生成多"
 	quest.36FED93821C6D12B.quest_desc: [
 		"Kaleidoscope Cookery 添加大量新食物与烹饪配方。"
 		"注意：首次食用新食物获得阅历！"
@@ -717,6 +763,9 @@
 	]
 	quest.36FED93821C6D12B.quest_subtitle: "舌尖上的整合包"
 	quest.36FED93821C6D12B.title: "烹饪模组"
+	quest.37CA18187EB337AA.quest_desc: ["{chapter.9.quest.17.description.1}"]
+	quest.37CA18187EB337AA.quest_subtitle: "{chapter.9.quest.17.subtitle}"
+	quest.37CA18187EB337AA.title: "{chapter.9.quest.17.title}"
 	quest.37CBDFEC78D528C5.quest_desc: [
 		"本包用 KubeJS 定制了大量机制："
 		"Boss 击杀记录（进化之剑）、食物首吃阅历、图鉴解锁阅历、集卡册阅历等。"
@@ -774,6 +823,7 @@
 	]
 	quest.39EA94DE7DD39CD7.quest_subtitle: "高难区域"
 	quest.39EA94DE7DD39CD7.title: "灾厄挑战"
+	quest.3A8376D522D7FF6B.quest_desc: ["{chapter.9.quest.8.description.1}"]
 	quest.3A977758D7357A5B.quest_desc: ["{chapter.12.quest.38.description.1}"]
 	quest.3C122B53D101D605.quest_desc: [
 		"用 8 个圆石合成熔炉。"
@@ -867,6 +917,8 @@
 	quest.451DD380D9CD172E.quest_desc: ["法老之灾（Pharaoh's Bane）是沙漠金字塔主题维度。"]
 	quest.451DD380D9CD172E.quest_subtitle: "沙漠维度"
 	quest.451DD380D9CD172E.title: "法老之灾"
+	quest.459F1D78F4B49528.quest_desc: ["{chapter.9.quest.12.description.1}"]
+	quest.4620EC0F432AC2DF.quest_desc: ["{chapter.19.quest.19.description.1}"]
 	quest.471360EAD4D6DF14.quest_desc: [
 		"凋灵骷髅掉落头颅（低概率）。"
 		"3 个头颅 + 灵魂沙召唤凋灵。"
@@ -907,6 +959,8 @@
 	quest.4929277AC11875DD.title: "{chapter.12.quest.71.title}"
 	quest.494C83C4596F5FF0.quest_desc: ["{chapter.12.quest.47.description.1}"]
 	quest.494C83C4596F5FF0.title: "{chapter.12.quest.47.title}"
+	quest.49DE46D73DB69B92.quest_subtitle: "已ban"
+	quest.4A47625AB6A07B6B.quest_desc: ["{chapter.9.quest.3.description.1}"]
 	quest.4A7CF48DCE22C8BE.quest_desc: [
 		"雪怪首领在积雪森林的洞穴。"
 		"投掷冰块、猛烈锤击。"
@@ -958,6 +1012,10 @@
 	]
 	quest.4EADBCC6AAC062D6.quest_subtitle: "多彩的力量"
 	quest.4EADBCC6AAC062D6.title: "光谱水晶"
+	quest.4EF5AD0030EED009.quest_desc: [
+		"{chapter.19.quest.23.description.1}"
+		"{chapter.19.quest.23.description.2}"
+	]
 	quest.4F309FFEA518F32C.quest_desc: [
 		"红石是自动化与机关的核心。"
 		"配合 Refined Storage 等模组实现自动化。"
@@ -973,6 +1031,7 @@
 	]
 	quest.4F511210D472406E.quest_subtitle: "酿造精华"
 	quest.4F511210D472406E.title: "龙息"
+	quest.4F711C6FBE38D154.quest_desc: ["{chapter.17.quest.154.description.1}"]
 	quest.4FA113E035EE0D64.quest_desc: [
 		"冰雪女王在极光宫殿。"
 		"召唤冰晶守卫、发射冰刺。"
@@ -1049,6 +1108,7 @@
 	quest.55F31FFFA9AB2411.quest_subtitle: "旅程开始"
 	quest.55F31FFFA9AB2411.title: "新手毕业"
 	quest.5637FEB12ADC8EB3.quest_desc: ["{chapter.12.quest.12.description.1}"]
+	quest.5637FEB12ADC8EB3.quest_subtitle: "{chapter.12.quest.12.subtitle}"
 	quest.5637FEB12ADC8EB3.title: "{chapter.12.quest.12.title}"
 	quest.56AAEF01957A0B51.quest_desc: [
 		"受击自动闪避（消耗层数）。"
@@ -1071,6 +1131,7 @@
 	]
 	quest.56E89E0BEC14B19C.quest_subtitle: "终焉之王"
 	quest.56E89E0BEC14B19C.title: "末影龙"
+	quest.56F69C092532A443.quest_desc: ["{chapter.19.quest.18.description.1}"]
 	quest.56F7E5AB654115CE.quest_desc: ["{chapter.12.quest.50.description.1}"]
 	quest.57A19E3BCEC1B133.quest_desc: [
 		"进化之剑是本包的招牌武器。"
@@ -1080,6 +1141,9 @@
 	]
 	quest.57A19E3BCEC1B133.quest_subtitle: "会成长的武器"
 	quest.57A19E3BCEC1B133.title: "进化之剑"
+	quest.57B936C6A67F2BFB.quest_desc: ["{chapter.9.quest.27.description.1}"]
+	quest.57B936C6A67F2BFB.quest_subtitle: "{chapter.9.quest.27.subtitle}"
+	quest.57B936C6A67F2BFB.title: "{chapter.9.quest.27.title}"
 	quest.57B9DD9B38F6E11E.quest_desc: [
 		"幸运7 是一件 Curios 饰品。"
 		"每第 7 次攻击造成 77%~777% 的随机伤害！"
@@ -1087,7 +1151,11 @@
 	]
 	quest.57B9DD9B38F6E11E.quest_subtitle: "幸运饰物"
 	quest.57B9DD9B38F6E11E.title: "幸运7"
+	quest.57CF4142F2A4B21D.quest_desc: ["{chapter.16.quest.1.description.1}"]
+	quest.5873A2517F7CE2BD.quest_desc: ["{chapter.15.quest.107.description.1}"]
+	quest.5873A2517F7CE2BD.quest_subtitle: "{chapter.15.quest.107.subtitle}"
 	quest.58CB04E34DFCAC0D.quest_desc: ["{chapter.12.quest.21.description.1}"]
+	quest.598831BA59D96B49.quest_desc: ["{chapter.19.quest.46.description.1}"]
 	quest.59D6B500E090C86B.quest_desc: ["{chapter.12.quest.18.description.1}"]
 	quest.5A185D7F1A427109.quest_desc: [
 		"Artifacts 神器都在遗迹宝箱中："
@@ -1108,6 +1176,7 @@
 		"潜行右键取下管道,右键可以将组件卸下"
 		""
 	]
+	quest.5CC8D2A1F4AAF533.quest_subtitle: "新月锤(并不)"
 	quest.5D05AD7853C1F76E.quest_desc: [
 		"石剑是前期最实惠的武器。"
 		"夜晚的僵尸、骷髅、蜘蛛都很危险。"
@@ -1141,7 +1210,12 @@
 	quest.5EAB171F4402FF2D.quest_subtitle: "海妖传说"
 	quest.5EAB171F4402FF2D.title: "斯库拉"
 	quest.5EF371628CAF40D7.title: "{chapter.12.quest.70.title}"
+	quest.5F6CD2EA20FB10F3.quest_desc: ["用于一次抽取大量容器"]
+	quest.5FAC6D85F06F842A.quest_desc: ["{chapter.19.quest.56.description.1}"]
+	quest.5FAC6D85F06F842A.quest_subtitle: "{chapter.19.quest.56.subtitle}"
 	quest.5FBDB3162466DBD9.quest_desc: ["{chapter.9.quest.1.description.1}"]
+	quest.5FBDB3162466DBD9.title: "{chapter.9.quest.1.title}"
+	quest.602ABE47D5800364.quest_desc: ["用于分流物品"]
 	quest.60828A261E819292.quest_desc: [
 		"光谱提供多种武器：水晶剑、基岩剑等。"
 		"逐步解锁更强大的光谱武器。"
@@ -1156,6 +1230,11 @@
 	]
 	quest.61407E4973BFDDF0.quest_subtitle: "地标与遗迹"
 	quest.61407E4973BFDDF0.title: "主世界奇观"
+	quest.615A2A1A324F4D67.quest_desc: ["{chapter.9.quest.18.description.1}"]
+	quest.615A2A1A324F4D67.quest_subtitle: "{chapter.9.quest.18.subtitle}"
+	quest.615A2A1A324F4D67.title: "{chapter.9.quest.18.title}"
+	quest.615CFF1D6BBF6732.quest_desc: ["{chapter.19.quest.30.description.1}"]
+	quest.615CFF1D6BBF6732.quest_subtitle: "{chapter.19.quest.30.subtitle}"
 	quest.61628DB272EB8907.quest_desc: [
 		"防御极高。"
 		"避免正面硬拼。"
@@ -1189,6 +1268,7 @@
 	quest.64F8CAE2AB24B228.quest_subtitle: "预知与闪避"
 	quest.64F8CAE2AB24B228.title: "不完善的预知眼"
 	quest.651C28CAE854B433.quest_desc: ["{chapter.12.quest.60.description.1}"]
+	quest.652CBA57728ADDCF.quest_desc: ["{chapter.9.quest.10.description.1}"]
 	quest.6560F3358C8B4EC4.quest_desc: [
 		"幻影骑士与幻影领主守卫暗黑森林的城堡。"
 		"它们会隐身并突然袭击。"
@@ -1223,6 +1303,7 @@
 	]
 	quest.691A82DC4003E532.quest_subtitle: "合成核心"
 	quest.691A82DC4003E532.title: "光谱基座"
+	quest.692958838A0E6845.quest_subtitle: "{chapter.19.quest.29.subtitle}"
 	quest.698B07E7D62E2E78.quest_desc: [
 		"随着资源增多，箱子不够用了。"
 		"可以用木桶、精制存储（Sophisticated Storage）等扩展存储。"
@@ -1237,15 +1318,22 @@
 	]
 	quest.6ACAC6A1FEAE25A3.quest_subtitle: "Inferno's Maw"
 	quest.6ACAC6A1FEAE25A3.title: "灾厄·地狱之口"
+	quest.6B1BC4A2A7B0ED4A.quest_desc: ["{chapter.9.quest.14.description.1}"]
+	quest.6B1BC4A2A7B0ED4A.quest_subtitle: "{chapter.9.quest.14.subtitle}"
+	quest.6B1BC4A2A7B0ED4A.title: "{chapter.9.quest.14.title}"
 	quest.6C47B6AC84B6C0F4.quest_desc: [
 		"{chapter.12.quest.37.description.1}"
 		"{image:kubejs:textures/ftbq/2023-07-28_19.57.46.png width:128 height:123 align:1}"
 	]
 	quest.6C549B8189876609.quest_desc: ["{chapter.12.quest.48.description.1}"]
 	quest.6C549B8189876609.title: "{chapter.12.quest.48.title}"
+	quest.6C8D82CE418EBBEF.quest_desc: ["{chapter.9.quest.11.description.1}"]
+	quest.6C8D82CE418EBBEF.quest_subtitle: "{chapter.9.quest.11.subtitle}"
+	quest.6C8D82CE418EBBEF.title: "{chapter.9.quest.11.title}"
 	quest.6CD923D48AF77852.quest_desc: ["{chapter.12.quest.27.description.1}"]
 	quest.6CD923D48AF77852.quest_subtitle: "{chapter.12.quest.27.subtitle}"
 	quest.6CE26B24CB40E642.quest_desc: ["{chapter.12.quest.46.description.1}"]
+	quest.6CE26B24CB40E642.quest_subtitle: "基岩装备无法重铸"
 	quest.6CFC7403D75E173E.quest_desc: [
 		"恭喜完成新手教程！"
 		"下一步建议："
@@ -1335,7 +1423,10 @@
 	quest.727AC493F445255B.title: "先驱者"
 	quest.7360014FA8A1CDD9.quest_desc: ["在疾跑状态下按下潜行键(左SHIFT),即可高速移动,还能撞怪"]
 	quest.7360014FA8A1CDD9.title: "飞扑"
+	quest.7366E97B99B47DF1.title: "末世星"
 	quest.738EC65A3C5D8366.quest_desc: [""]
+	quest.738EC65A3C5D8366.quest_subtitle: "{chapter.4.quest.1.subtitle}"
+	quest.738EC65A3C5D8366.title: "{chapter.4.quest.1.title}"
 	quest.73931BDB2A0DF3DB.quest_desc: [
 		"钻石集中在 Y=-59 附近（深板岩层）。"
 		"需要铁镐以上才能开采。"
@@ -1349,6 +1440,9 @@
 	]
 	quest.73A0D71EF5B35DE3.quest_subtitle: "末影的守护者"
 	quest.73A0D71EF5B35DE3.title: "末影守卫"
+	quest.73EE9254E54EDB50.quest_desc: ["{chapter.9.quest.20.description.1}"]
+	quest.73EE9254E54EDB50.quest_subtitle: "{chapter.9.quest.20.subtitle}"
+	quest.73EE9254E54EDB50.title: "{chapter.9.quest.20.title}"
 	quest.74358F64A7B34614.quest_desc: [
 		"光谱后期会出现强大的怪物（Monstrosity）。"
 		"击败它获得光谱的珍稀材料。"
@@ -1363,11 +1457,14 @@
 	]
 	quest.7567DE1CB217C515.quest_subtitle: "第一位 Boss"
 	quest.7567DE1CB217C515.title: "娜迦庭院"
+	quest.75B2CE19DA0AF3BF.quest_desc: ["{chapter.19.quest.48.description.1}"]
+	quest.75B2CE19DA0AF3BF.title: "{chapter.19.quest.48.title}"
 	quest.75EB3CA204BE74C1.quest_desc: [
 		"{chapter.12.quest.54.description.1}"
 		"{image:kubejs:textures/ftbq/tiaose.png width:196 height:126 align:1}"
 		"{chapter.12.quest.54.description.2}"
 	]
+	quest.75EB3CA204BE74C1.quest_subtitle: "你可以在rei里对保护石按r查看在哪层生成多"
 	quest.75EB3CA204BE74C1.title: "{chapter.12.quest.54.title}"
 	quest.76629036263B3588.quest_desc: [
 		"挑战所有 Boss，集齐图鉴。"
@@ -1379,6 +1476,14 @@
 	quest.76CD21804384CF1E.quest_desc: ["锻造厂（Forge of Aeons）是锻造主题维度。"]
 	quest.76CD21804384CF1E.quest_subtitle: "锻造维度"
 	quest.76CD21804384CF1E.title: "锻造厂"
+	quest.76F89A4D5E66DB15.quest_desc: ["{chapter.15.quest.108.description.1}"]
+	quest.76F89A4D5E66DB15.quest_subtitle: "{chapter.15.quest.108.subtitle}"
+	quest.77ABAE960300D29F.quest_desc: ["{chapter.9.quest.16.description.1}"]
+	quest.77ABAE960300D29F.quest_subtitle: "{chapter.9.quest.16.subtitle}"
+	quest.77ABAE960300D29F.title: "{chapter.9.quest.16.title}"
+	quest.78C3922D0F17AB63.quest_desc: ["{chapter.9.quest.19.description.1}"]
+	quest.78C3922D0F17AB63.quest_subtitle: "{chapter.9.quest.19.subtitle}"
+	quest.78C3922D0F17AB63.title: "{chapter.9.quest.19.title}"
 	quest.79352E8E51E56E91.quest_desc: [
 		"全部完成后："
 		"你已是这个世界的传奇。"
@@ -1389,6 +1494,7 @@
 	quest.79352E8E51E56E91.title: "终局目标"
 	quest.7945125249DD7028.quest_desc: ["{chapter.12.quest.20.description.1}"]
 	quest.7945125249DD7028.quest_subtitle: "{chapter.12.quest.20.subtitle}"
+	quest.7A3F4EBAD53DEB1E.title: "{chapter.9.quest.13.title}"
 	quest.7AACC55C1BC80F2A.quest_desc: ["{chapter.12.quest.11.description.1}"]
 	quest.7ABCD25967260037.quest_desc: [
 		"灾变模组带来了多个危险维度。"
@@ -1399,6 +1505,7 @@
 	quest.7ABCD25967260037.title: "灾厄·深渊"
 	quest.7B51BFDD655E1281.quest_desc: ["{chapter.12.quest.15.description.1}"]
 	quest.7B51BFDD655E1281.quest_subtitle: "懒得想配方了,先放在这"
+	quest.7BC9EF328769CA36.title: "{chapter.5.quest.25.title}"
 	quest.7BD9945C70E88D38.quest_desc: ["{chapter.12.quest.52.description.1}"]
 	quest.7BF30ECF34165771.quest_desc: [
 		"完成所有 Epiphany 模块。"
@@ -1407,6 +1514,8 @@
 	]
 	quest.7BF30ECF34165771.quest_subtitle: "知识巅峰"
 	quest.7BF30ECF34165771.title: "顿悟全通"
+	quest.7C485B0F106CE6BF.quest_desc: ["{chapter.19.quest.32.description.1}"]
+	quest.7C485B0F106CE6BF.title: "{chapter.19.quest.32.title}"
 	quest.7CCA01C1EF73E6F6.quest_desc: [
 		"预知眼是一件 Curios 饰品。"
 		"装备时获得预知眼层数，受击自动闪避。"
@@ -1441,6 +1550,7 @@
 	]
 	quest.7D6F9B4FE5AAF10E.quest_subtitle: "会成长的武器"
 	quest.7D6F9B4FE5AAF10E.title: "进化之剑"
+	quest.7D8DDBF98196D013.quest_desc: ["{chapter.9.quest.7.description.1}"]
 	quest.7DCB56A33C24D9D6.quest_desc: [
 		"月光怀表显示当前月相与时间。"
 		"月相影响部分模组机制。"
@@ -1461,6 +1571,10 @@
 	]
 	quest.7E38E74319CD75AA.quest_subtitle: "战力巅峰"
 	quest.7E38E74319CD75AA.title: "下界合金剑"
+	quest.7E7FB0BE7396ED40.quest_desc: [
+		"放在要输出的管道接口上"
+		"{image:patchouli:textures/pipe3.png width:180 height:180 align:1}"
+	]
 	quest.7E8358CFBF84CD30.quest_desc: [
 		"利维坦栖息在灾厄的海洋区域。"
 		"它是巨大的海怪，攻击范围惊人。"
@@ -2692,13 +2806,18 @@
 	quest.FE09B25DF26D7A44.quest_subtitle: "站得住"
 	quest.FE09B25DF26D7A44.title: "防御与生存"
 	reward.2608ED443431A0A3.title: "基础基座"
+	task.02E9C3FBC2704232.title: "{chapter.4.quest.1.task.1.title}"
+	task.038DA9EA2BF0A0E5.title: "{chapter.17.quest.154.task.1.title}"
+	task.0622AFA9C09B20C7.title: "{chapter.19.quest.34.task.3.title}"
 	task.0650FB75137B4C94.title: "任意颜色树苗"
 	task.1CDDA83D7A551ACF.title: "{chapter.12.quest.53.task.1.title}"
 	task.2055D26027AAD096.title: "{chapter.12.quest.17.task.1.title}"
 	task.3B0AFD5C4387DCDA.title: "{chapter.12.quest.46.task.1.title}"
+	task.3C5DB2A2E4E53B8C.title: "{chapter.16.quest.1.task.1.title}"
 	task.46407E5A459F83E1.title: "{chapter.12.quest.12.task.12.title}"
 	task.4F6266C26229BD52.title: "任意基座"
 	task.4FEAC8A25B89E3A2.title: "{chapter.12.quest.3.task.1.title}"
+	task.56E6D2B1066E22E9.title: "{chapter.19.quest.19.task.1.title}"
 	task.5AD81B3D4B6E27C7.title: "{chapter.12.quest.31.task.1.title}"
 	task.719AC5E4765FB1D2.title: "任意钩爪"
 	task.7EB5C1669F137287.title: "{chapter.12.quest.54.task.1.title}"

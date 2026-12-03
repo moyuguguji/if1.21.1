@@ -1,0 +1,1 @@
+summon skeleton ~ ~ ~ {Tags:["dnl.mob","dnl.frost_watcher_gardener"],PersistenceRequired:1b,HandItems:[{id:"minecraft:bow",count:1}],HandDropChances:[0.0f,0.0f],ArmorItems:[{},{},{id:"minecraft:iron_chestplate",count:1},{id:"minecraft:iron_helmet",count:1}],ArmorDropChances:[0.0f,0.0f,0.0f,0.0f]}

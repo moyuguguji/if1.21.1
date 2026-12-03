@@ -1,0 +1,58 @@
+{
+  "id": "tiered:megrez_armor",
+  "verifiers": [
+    {
+      "tag": "minecraft:head_armor"
+    }
+  ],
+  "weight": 1,
+  "style": {
+    "color": "light_purple"
+  },
+  "attributes": [
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "id": "tiered:megrez_armor_generic_durable",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": 1
+      },
+      "optional_equipment_slots": [
+        "head"
+      ]
+    },
+    {
+      "type": "minecraft:generic.armor",
+      "modifier": {
+        "id": "tiered:megrez_armor_generic_armor",
+        "operation": "ADD_VALUE",
+        "amount": 6
+      },
+      "optional_equipment_slots": [
+        "head"
+      ]
+    },
+    {
+      "type": "minecraft:generic.max_health",
+      "modifier": {
+        "id": "tiered:megrez_armor_generic_max_health",
+        "operation": "ADD_VALUE",
+        "amount": 8
+      },
+      "optional_equipment_slots": [
+        "head"
+      ]
+    },
+    {
+      "type": "minecraft:generic.luck",
+      "modifier": {
+        "id": "tiered:megrez_armor_generic_luck",
+        "operation": "ADD_VALUE",
+        "amount": 10
+      },
+      "optional_equipment_slots": [
+        "head"
+      ]
+    }
+  ]
+}

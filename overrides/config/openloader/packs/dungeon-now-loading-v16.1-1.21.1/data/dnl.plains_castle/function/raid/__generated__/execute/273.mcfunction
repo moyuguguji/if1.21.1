@@ -1,7 +1,7 @@
 #built using mc-build (https://github.com/mc-build/mc-build)
 
 execute as @e[type=#dnl.lib:mobs,dx=20,dy=13,dz=20,tag=dnl.raid_mob] at @s run function dnl.plains_castle:raid/__generated__/block/37
-title @a[dx=20,dy=13,dz=20] actionbar {"text":"You Died!","color":"red","italic":false}
+title @a[dx=20,dy=13,dz=20] actionbar {"text":"你阵亡了！","color":"red","italic":false}
 execute as @a[dx=20,dy=13,dz=20] run bossbar set dnl.raidbar0 visible false
 execute as @a[dx=20,dy=13,dz=20] run bossbar set dnl.raidbar1 visible false
 execute as @a[dx=20,dy=13,dz=20] run bossbar set dnl.raidbar2 visible false

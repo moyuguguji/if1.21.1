@@ -1,0 +1,1 @@
+summon stray ~ ~ ~ {Tags:["dnl.mob","dnl.frost_watcher_sword"],PersistenceRequired:1b,HandItems:[{id:"minecraft:iron_sword",count:1},{}],HandDropChances:[0.0f,0.0f],ArmorItems:[{},{},{id:"minecraft:iron_chestplate",count:1},{id:"minecraft:iron_helmet",count:1}],ArmorDropChances:[0.0f,0.0f,0.0f,0.0f]}

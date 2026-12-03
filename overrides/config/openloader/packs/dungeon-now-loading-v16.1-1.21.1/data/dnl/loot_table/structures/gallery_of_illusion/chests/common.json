@@ -172,8 +172,7 @@
               "count": 1
             },
             {
-              "function": "minecraft:enchant_randomly",
-              "enchantments": []
+              "function": "minecraft:enchant_randomly"
             }
           ]
         },
@@ -187,8 +186,7 @@
               "count": 1
             },
             {
-              "function": "minecraft:enchant_randomly",
-              "enchantments": []
+              "function": "minecraft:enchant_randomly"
             }
           ]
         },
@@ -216,8 +214,7 @@
               "count": 1
             },
             {
-              "function": "minecraft:enchant_randomly",
-              "enchantments": []
+              "function": "minecraft:enchant_randomly"
             }
           ]
         },
@@ -231,8 +228,7 @@
               "count": 1
             },
             {
-              "function": "minecraft:enchant_randomly",
-              "enchantments": []
+              "function": "minecraft:enchant_randomly"
             }
           ]
         }

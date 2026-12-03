@@ -17,7 +17,7 @@ let MAX_CHARGES           = 30
 let OVERHEAT_CHARGES      = 30
 let OVERHEAT_DURATION     = 1200
 let MOMENTARY_DURATION    = 100
-let TICKS_REAPPLY         = 35
+let PRECOG_TICKS_REAPPLY  = 35
 
 // ======================== 辅助函数 ========================
 
@@ -26,11 +26,9 @@ function clampCharges(v) {
 }
 
 function clearModEffects(player) {
-    let s = player.server
-    let name = player.gameProfile.name
-    s.runCommandSilent(`effect clear ${name} ${EFFECT_PRECOG}`)
-    s.runCommandSilent(`effect clear ${name} ${EFFECT_MOMENTARY}`)
-    s.runCommandSilent(`effect clear ${name} ${EFFECT_OVERHEAT}`)
+    player.removeEffect(EFFECT_PRECOG)
+    player.removeEffect(EFFECT_MOMENTARY)
+    player.removeEffect(EFFECT_OVERHEAT)
 }
 
 function applyPrecognition(player, charges) {
@@ -87,7 +85,7 @@ function curioTick(player) {
     let isOverheat = player.persistentData.getBoolean(PDK_IS_OVERHEAT)
 
     // 防牛奶清除
-    if (player.server.tickCount % TICKS_REAPPLY === 0) {
+    if (player.server.tickCount % PRECOG_TICKS_REAPPLY === 0) {
         if (isOverheat) {
             let endTime = player.persistentData.getLong(PDK_OVERHEAT_END)
             let remaining = Math.max(0, endTime - now)
@@ -151,7 +149,24 @@ StartupEvents.registry('item', event => {
                     if (!player || !player.isPlayer() || player.level.isClientSide()) return
                     onUnequip(player)
                 })
-                .canEquip((slotContext, stack) => true)
+                .canEquip((slotContext, stack) => {
+                    const player = slotContext.entity()
+                    if (!player || !player.isPlayer()) return true
+                    try {
+                        return !player.isCuriosEquipped('kubejs:imperfect_precognition_eye')
+                    } catch (e) {
+                        return true
+                    }
+                })
+                .canEquipFromUse((slotContext, stack) => {
+                    const player = slotContext.entity()
+                    if (!player || !player.isPlayer()) return true
+                    try {
+                        return !player.isCuriosEquipped('kubejs:imperfect_precognition_eye')
+                    } catch (e) {
+                        return true
+                    }
+                })
                 .canUnequip((slotContext, stack) => true)
         )
 })

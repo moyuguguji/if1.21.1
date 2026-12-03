@@ -1,0 +1,541 @@
+{
+  "id": "ponderer:spectrum_gather_node",
+  "items": [
+    "spectrum:gather_node",
+    "spectrum:fluid_gather_node",
+    "spectrum:omni_gather_node"
+  ],
+  "title": {
+    "zh_cn": "绘彩收集节点",
+    "en_us": "Pastel Gather Nodes"
+  },
+  "structures": [
+    "ponderer:spectrum_gather_node"
+  ],
+  "tags": [],
+  "scenes": [
+    {
+      "id": "usage",
+      "title": {
+        "zh_cn": "功能与使用",
+        "en_us": "Function & Usage"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:spectrum_gather_node",
+          "scale": 0.75,
+          "rotation": 0,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "show_controls",
+          "duration": 50,
+          "point": [
+            4.5,
+            2.9,
+            3.5
+          ],
+          "direction": "down",
+          "action": "right",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "贴附在目标容器上，主动向网络请求内容物存入；右键打开过滤器设定要收集的物品（全能节点支持物品/流体/墨水）。",
+            "en_us": "Place on a destination container to pull items from the network; right-click to set its filter (Omni handles items/fluids/Ink)."
+          },
+          "point": [
+            4.5,
+            2.6,
+            3.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "type": "indicate_success",
+          "blockPos": [
+            1,
+            2,
+            1
+          ]
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            1.5,
+            2.5,
+            1.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 6,
+          "motion": [
+            0,
+            0.01,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 4
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            2.5,
+            2.5,
+            2.17
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 6,
+          "motion": [
+            0,
+            0.01,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 4
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            3.5,
+            2.5,
+            2.83
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 6,
+          "motion": [
+            0,
+            0.01,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 4
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            4.5,
+            2.5,
+            3.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 6,
+          "motion": [
+            0,
+            0.01,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 4
+        },
+        {
+          "type": "indicate_success",
+          "blockPos": [
+            4,
+            2,
+            1
+          ]
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            4.5,
+            2.5,
+            1.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 6,
+          "motion": [
+            0,
+            0.01,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 4
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            4.5,
+            2.5,
+            2.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 6,
+          "motion": [
+            0,
+            0.01,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 4
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            4.5,
+            2.5,
+            3.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 6,
+          "motion": [
+            0,
+            0.01,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 4
+        },
+        {
+          "type": "indicate_success",
+          "blockPos": [
+            7,
+            2,
+            1
+          ]
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            7.5,
+            2.5,
+            1.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 6,
+          "motion": [
+            0,
+            0.01,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 4
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            6.5,
+            2.5,
+            2.17
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 6,
+          "motion": [
+            0,
+            0.01,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 4
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            5.5,
+            2.5,
+            2.83
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 6,
+          "motion": [
+            0,
+            0.01,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 4
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            4.5,
+            2.5,
+            3.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 6,
+          "motion": [
+            0,
+            0.01,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 4
+        },
+        {
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "收集优先级：1. 发送节点 → 2. 供给节点 → 3. 存储节点；连接半径 12 格。",
+            "en_us": "Pull priority: 1. Sender Nodes → 2. Provider Nodes → 3. Storage Nodes; 12-block range."
+          },
+          "point": [
+            4.5,
+            2.7,
+            2.0
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true,
+          "color": "green"
+        },
+        {
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "type": "set_block",
+          "block": "minecraft:lever",
+          "blockProperties": {
+            "face": "wall",
+            "facing": "south",
+            "powered": "false"
+          },
+          "blockPos": [
+            4,
+            1,
+            4
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 12
+        },
+        {
+          "type": "toggle_redstone_power",
+          "blockPos": [
+            4,
+            1,
+            4
+          ],
+          "blockPos2": [
+            4,
+            2,
+            4
+          ],
+          "attachKeyFrame": true
+        },
+        {
+          "type": "indicate_redstone",
+          "blockPos": [
+            4,
+            2,
+            3
+          ]
+        },
+        {
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "接收红石信号时停止请求；可用画笔染色隔离网络。",
+            "en_us": "Redstone power stops requesting; dye with a Paintbrush to separate networks."
+          },
+          "point": [
+            4.5,
+            2.4,
+            3.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true,
+          "color": "red"
+        },
+        {
+          "type": "idle",
+          "duration": 75
+        }
+      ]
+    },
+    {
+      "id": "upgrades",
+      "title": {
+        "zh_cn": "节点升级",
+        "en_us": "Node Upgrades"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:spectrum_gather_node",
+          "scale": 0.75,
+          "rotation": 0,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "show_controls",
+          "duration": 50,
+          "point": [
+            4.5,
+            2.9,
+            3.5
+          ],
+          "direction": "down",
+          "action": "right",
+          "attachKeyFrame": true,
+          "item": "spectrum:pure_azurite"
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            4,
+            2,
+            3
+          ],
+          "nbt": "{outer_ring:\"spectrum:strong_filter\"}",
+          "reDrawBlocks": true
+        },
+        {
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "拥有外环、内环与红石环（右键装、潜行空手右键拆）；粗/纯化石青增加过滤槽位行数。",
+            "en_us": "Outer, inner, and redstone rings (right-click install, sneak-right-click remove); Raw/Pure Azurite expands filter rows."
+          },
+          "point": [
+            4.5,
+            2.6,
+            3.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "type": "text",
+          "duration": 75,
+          "text": {
+            "zh_cn": "蕴血石（×4/×16 批量）、孔雀石（降耗时）、嗡鸣石碎片（×2 速率）；红石环支持纯化红石/煤炭/青金石/石英/幽匿/荧石。",
+            "en_us": "Bloodstone (×4/×16 batch), Malachite (faster travel), Resonance Shard (×2 rate); redstone ring supports Pure Redstone/Coal/Lapis/Quartz/Echo/Glowstone."
+          },
+          "point": [
+            4.5,
+            2.6,
+            3.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 85
+        }
+      ]
+    }
+  ]
+}

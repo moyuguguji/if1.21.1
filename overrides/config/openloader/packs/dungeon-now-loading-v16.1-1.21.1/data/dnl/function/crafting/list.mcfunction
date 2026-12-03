@@ -22,12 +22,6 @@ execute if entity @s[tag=dnl.olympus_gate] run function dnl:crafting/locks/olymp
 
 
 
-### addon ###
-function adn1:crafting/list
-function adn2:crafting/list
-function adn3:crafting/list
-function adn4:crafting/list
-function adn5:crafting/list
 
 
 data merge entity @s {Invulnerable:0b}

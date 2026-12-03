@@ -1,0 +1,865 @@
+{
+  "id": "ponderer:spectrum_vantaclast",
+  "items": [
+    "spectrum:vantaclast"
+  ],
+  "title": {
+    "zh_cn": "蚀彩机",
+    "en_us": "Vantaclast"
+  },
+  "structures": [
+    "ponderer:spectrum_vantaclast"
+  ],
+  "tags": [],
+  "scenes": [
+    {
+      "id": "usage",
+      "title": {
+        "zh_cn": "原理与使用",
+        "en_us": "Mechanics & Usage"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:spectrum_vantaclast",
+          "scale": 0.7,
+          "rotation": 0,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 70,
+          "text": {
+            "zh_cn": "捕色器的升级版，放在彩色树木附近：每秒随机检测水平 ±16 格、同层至上方 5 格（垂直 6 格）内的 1 个方块。",
+            "en_us": "Upgraded Twill placed near colored trees: every second, tests 1 random block within ±16 blocks horizontally and 0 to +5 blocks vertically."
+          },
+          "point": [
+            6.5,
+            1.8,
+            4.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 80
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:black_materia",
+          "blockPos": [
+            4,
+            3,
+            4
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:witch",
+          "pos": [
+            4.5,
+            3.5,
+            4.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 5,
+          "motion": [
+            0,
+            0.02,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:witch",
+          "pos": [
+            5.17,
+            2.9,
+            4.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 5,
+          "motion": [
+            0,
+            0.02,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:witch",
+          "pos": [
+            5.83,
+            2.3,
+            4.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 5,
+          "motion": [
+            0,
+            0.02,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:witch",
+          "pos": [
+            6.5,
+            1.7,
+            4.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 5,
+          "motion": [
+            0,
+            0.02,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            6.5,
+            1.8,
+            4.5
+          ],
+          "distribution": "sphere",
+          "spread": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "count": 5,
+          "duration": 10,
+          "motion": [
+            0,
+            0.06,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 6
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:black_materia",
+          "blockPos": [
+            3,
+            4,
+            4
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:witch",
+          "pos": [
+            3.5,
+            4.5,
+            4.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 5,
+          "motion": [
+            0,
+            0.02,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:witch",
+          "pos": [
+            4.5,
+            3.57,
+            4.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 5,
+          "motion": [
+            0,
+            0.02,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:witch",
+          "pos": [
+            5.5,
+            2.63,
+            4.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 5,
+          "motion": [
+            0,
+            0.02,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:witch",
+          "pos": [
+            6.5,
+            1.7,
+            4.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 5,
+          "motion": [
+            0,
+            0.02,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            6.5,
+            1.8,
+            4.5
+          ],
+          "distribution": "sphere",
+          "spread": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "count": 5,
+          "duration": 10,
+          "motion": [
+            0,
+            0.06,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 6
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:black_materia",
+          "blockPos": [
+            3,
+            3,
+            5
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:witch",
+          "pos": [
+            3.5,
+            3.5,
+            5.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 5,
+          "motion": [
+            0,
+            0.02,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:witch",
+          "pos": [
+            4.5,
+            2.9,
+            5.17
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 5,
+          "motion": [
+            0,
+            0.02,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:witch",
+          "pos": [
+            5.5,
+            2.3,
+            4.83
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 5,
+          "motion": [
+            0,
+            0.02,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:witch",
+          "pos": [
+            6.5,
+            1.7,
+            4.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 5,
+          "motion": [
+            0,
+            0.02,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            6.5,
+            1.8,
+            4.5
+          ],
+          "distribution": "sphere",
+          "spread": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "count": 5,
+          "duration": 10,
+          "motion": [
+            0,
+            0.06,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 6
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:black_materia",
+          "blockPos": [
+            2,
+            5,
+            4
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:witch",
+          "pos": [
+            2.5,
+            5.5,
+            4.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 5,
+          "motion": [
+            0,
+            0.02,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:witch",
+          "pos": [
+            3.83,
+            4.23,
+            4.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 5,
+          "motion": [
+            0,
+            0.02,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:witch",
+          "pos": [
+            5.17,
+            2.97,
+            4.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 5,
+          "motion": [
+            0,
+            0.02,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:witch",
+          "pos": [
+            6.5,
+            1.7,
+            4.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 5,
+          "motion": [
+            0,
+            0.02,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            6.5,
+            1.8,
+            4.5
+          ],
+          "distribution": "sphere",
+          "spread": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "count": 5,
+          "duration": 10,
+          "motion": [
+            0,
+            0.06,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 6
+        },
+        {
+          "type": "indicate_success",
+          "blockPos": [
+            6,
+            1,
+            4
+          ]
+        },
+        {
+          "type": "text",
+          "duration": 80,
+          "text": {
+            "zh_cn": "命中彩色树叶时产出 65,536 点对应颜色墨水（内置总容量 16,777,216），同时将该树叶转化为黑暗物质。",
+            "en_us": "Hitting Colored Leaves generates 65,536 Ink of that color (16,777,216 total capacity) and turns the leaf block into Black Materia."
+          },
+          "point": [
+            3.5,
+            4.0,
+            4.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true,
+          "color": "green"
+        },
+        {
+          "type": "idle",
+          "duration": 85
+        },
+        {
+          "type": "show_controls",
+          "duration": 50,
+          "point": [
+            6.5,
+            2.1,
+            4.5
+          ],
+          "direction": "down",
+          "action": "right",
+          "attachKeyFrame": true,
+          "item": "spectrum:ink_flask"
+        },
+        {
+          "type": "text",
+          "duration": 70,
+          "text": {
+            "zh_cn": "右键打开界面放入墨水容器可提取墨水（可限定单色）。",
+            "en_us": "Right-click to open the GUI and insert an Ink container to extract Ink (optional color filter)."
+          },
+          "point": [
+            6.5,
+            2.0,
+            4.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:ink_node",
+          "blockProperties": {
+            "facing": "up",
+            "lit": "false",
+            "powered": "false"
+          },
+          "blockPos": [
+            6,
+            2,
+            4
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            6,
+            2,
+            4
+          ],
+          "nbt": "{network_uuid:[I;0,0,1,62]}",
+          "reDrawBlocks": true
+        },
+        {
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "type": "set_block",
+          "block": "refined_spectrum:ink_charger",
+          "blockProperties": {
+            "active": "true"
+          },
+          "blockPos": [
+            6,
+            1,
+            7
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:ink_node",
+          "blockProperties": {
+            "facing": "up",
+            "lit": "false",
+            "powered": "false"
+          },
+          "blockPos": [
+            6,
+            2,
+            7
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            6,
+            2,
+            7
+          ],
+          "nbt": "{network_uuid:[I;0,0,1,62]}",
+          "reDrawBlocks": true
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            6.5,
+            2.5,
+            4.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 5,
+          "motion": [
+            0,
+            0.02,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            6.5,
+            2.5,
+            5.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 5,
+          "motion": [
+            0,
+            0.02,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            6.5,
+            2.5,
+            6.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 5,
+          "motion": [
+            0,
+            0.02,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            6.5,
+            2.5,
+            7.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 5,
+          "motion": [
+            0,
+            0.02,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "text",
+          "duration": 75,
+          "text": {
+            "zh_cn": "贴附绘彩墨水节点可将高额墨水输往墨水网络或 RS 墨水终端；持续产墨需不断补充彩色树叶。",
+            "en_us": "Attach a Pastel Ink Node to route high Ink output to machines or an RS Ink Accessor; replant colored trees to sustain production."
+          },
+          "point": [
+            6.5,
+            2.3,
+            6.0
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 85
+        }
+      ]
+    }
+  ]
+}

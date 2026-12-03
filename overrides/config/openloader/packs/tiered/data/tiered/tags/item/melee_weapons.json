@@ -1,0 +1,38 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:swords",
+    "#c:tools/spear",
+    "#c:tools/mace",
+    "#minecraft:enchantable/sword",
+    "#minecraft:enchantable/trident",
+    {
+      "id": "#c:tools/swords",
+      "required": false
+    },
+    {
+      "id": "#c:tools/knife",
+      "required": false
+    },
+    {
+      "id": "#c:tools/knives",
+      "required": false
+    },
+    {
+      "id": "kubejs:evolution_sword",
+      "required": false
+    },
+    {
+      "id": "kubejs:qixing_sword",
+      "required": false
+    },
+    {
+      "id": "kubejs:ruoshui_sword",
+      "required": false
+    },
+    {
+      "id": "kubejs:yecao_sword",
+      "required": false
+    }
+  ]
+}

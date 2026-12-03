@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:amethyst_shard",
+    {
+      "id": "spectrum:spectral_shard",
+      "required": false
+    }
+  ]
+}

@@ -1,9 +1,8 @@
 scoreboard objectives add dist dummy
 scoreboard objectives add math dummy
 
-forceload add 433879 433879
-setblock 6942069 255 6942069 shulker_box
-data remove block 6942069 255 6942069 Items
+# Clean up legacy erroneously forceloaded chunk from older versions
+forceload remove 433879 433879
 
 scoreboard players reset * dist
 

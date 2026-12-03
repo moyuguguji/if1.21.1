@@ -1,0 +1,22 @@
+{
+  "id": "tiered:brisk",
+  "verifiers": [
+    {
+      "tag": "tiered:curios"
+    }
+  ],
+  "weight": 60,
+  "style": {
+    "color": "white"
+  },
+  "attributes": [
+    {
+      "type": "minecraft:generic.movement_speed",
+      "modifier": {
+        "id": "tiered:brisk_generic_movement_speed",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": 0.01
+      }
+    }
+  ]
+}

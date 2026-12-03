@@ -1,0 +1,25 @@
+{
+  "id": "tiered:massive",
+  "verifiers": [
+    {
+      "tag": "tiered:melee_weapons"
+    }
+  ],
+  "weight": 75,
+  "style": {
+    "color": "yellow"
+  },
+  "attributes": [
+    {
+      "type": "cataclysm:additional_critical_damage",
+      "modifier": {
+        "id": "tiered:massive_additional_critical_damage",
+        "operation": "ADD_VALUE",
+        "amount": 18
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    }
+  ]
+}

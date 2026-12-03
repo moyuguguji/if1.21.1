@@ -1,5 +1,5 @@
 ### Bossbar ###
-bossbar add dnl:slimecore {"text":"Slime Core","color":"aqua"}
+bossbar add dnl:slimecore {"text":"史莱姆核心","color":"aqua"}
 bossbar set dnl:slimecore color purple
 bossbar set dnl:slimecore max 10
 bossbar set dnl:slimecore value 10

@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:player_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:custom_name": "{\"translate\":\"Waffle_Wizard_'s Head\",\"color\":\"dark_purple\",\"italic\":false}",
+                "minecraft:lore": [
+                  "{\"translate\":\"[Discord Helper]\",\"color\":\"red\",\"italic\":false}",
+                  "{\"translate\":\"If we shouldn't eat at night, then why\",\"color\":\"gray\",\"italic\":false}",
+                  "{\"translate\":\"is here a light in the fridge?\",\"color\":\"gray\",\"italic\":false}"
+                ],
+                "minecraft:profile": {
+                  "name": "Waffle_Wizard_"
+                }
+              }
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{dnl:{name:\"checkpoint_player_head\",item:1,id:4001}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

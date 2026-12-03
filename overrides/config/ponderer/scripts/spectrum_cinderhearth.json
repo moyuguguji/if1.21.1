@@ -1,0 +1,1062 @@
+{
+  "id": "ponderer:spectrum_cinderhearth",
+  "items": [
+    "spectrum:cinderhearth"
+  ],
+  "title": {
+    "zh_cn": "炼化炉",
+    "en_us": "Cinderhearth"
+  },
+  "structures": [
+    "ponderer:spectrum_cinderhearth",
+    "ponderer:spectrum_cinderhearth_base",
+    "ponderer:spectrum_cinderhearth_up"
+  ],
+  "tags": [],
+  "scenes": [
+    {
+      "id": "structure",
+      "title": {
+        "zh_cn": "结构：炼化炉",
+        "en_us": "Structure: Cinderhearth"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:spectrum_cinderhearth_base",
+          "scale": 1.2,
+          "rotation": 90,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            1,
+            0,
+            1
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            2,
+            0,
+            1
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            1,
+            0,
+            2
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            2,
+            0,
+            2
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            1,
+            0,
+            3
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            2,
+            0,
+            3
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "type": "text",
+          "duration": 55,
+          "text": {
+            "zh_cn": "第 1 层：6 × 磨制玄武岩。",
+            "en_us": "Layer 1: 6 × Polished Basalt."
+          },
+          "point": [
+            2,
+            0.8,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 65
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            1,
+            1,
+            0
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            2,
+            1,
+            0
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            0,
+            1,
+            1
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "minecraft:lava",
+          "blockPos": [
+            1,
+            1,
+            1
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "minecraft:lava",
+          "blockPos": [
+            2,
+            1,
+            1
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            3,
+            1,
+            1
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "minecraft:lava",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "minecraft:lava",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            3,
+            1,
+            2
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            0,
+            1,
+            3
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "minecraft:lava",
+          "blockPos": [
+            1,
+            1,
+            3
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "minecraft:lava",
+          "blockPos": [
+            2,
+            1,
+            3
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            3,
+            1,
+            3
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            1,
+            1,
+            4
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            2,
+            1,
+            4
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "type": "text",
+          "duration": 55,
+          "text": {
+            "zh_cn": "第 2 层：10 × 磨制玄武岩、6 桶熔岩。",
+            "en_us": "Layer 2: 10 × Polished Basalt, 6 bucket(s) of Lava."
+          },
+          "point": [
+            2,
+            1.8,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 65
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            0,
+            2,
+            0
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt_crest",
+          "blockProperties": {
+            "cardinal_facing": "false"
+          },
+          "blockPos": [
+            1,
+            2,
+            0
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt_crest",
+          "blockProperties": {
+            "cardinal_facing": "false"
+          },
+          "blockPos": [
+            2,
+            2,
+            0
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt_crest",
+          "blockProperties": {
+            "cardinal_facing": "true"
+          },
+          "blockPos": [
+            0,
+            2,
+            1
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:amethyst_glass",
+          "blockPos": [
+            1,
+            2,
+            1
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:amethyst_glass",
+          "blockPos": [
+            2,
+            2,
+            1
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            3,
+            2,
+            1
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:amethyst_glass",
+          "blockPos": [
+            2,
+            2,
+            2
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            3,
+            2,
+            2
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt_crest",
+          "blockProperties": {
+            "cardinal_facing": "true"
+          },
+          "blockPos": [
+            0,
+            2,
+            3
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:amethyst_glass",
+          "blockPos": [
+            1,
+            2,
+            3
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:amethyst_glass",
+          "blockPos": [
+            2,
+            2,
+            3
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            3,
+            2,
+            3
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            0,
+            2,
+            4
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt_crest",
+          "blockProperties": {
+            "cardinal_facing": "false"
+          },
+          "blockPos": [
+            1,
+            2,
+            4
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt_crest",
+          "blockProperties": {
+            "cardinal_facing": "false"
+          },
+          "blockPos": [
+            2,
+            2,
+            4
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "type": "text",
+          "duration": 55,
+          "text": {
+            "zh_cn": "第 3 层：5 × 磨制玄武岩、5 × 紫水晶玻璃、4 × 磨制饰纹玄武岩、2 × 磨制饰纹玄武岩。",
+            "en_us": "Layer 3: 5 × Polished Basalt, 5 × Amethyst Glass, 4 × Polished Basalt Crest, 2 × Polished Basalt Crest."
+          },
+          "point": [
+            2,
+            2.8,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 65
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:chiseled_polished_basalt",
+          "blockPos": [
+            0,
+            3,
+            0
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:cinderhearth",
+          "blockPos": [
+            1,
+            3,
+            2
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:chiseled_polished_basalt",
+          "blockPos": [
+            0,
+            3,
+            4
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "type": "text",
+          "duration": 55,
+          "text": {
+            "zh_cn": "第 4 层：2 × 雕纹磨制玄武岩、1 × 炼化炉。",
+            "en_us": "Layer 4: 2 × Chiseled Polished Basalt, 1 × Cinderhearth."
+          },
+          "point": [
+            2,
+            3.8,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 65
+        },
+        {
+          "type": "show_controls",
+          "point": [
+            2,
+            2.5,
+            2.5
+          ],
+          "direction": "down",
+          "item": "spectrum:orange_pigment",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "text",
+          "duration": 55,
+          "text": {
+            "zh_cn": "炼化炉：消耗橙色墨水来熔炼矿石等物品。",
+            "en_us": "Cinderhearth: a blast furnace that consumes Orange Ink to smelt ores and the like."
+          },
+          "point": [
+            2,
+            2.5,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 65
+        },
+        {
+          "type": "idle",
+          "duration": 40
+        }
+      ]
+    },
+    {
+      "id": "usage",
+      "title": {
+        "zh_cn": "功能与使用",
+        "en_us": "Function & Usage"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:spectrum_cinderhearth",
+          "scale": 1.2,
+          "rotation": 90,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "show_controls",
+          "point": [
+            2,
+            2.2,
+            2.5
+          ],
+          "direction": "down",
+          "item": "spectrum:orange_pigment",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "text",
+          "duration": 55,
+          "text": {
+            "zh_cn": "放入矿石与橙色墨水后，右击打开界面。",
+            "en_us": "Feed it ore and Orange Ink, then right-click to open its interface."
+          },
+          "point": [
+            2,
+            2.2,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 65
+        },
+        {
+          "type": "show_controls",
+          "point": [
+            2,
+            2.8,
+            2.5
+          ],
+          "direction": "down",
+          "item": "spectrum:knowledge_gem",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "text",
+          "duration": 55,
+          "text": {
+            "zh_cn": "放入知识宝石后，冶炼获得的经验会存入宝石。",
+            "en_us": "With a Knowledge Gem inserted, all experience from smelting is stored in the gem."
+          },
+          "point": [
+            2,
+            2.8,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 65
+        }
+      ]
+    },
+    {
+      "id": "upgrades",
+      "title": {
+        "zh_cn": "升级组件",
+        "en_us": "Upgrades"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:spectrum_cinderhearth_up",
+          "scale": 1.2,
+          "rotation": 90,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 55,
+          "text": {
+            "zh_cn": "升级组件放置在两个雕纹岩石方块上。",
+            "en_us": "Upgrades go on the two Chiseled blocks."
+          },
+          "point": [
+            2,
+            3.2,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 65
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:upgrade_speed",
+          "blockPos": [
+            0,
+            4,
+            0
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:upgrade_speed",
+          "blockPos": [
+            0,
+            4,
+            4
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "type": "idle",
+          "duration": 40
+        }
+      ]
+    },
+    {
+      "id": "rs_automation",
+      "title": {
+        "zh_cn": "RS 自动化（精致光谱）",
+        "en_us": "RS Automation (Refined Spectrum)"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:spectrum_cinderhearth",
+          "scale": 1.2,
+          "rotation": 90,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "set_block",
+          "block": "refinedstorage:cable",
+          "blockPos": [
+            2,
+            3,
+            2
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            3,
+            2
+          ],
+          "nbt": "{West:1b}",
+          "reDrawBlocks": true
+        },
+        {
+          "type": "idle",
+          "duration": 8
+        },
+        {
+          "type": "set_block",
+          "block": "refinedstorage:autocrafter",
+          "blockProperties": {
+            "active": "true",
+            "direction": "west"
+          },
+          "blockPos": [
+            3,
+            3,
+            2
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            2,
+            3,
+            2
+          ],
+          "nbt": "{West:1b,East:1b}",
+          "reDrawBlocks": true
+        },
+        {
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "用 RS 线缆连接炼化炉（或将自动合成仓直接朝向它），即可接入精致存储网络。",
+            "en_us": "Connect the Cinderhearth with RS Cable (or face an Autocrafter directly into it)."
+          },
+          "point": [
+            2.5,
+            3.7,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "type": "show_controls",
+          "duration": 55,
+          "point": [
+            3.5,
+            4.0,
+            2.5
+          ],
+          "direction": "down",
+          "action": "right",
+          "item": "refinedstorage:pattern",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "在样板终端右侧切换为「炼化炉」模式编码样板，放入同网络的自动合成仓。",
+            "en_us": "In a Pattern Grid, select the Cinderhearth tab on the right to encode a pattern, then place it in an Autocrafter on the same network."
+          },
+          "point": [
+            3.5,
+            3.8,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "type": "indicate_success",
+          "blockPos": [
+            1,
+            3,
+            2
+          ]
+        },
+        {
+          "type": "text",
+          "duration": 70,
+          "text": {
+            "zh_cn": "下单后自动填入材料与墨水并回收产物；亦可用 RS 墨水终端或绘彩墨水节点供墨。",
+            "en_us": "Inserts items and Ink automatically and returns outputs; Ink can also be supplied via RS Ink Accessor or Pastel Ink Nodes."
+          },
+          "point": [
+            1.5,
+            3.9,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true,
+          "color": "green"
+        },
+        {
+          "type": "idle",
+          "duration": 80
+        }
+      ]
+    }
+  ]
+}

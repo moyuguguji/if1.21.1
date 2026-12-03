@@ -4,10 +4,10 @@ function dnl:mobs/olympus/lord_of_olympus/weapon/break_blocks
 ### Move ###
 # - Phase 1 + 2
 execute if score @s dnl.timer matches 1 run effect give @s minecraft:slowness 2 3 true
-execute if score @s dnl.timer matches 1 run data merge entity @s {Attributes:[{id:"minecraft:generic.knockback_resistance",base:1.0d}]}
+execute if score @s dnl.timer matches 1 run attribute @s minecraft:generic.knockback_resistance base set 1.0
 execute if score @s dnl.timer matches 1..40 run particle minecraft:block{block_state:{Name:"minecraft:dirt"}} ~ ~ ~ 0.2 0 0.2 0.1 10 normal
 execute if score @s dnl.timer matches 40 run effect give @s minecraft:speed 3 2 true
-execute if score @s dnl.timer matches 40 run data merge entity @s {Attributes:[{id:"minecraft:generic.knockback_resistance",base:0.0d}]}
+execute if score @s dnl.timer matches 40 run attribute @s minecraft:generic.knockback_resistance base set 0.0
 
 # - Phase 3
 execute if score @s dnl.phase matches 3 if score @s dnl.timer matches 40..100 run setblock ~ ~ ~ minecraft:fire keep

@@ -1,0 +1,39 @@
+{
+  "id": "tiered:ruthless",
+  "verifiers": [
+    {
+      "tag": "minecraft:swords"
+    },
+    {
+      "tag": "tiered:melee_weapons"
+    }
+  ],
+  "weight": 75,
+  "style": {
+    "color": "dark_purple"
+  },
+  "attributes": [
+    {
+      "type": "minecraft:generic.attack_damage",
+      "modifier": {
+        "id": "tiered:ruthless_generic_attack_damage",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": 0.18
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "id": "tiered:ruthless_generic_durable",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": -0.1
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    }
+  ]
+}

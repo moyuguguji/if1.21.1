@@ -1,3 +1,6 @@
+### Ground Item One-Time Classification ###
+execute as @e[type=minecraft:item,tag=!dnl.item_checked] at @s run function dnl:items/on_spawn
+
 ### Old Commands ###
 # alpha music disc
 function dnl:items/music_discs/take_record
@@ -19,4 +22,4 @@ scoreboard players reset @a[scores={dnl.arrowshot=1..}] dnl.arrowshot
 scoreboard players reset @a[scores={dnl.rodclick=1..}] dnl.rodclick
 
 ### Player Death ###
-execute as @a[scores={dnl.playerdeath=1}] as @s run function dnl:items/forbidden_fruits/playerdeath
+execute as @a[scores={dnl.playerdeath=1}] run function dnl:items/forbidden_fruits/playerdeath

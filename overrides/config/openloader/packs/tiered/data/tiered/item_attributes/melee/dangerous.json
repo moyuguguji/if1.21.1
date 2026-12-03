@@ -1,0 +1,47 @@
+{
+  "id": "tiered:dangerous",
+  "verifiers": [
+    {
+      "tag": "tiered:melee_weapons"
+    }
+  ],
+  "weight": 75,
+  "style": {
+    "color": "yellow"
+  },
+  "attributes": [
+    {
+      "type": "combatevolved:crit_chance",
+      "modifier": {
+        "id": "tiered:dangerous_crit_chance",
+        "operation": "ADD_VALUE",
+        "amount": 0.02
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "minecraft:generic.attack_damage",
+      "modifier": {
+        "id": "tiered:dangerous_generic_attack_damage",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": 0.05
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "cataclysm:additional_critical_damage",
+      "modifier": {
+        "id": "tiered:dangerous_additional_critical_damage",
+        "operation": "ADD_VALUE",
+        "amount": 50
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    }
+  ]
+}

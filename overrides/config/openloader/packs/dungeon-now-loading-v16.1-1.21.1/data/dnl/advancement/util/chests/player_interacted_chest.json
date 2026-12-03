@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "spawner_chest": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "nbt": "{Lock:\"Spawner Chest§r\"}",
+                "blocks": "#dnl:chests"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "spawner_chest"
+    ]
+  ],
+  "rewards": {
+    "function": "dnl:util/chests/player_interacted_chest"
+  }
+}

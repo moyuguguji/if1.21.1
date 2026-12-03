@@ -1,0 +1,22 @@
+{
+  "id": "tiered:intrepid",
+  "verifiers": [
+    {
+      "tag": "tiered:curios"
+    }
+  ],
+  "weight": 50,
+  "style": {
+    "color": "light_purple"
+  },
+  "attributes": [
+    {
+      "type": "minecraft:generic.attack_speed",
+      "modifier": {
+        "id": "tiered:intrepid_generic_attack_speed",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": 0.03
+      }
+    }
+  ]
+}

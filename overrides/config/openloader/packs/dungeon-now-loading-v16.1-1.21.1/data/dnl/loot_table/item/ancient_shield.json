@@ -1,0 +1,93 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shield",
+          "functions": [
+            {
+              "function": "minecraft:set_name",
+              "entity": "this",
+              "name": {
+                "translate": "Ancient Shield",
+                "color": "#FFAA00",
+                "italic": false
+              }
+            },
+            {
+              "function": "minecraft:set_lore",
+              "entity": "this",
+              "lore": [
+                {
+                  "translate": "Parry Frame",
+                  "color": "#AAAAAA",
+                  "italic": false
+                },
+                {
+                  "translate": "0.25s-0.5s",
+                  "color": "#555555",
+                  "italic": false
+                },
+                {
+                  "translate": "Counter Stun III",
+                  "color": "#AAAAAA",
+                  "italic": false
+                },
+                {
+                  "translate": "Deals Slowness V and Weakness V for",
+                  "color": "#555555",
+                  "italic": false
+                },
+                {
+                  "translate": "5s on parry.",
+                  "color": "#555555",
+                  "italic": false
+                }
+              ],
+              "mode": "append"
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{dnl:{name:\"ancient_shield\",item:1,id:6001}}"
+            },
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:hide_additional_tooltip": {},
+                "minecraft:banner_patterns": [
+                  {
+                    "pattern": "minecraft:curly_border",
+                    "color": "light_gray"
+                  },
+                  {
+                    "pattern": "minecraft:border",
+                    "color": "gray"
+                  },
+                  {
+                    "pattern": "minecraft:gradient",
+                    "color": "black"
+                  },
+                  {
+                    "pattern": "minecraft:gradient_up",
+                    "color": "black"
+                  },
+                  {
+                    "pattern": "minecraft:rhombus",
+                    "color": "black"
+                  },
+                  {
+                    "pattern": "minecraft:flower",
+                    "color": "gray"
+                  }
+                ],
+                "minecraft:base_color": "white"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

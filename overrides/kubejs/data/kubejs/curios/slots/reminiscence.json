@@ -1,0 +1,6 @@
+{
+  "size": 2,
+  "order": 220,
+  "icon": "kubejs:slot/empty_reminiscence_slot",
+  "validators": ["curios:tag"]
+}

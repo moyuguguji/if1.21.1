@@ -1,5 +1,5 @@
 ### Bossbar ###
-bossbar add dnl:bee_swarm {"text":"Bee Swarm","color":"aqua"}
+bossbar add dnl:bee_swarm {"text":"蜂群","color":"aqua"}
 bossbar set dnl:bee_swarm color purple
 bossbar set dnl:bee_swarm max 6
 bossbar set dnl:bee_swarm value 6

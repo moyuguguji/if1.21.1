@@ -1,0 +1,186 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:nether_star",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:custom_model_data": 4049999
+              }
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{dnl:{name:\"death_star\",item:1,id:9999}}"
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{dnl:{death:16}}"
+            },
+            {
+              "function": "minecraft:set_attributes",
+              "modifiers": [
+                {
+                  "attribute": "minecraft:generic.luck",
+                  "amount": {
+                    "type": "minecraft:score",
+                    "target": "this",
+                    "score": "dnl.eid"
+                  },
+                  "operation": "add_value",
+                  "slot": "feet",
+                  "id": "dnl:loot_attr_8be46f30f4"
+                },
+                {
+                  "attribute": "minecraft:generic.attack_speed",
+                  "amount": {
+                    "type": "minecraft:score",
+                    "target": "this",
+                    "score": "dnl.lid"
+                  },
+                  "operation": "add_value",
+                  "slot": "feet",
+                  "id": "dnl:loot_attr_def74bacbd"
+                }
+              ]
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{dnl:{bossbar_id:0}}",
+              "conditions": [
+                {
+                  "condition": "minecraft:entity_scores",
+                  "entity": "this",
+                  "scores": {
+                    "dnl.bossbar_id": 0
+                  }
+                }
+              ]
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{dnl:{bossbar_id:1}}",
+              "conditions": [
+                {
+                  "condition": "minecraft:entity_scores",
+                  "entity": "this",
+                  "scores": {
+                    "dnl.bossbar_id": 1
+                  }
+                }
+              ]
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{dnl:{bossbar_id:2}}",
+              "conditions": [
+                {
+                  "condition": "minecraft:entity_scores",
+                  "entity": "this",
+                  "scores": {
+                    "dnl.bossbar_id": 2
+                  }
+                }
+              ]
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{dnl:{bossbar_id:3}}",
+              "conditions": [
+                {
+                  "condition": "minecraft:entity_scores",
+                  "entity": "this",
+                  "scores": {
+                    "dnl.bossbar_id": 3
+                  }
+                }
+              ]
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{dnl:{bossbar_id:4}}",
+              "conditions": [
+                {
+                  "condition": "minecraft:entity_scores",
+                  "entity": "this",
+                  "scores": {
+                    "dnl.bossbar_id": 4
+                  }
+                }
+              ]
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{dnl:{bossbar_id:5}}",
+              "conditions": [
+                {
+                  "condition": "minecraft:entity_scores",
+                  "entity": "this",
+                  "scores": {
+                    "dnl.bossbar_id": 5
+                  }
+                }
+              ]
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{dnl:{bossbar_id:6}}",
+              "conditions": [
+                {
+                  "condition": "minecraft:entity_scores",
+                  "entity": "this",
+                  "scores": {
+                    "dnl.bossbar_id": 6
+                  }
+                }
+              ]
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{dnl:{bossbar_id:7}}",
+              "conditions": [
+                {
+                  "condition": "minecraft:entity_scores",
+                  "entity": "this",
+                  "scores": {
+                    "dnl.bossbar_id": 7
+                  }
+                }
+              ]
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{dnl:{bossbar_id:8}}",
+              "conditions": [
+                {
+                  "condition": "minecraft:entity_scores",
+                  "entity": "this",
+                  "scores": {
+                    "dnl.bossbar_id": 8
+                  }
+                }
+              ]
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{dnl:{bossbar_id:9}}",
+              "conditions": [
+                {
+                  "condition": "minecraft:entity_scores",
+                  "entity": "this",
+                  "scores": {
+                    "dnl.bossbar_id": 9
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

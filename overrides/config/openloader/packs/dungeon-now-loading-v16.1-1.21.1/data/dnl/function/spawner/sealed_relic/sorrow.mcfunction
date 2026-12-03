@@ -1,6 +1,5 @@
-#summon item ~ ~2 ~ {NoGravity:1b,Age:-32768,Item:{id:"minecraft:enchanted_book",count:1,tag:{display:{Name:'{"text":"Sealed Relic","color":"aqua","italic":false}',Lore:['{"text":"Curse of Sorrow","color":"red","italic":false}','{"translate":""}','{"text":"\"Causes the ghastly tears to","color":"gray","italic":false}','{"text":"fall endlessly. Lightning","color":"gray","italic":false}','{"text":"strikes the land more often\"","color":"gray","italic":false}']},SealedRelic:1b,Enchantments:[{}],StoredEnchantments:[{}]}}}
-summon item ~ ~2 ~ {NoGravity:1b,Age:-32768,Item:{id:"minecraft:enchanted_book",count:1,components:{"minecraft:custom_name":'{"text":"Sealed Relic","color":"aqua","italic":false}',"minecraft:lore":['{"text":"Curse of Sorrow","color":"red","italic":false}'],"minecraft:custom_data":{SealedRelic:1b},"minecraft:enchantments":{"levels":{}},"minecraft:stored_enchantments":{"levels":{}}}}}
 
+summon minecraft:item ~ ~2 ~ {Tags:["dnl.sealed_relic_book"],NoGravity:1b,Age:-32768,Item:{id:"minecraft:enchanted_book",count:1,components:{"minecraft:custom_name":'{"text":"封印圣物","color":"aqua","italic":false}',"minecraft:lore":['{"text":"悲恸之诅咒","color":"red","italic":false}','{"text":"","italic":false}','{"text":"“令幽魂之泪无尽坠落，","color":"gray","italic":false}','{"text":"雷霆将更加频繁地","color":"gray","italic":false}','{"text":"劈向这片大地。”","color":"gray","italic":false}'],"minecraft:custom_data":{SealedRelic:1b},"minecraft:enchantment_glint_override":true}}}
 
 ### Tag Change ###
 tag @s add dnl.mob

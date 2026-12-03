@@ -1,0 +1,28 @@
+{
+  "id": "tiered:zealous",
+  "verifiers": [
+    {
+      "tag": "minecraft:swords"
+    },
+    {
+      "tag": "tiered:melee_weapons"
+    }
+  ],
+  "weight": 80,
+  "style": {
+    "color": "white"
+  },
+  "attributes": [
+    {
+      "type": "combatevolved:crit_chance",
+      "modifier": {
+        "id": "tiered:zealous_crit_chance",
+        "operation": "ADD_VALUE",
+        "amount": 0.05
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "functions": [
+            {
+              "function": "minecraft:set_name",
+              "entity": "this",
+              "name": {
+                "translate": "Fleshbone Sword",
+                "color": "#FFAA00",
+                "italic": false
+              }
+            },
+            {
+              "function": "minecraft:set_lore",
+              "entity": "this",
+              "lore": [
+                {
+                  "translate": "Undead Stun",
+                  "color": "#AAAAAA",
+                  "italic": false
+                },
+                {
+                  "translate": "Deals Slowness III for 2 seconds",
+                  "color": "#555555",
+                  "italic": false
+                },
+                {
+                  "translate": "on undead mobs.",
+                  "color": "#555555",
+                  "italic": false
+                }
+              ],
+              "mode": "append"
+            },
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:custom_model_data": 4041003
+              }
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{dnl:{name:\"fleshbone_sword\",item:1,id:1003}}"
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{dnl:{tier:1}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

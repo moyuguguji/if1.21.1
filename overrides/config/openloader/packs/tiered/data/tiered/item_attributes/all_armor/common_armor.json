@@ -1,0 +1,28 @@
+{
+  "id": "tiered:common_armor",
+  "verifiers": [
+    {
+      "tag": "c:armors"
+    }
+  ],
+  "weight": 300,
+  "style": {
+    "color": "gray"
+  },
+  "attributes": [
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "id": "tiered:common_armor_generic_durable",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": 0.1
+      },
+      "optional_equipment_slots": [
+        "feet",
+        "legs",
+        "chest",
+        "head"
+      ]
+    }
+  ]
+}

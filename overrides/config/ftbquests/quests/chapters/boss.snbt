@@ -202,17 +202,6 @@
 			y: 0.5d
 		}
 		{
-			id: "6F18EBEACC10858B"
-			tasks: [{
-				entity: "cataclysm:the_watcher"
-				id: "5649AF214C039E51"
-				type: "kill"
-				value: 1L
-			}]
-			x: -3.0d
-			y: 6.5d
-		}
-		{
 			dependencies: ["6CEFEF20C232F7CC"]
 			id: "33187C8DF95247F2"
 			tasks: [{
@@ -363,6 +352,26 @@
 			}]
 			x: -5.5d
 			y: 2.0d
+		}
+		{
+			icon: {
+				id: "catalyst:starlight_communicator"
+			}
+			id: "7366E97B99B47DF1"
+			rewards: [{
+				id: "4389E6AD0B171EA3"
+				item: {
+					count: 1
+					id: "catalyst:starlight_communicator"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "156EC575D78EB4BE"
+				type: "checkmark"
+			}]
+			x: -8.0d
+			y: 5.0d
 		}
 	]
 }

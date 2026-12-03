@@ -23,7 +23,7 @@ NetworkEvents.dataReceived('evo_sword_info', event => {
 })
 
 ItemEvents.modifyTooltips(event => {
-    event.modifyAll(tooltip => {
+    event.modify('kubejs:evolution_sword', tooltip => {
         tooltip.dynamic('evo_sword_info')
     })
 })

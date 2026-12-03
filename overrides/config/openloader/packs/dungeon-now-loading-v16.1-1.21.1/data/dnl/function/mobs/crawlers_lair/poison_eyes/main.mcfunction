@@ -27,12 +27,12 @@ execute as @s[scores={dnl.variable=140}] at @s if entity @a run function dnl:mob
 # Poison Aura #
 execute at @s[tag=dnl.poison_aura,scores={dnl.variable=120..}] run particle minecraft:item{item:{id:"minecraft:green_dye",count:1}} ~ ~ ~ 0.5 0.5 0.5 0.00001 20
 effect give @s[tag=dnl.poison_aura,scores={dnl.variable=120}] minecraft:slowness 3 100 true
-execute at @s[tag=dnl.poison_aura,scores={dnl.variable=200}] run summon area_effect_cloud ~ ~ ~ {Radius:3f,Duration:40,Age:40,WaitTime:40,Color:5149489,custom_effects:[{id:"minecraft:poison",amplifier:1,duration:40}]}
+execute at @s[tag=dnl.poison_aura,scores={dnl.variable=200}] run summon area_effect_cloud ~ ~ ~ {Radius:3f,Duration:40,Age:40,WaitTime:40,potion_contents:{custom_color:5149489,custom_effects:[{id:"minecraft:poison",amplifier:1b,duration:40}]}}
 tag @s[tag=dnl.poison_aura,scores={dnl.variable=200}] remove dnl.poison_aura
 
 # Web Armor #
 execute at @s[tag=dnl.web_armor,scores={dnl.variable=120..}] run particle minecraft:item{item:{id:"minecraft:string",count:1}} ~ ~ ~ 0.2 0.2 0.2 0.00001 20
-effect give @s[tag=dnl.poison_aura,scores={dnl.variable=120}] minecraft:slowness 3 100 true
+effect give @s[tag=dnl.web_armor,scores={dnl.variable=120}] minecraft:slowness 3 100 true
 execute at @s[tag=dnl.web_armor,scores={dnl.variable=180..200}] run fill ~ ~ ~ ~ ~ ~ minecraft:cobweb replace minecraft:air
 tag @s[tag=dnl.web_armor,scores={dnl.variable=200}] remove dnl.web_armor
 

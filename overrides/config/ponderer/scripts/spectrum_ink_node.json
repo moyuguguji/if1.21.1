@@ -1,0 +1,485 @@
+{
+  "id": "ponderer:spectrum_ink_node",
+  "items": [
+    "spectrum:ink_node"
+  ],
+  "title": {
+    "zh_cn": "绘彩墨水节点",
+    "en_us": "Pastel Ink Node"
+  },
+  "structures": [
+    "ponderer:spectrum_ink_node"
+  ],
+  "tags": [],
+  "scenes": [
+    {
+      "id": "usage",
+      "title": {
+        "zh_cn": "墨水共享与传输",
+        "en_us": "Ink Sharing & Transfer"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:spectrum_ink_node",
+          "scale": 0.75,
+          "rotation": 0,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "贴附在含墨水储槽的装置上（拾色器、捕色器、蚀彩机、炼化炉、RS 墨水终端等）。",
+            "en_us": "Place on Ink-capable blocks (Color Picker, Twill, Vantaclast, Cinderhearth, RS Ink Accessor, etc.)."
+          },
+          "point": [
+            1.5,
+            2.5,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            1.5,
+            2.5,
+            2.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 6,
+          "motion": [
+            0,
+            0.01,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 4
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            2.25,
+            2.5,
+            2.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 6,
+          "motion": [
+            0,
+            0.01,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 4
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            3.0,
+            2.5,
+            2.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 6,
+          "motion": [
+            0,
+            0.01,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 4
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            3.75,
+            2.5,
+            2.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 6,
+          "motion": [
+            0,
+            0.01,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 4
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            4.5,
+            2.5,
+            2.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 6,
+          "motion": [
+            0,
+            0.01,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 4
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            4.5,
+            2.5,
+            2.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 6,
+          "motion": [
+            0,
+            0.01,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 4
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            5.25,
+            2.5,
+            2.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 6,
+          "motion": [
+            0,
+            0.01,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 4
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            6.0,
+            2.5,
+            2.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 6,
+          "motion": [
+            0,
+            0.01,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 4
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            6.75,
+            2.5,
+            2.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 6,
+          "motion": [
+            0,
+            0.01,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 4
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            7.5,
+            2.5,
+            2.5
+          ],
+          "distribution": "point",
+          "spread": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "count": 2,
+          "duration": 6,
+          "motion": [
+            0,
+            0.01,
+            0
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 4
+        },
+        {
+          "type": "indicate_success",
+          "blockPos": [
+            7,
+            1,
+            2
+          ]
+        },
+        {
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "网络内所有墨水节点每刻均衡共享墨水，自动从高储量流向低储量；连接半径 12 格，可用连接节点延长距离。",
+            "en_us": "Equalizes Ink across all connected Ink Nodes every tick from abundant to scarce; 12-block range, extendable via Connection Nodes."
+          },
+          "point": [
+            4.5,
+            2.7,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true,
+          "color": "green"
+        },
+        {
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "贴附在 RS 墨水终端上时，可按其模式（充墨/抽墨/平衡）在绘彩墨水网络与 RS 存储间自动互通墨水。",
+            "en_us": "Attached to an RS Ink Accessor, it automatically imports, exports, or balances Ink with your RS network per its mode."
+          },
+          "point": [
+            7.5,
+            1.8,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 75
+        }
+      ]
+    },
+    {
+      "id": "redstone_coloring",
+      "title": {
+        "zh_cn": "红石与染色",
+        "en_us": "Redstone & Coloring"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:spectrum_ink_node",
+          "scale": 0.75,
+          "rotation": 0,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "set_block",
+          "block": "minecraft:lever",
+          "blockProperties": {
+            "face": "wall",
+            "facing": "south",
+            "powered": "false"
+          },
+          "blockPos": [
+            1,
+            1,
+            3
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 12
+        },
+        {
+          "type": "toggle_redstone_power",
+          "blockPos": [
+            1,
+            1,
+            3
+          ],
+          "blockPos2": [
+            1,
+            2,
+            3
+          ],
+          "attachKeyFrame": true
+        },
+        {
+          "type": "indicate_redstone",
+          "blockPos": [
+            1,
+            2,
+            2
+          ]
+        },
+        {
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "接收红石信号时断开相连装置的墨水共享；红石环支持纯化红石/煤炭/青金石/荧石等升级。",
+            "en_us": "Redstone power disconnects Ink sharing for that block; supports Pure Redstone/Coal/Lapis/Glowstone redstone-ring upgrades."
+          },
+          "point": [
+            1.5,
+            2.4,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true,
+          "color": "red"
+        },
+        {
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "type": "show_controls",
+          "duration": 50,
+          "point": [
+            1.5,
+            2.9,
+            2.5
+          ],
+          "direction": "down",
+          "action": "right",
+          "attachKeyFrame": true,
+          "item": "spectrum:paintbrush"
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            1,
+            2,
+            2
+          ],
+          "nbt": "{color_id:\"spectrum:cyan\"}",
+          "reDrawBlocks": true
+        },
+        {
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "使用画笔染色后，仅同色节点互联，可隔离不同墨水网络。",
+            "en_us": "Dye with a Paintbrush so only matching colors share Ink."
+          },
+          "point": [
+            1.5,
+            2.5,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        }
+      ]
+    }
+  ]
+}

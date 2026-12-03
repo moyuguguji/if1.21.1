@@ -1,7 +1,8 @@
+
 ### Bossbar ###
-bossbar add dnl:guardian_ghast {"text":"Sisters of Sorrow","color":"aqua"}
+bossbar add dnl:guardian_ghast {"text":"▪ ☠ ","color":"#FFAA00","italic":false,"extra":[{"text":"悲恸姐妹","color":"aqua"},{"text":" ☠ ▪","color":"#FFAA00"}]}
 bossbar set dnl:guardian_ghast color purple
-bossbar set dnl:guardian_ghast players @a
+bossbar set dnl:guardian_ghast players @a[distance=..80]
 bossbar set dnl:guardian_ghast max 12
 bossbar set dnl:guardian_ghast value 12
 bossbar set dnl:guardian_ghast style notched_12

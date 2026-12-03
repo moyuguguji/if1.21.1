@@ -1,7 +1,7 @@
-stopsound @s master minecraft:dnl.hivenest.bee_swarm
-stopsound @s master minecraft:dnl.temple_of_tears.ambient
-stopsound @s master minecraft:dnl.temple_of_tears.boss
-stopsound @s master minecraft:dnl.unused.welcome_to_hell
+stopsound @s master dnl:jake_williams.bees
+stopsound @s master dnl:ruddymuddyclod.woodland_fountain
+stopsound @s master dnl:ruddymuddyclod.meirah
+stopsound @s master dnl:jake_williams.welcome_to_hell
 
 schedule clear dnl:music/unused/welcome_to_hell
 schedule clear dnl:musci/hiveneset/bee_swarm

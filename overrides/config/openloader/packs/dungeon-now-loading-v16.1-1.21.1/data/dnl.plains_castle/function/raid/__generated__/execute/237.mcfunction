@@ -2,7 +2,7 @@
 
 execute at @s run function dnl.plains_castle:raid/__generated__/execute/238
 title @a[dx=20,dy=13,dz=20] actionbar {"text":""}
-title @a[dx=20,dy=13,dz=20] actionbar {"text":"Challenge Complete!","color":"gold","italic":false}
+title @a[dx=20,dy=13,dz=20] actionbar {"text":"挑战完成！","color":"gold","italic":false}
 scoreboard players reset @s dnl.timer
 scoreboard players reset @s dnl.second
 execute as @a[dx=20,dy=13,dz=20] run bossbar set dnl.raidbar0 visible false

@@ -1,19 +1,17 @@
 /**
- * 不完善的预知眼 — 服务端事件（攻击时施加瞬间的预知）
- * 顶层 NativeEvents 注册所需类本地声明(不依赖加载顺序)
+ * 不完善的预知眼 — 服务端事件(攻击时施加瞬间的预知)
+ * Java 类引用见 util/import.js($LivingIncomingDamageEvent)
  */
 
-let $LivingIncomingDamageEvent = Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent')
-
 NativeEvents.onEvent($LivingIncomingDamageEvent, event => {
-    let source = event.source
+    const source = event.source
     if (!source) return
 
     // 仅处理玩家造成的伤害
-    let attacker = source.player
+    const attacker = source.player
     if (!attacker || !attacker.isPlayer() || attacker === event.entity) return
 
-    // 装备了预知眼
+    // 装备了预知眼且未过热
     if (!attacker.potionEffects.isActive('kubejs:precognition_eye')) return
     if (attacker.persistentData.getBoolean(PD_KEY_IS_OVERHEAT)) return
 

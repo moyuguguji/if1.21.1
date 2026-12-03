@@ -59,7 +59,7 @@
           "functions": [
             {
               "function": "minecraft:enchant_randomly",
-              "enchantments": [
+              "options": [
                 "minecraft:bane_of_arthropods"
               ]
             }

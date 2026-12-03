@@ -1,0 +1,114 @@
+{
+  "id": "tiered:epic_armor",
+  "verifiers": [
+    {
+      "tag": "c:armors"
+    }
+  ],
+  "weight": 80,
+  "style": {
+    "color": "dark_purple"
+  },
+  "attributes": [
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "id": "tiered:epic_armor_generic_durable",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": 0.3
+      },
+      "optional_equipment_slots": [
+        "feet",
+        "legs",
+        "chest",
+        "head"
+      ]
+    },
+    {
+      "type": "minecraft:generic.armor",
+      "modifier": {
+        "id": "tiered:epic_armor_generic_armor",
+        "operation": "ADD_VALUE",
+        "amount": 4
+      },
+      "optional_equipment_slots": [
+        "feet",
+        "legs",
+        "chest",
+        "head"
+      ]
+    },
+    {
+      "type": "minecraft:generic.armor_toughness",
+      "modifier": {
+        "id": "tiered:epic_armor_generic_armor_toughness",
+        "operation": "ADD_VALUE",
+        "amount": 1.25
+      },
+      "optional_equipment_slots": [
+        "feet",
+        "legs",
+        "chest",
+        "head"
+      ]
+    },
+    {
+      "type": "minecraft:generic.max_health",
+      "modifier": {
+        "id": "tiered:epic_armor_generic_max_health",
+        "operation": "ADD_VALUE",
+        "amount": 1
+      },
+      "optional_equipment_slots": [
+        "feet",
+        "legs",
+        "chest",
+        "head"
+      ]
+    },
+    {
+      "type": "artifacts:generic.invincibility_ticks",
+      "modifier": {
+        "id": "tiered:epic_armor_generic_invincibility_ticks",
+        "operation": "ADD_VALUE",
+        "amount": 3
+      },
+      "optional_equipment_slots": [
+        "feet"
+      ]
+    },
+    {
+      "type": "artifacts:generic.sprinting_speed",
+      "modifier": {
+        "id": "tiered:epic_armor_generic_sprinting_speed",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": 0.1
+      },
+      "optional_equipment_slots": [
+        "legs"
+      ]
+    },
+    {
+      "type": "additionalentityattributes:generic.magic_protection",
+      "modifier": {
+        "id": "tiered:epic_armor_generic_magic_protection",
+        "operation": "ADD_VALUE",
+        "amount": 3.25
+      },
+      "optional_equipment_slots": [
+        "chest"
+      ]
+    },
+    {
+      "type": "minecraft:generic.luck",
+      "modifier": {
+        "id": "tiered:epic_armor_generic_luck",
+        "operation": "ADD_VALUE",
+        "amount": 2.5
+      },
+      "optional_equipment_slots": [
+        "head"
+      ]
+    }
+  ]
+}

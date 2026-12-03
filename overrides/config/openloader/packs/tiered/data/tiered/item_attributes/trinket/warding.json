@@ -1,0 +1,30 @@
+{
+  "id": "tiered:warding",
+  "verifiers": [
+    {
+      "tag": "tiered:curios"
+    }
+  ],
+  "weight": 50,
+  "style": {
+    "color": "dark_purple"
+  },
+  "attributes": [
+    {
+      "type": "minecraft:generic.armor",
+      "modifier": {
+        "id": "tiered:warding_generic_armor",
+        "operation": "ADD_VALUE",
+        "amount": 4
+      }
+    },
+    {
+      "type": "minecraft:generic.armor_toughness",
+      "modifier": {
+        "id": "tiered:warding_generic_armor_toughness",
+        "operation": "ADD_VALUE",
+        "amount": 2
+      }
+    }
+  ]
+}

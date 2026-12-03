@@ -298,5 +298,8 @@
   "sophisticatedcore.configuration.sortButtonsPosition.title_line_right": "标题行右侧",
   "sophisticatedcore.configuration.sortButtonsPosition.below_upgrades": "升级项下方",
   "sophisticatedcore.configuration.sortButtonsPosition.below_upgrade_tabs": "升级标签页下方",
-  "sophisticatedcore.configuration.sortButtonsPosition.hidden": "隐藏"
+  "sophisticatedcore.configuration.sortButtonsPosition.hidden": "隐藏",
+  "item.sophisticatedcore.storage.tooltip.fluid_xp": "%s 经验等级 %s",
+  "item.sophisticatedcore.storage.tooltip.fluid_with_capacity": "%s / %s mB %s",
+  "item.sophisticatedcore.storage.tooltip.fluid_xp_with_capacity": "%s / %s 经验等级 %s"
 }

@@ -1,0 +1,47 @@
+{
+  "id": "tiered:savage",
+  "verifiers": [
+    {
+      "tag": "tiered:melee_weapons"
+    }
+  ],
+  "weight": 75,
+  "style": {
+    "color": "yellow"
+  },
+  "attributes": [
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "id": "tiered:savage_generic_durable",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": 0.1
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "minecraft:generic.attack_damage",
+      "modifier": {
+        "id": "tiered:savage_generic_attack_damage",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": 0.1
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "cataclysm:additional_critical_damage",
+      "modifier": {
+        "id": "tiered:savage_additional_critical_damage",
+        "operation": "ADD_VALUE",
+        "amount": 10
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    }
+  ]
+}

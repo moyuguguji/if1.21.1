@@ -12,30 +12,6 @@
 	quest_links: [ ]
 	quests: [
 		{
-			id: "60BE35D57C41D532"
-			tasks: [{
-				id: "0177D786E2FE3F53"
-				item: { count: 1, id: "fargo_soul:cosmic_crucible" }
-				type: "item"
-			}]
-			x: -3.0d
-			y: 12.0d
-		}
-		{
-			dependencies: ["60BE35D57C41D532"]
-			hide_dependency_lines: true
-			id: "57C010F4D395EDBA"
-			tasks: [{
-				id: "5FCA2AAEABBACD30"
-				item: { count: 1, id: "fargo_soul:soul" }
-				type: "item"
-			}]
-			x: -3.0d
-			y: 10.5d
-		}
-		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "57BE9878D5C893C2"
 			tasks: [{
 				id: "0104DD68F36C2395"
@@ -46,8 +22,6 @@
 			y: 7.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "4822BBD18F79BE22"
 			tasks: [{
 				id: "335359D88B33BA9E"
@@ -58,8 +32,6 @@
 			y: 6.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "7CB8FC5144F2CC13"
 			tasks: [{
 				id: "6B8C4CA3D0E0B710"
@@ -70,8 +42,6 @@
 			y: 4.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "47C596460123B2B0"
 			tasks: [{
 				id: "79883A4407C07D85"
@@ -82,8 +52,6 @@
 			y: 9.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "35E6972849E9F884"
 			tasks: [{
 				id: "6197311AAEA1E71C"
@@ -94,8 +62,6 @@
 			y: 3.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "1D8783521FABCCD7"
 			tasks: [{
 				id: "2949BD7A3077CA5F"
@@ -106,8 +72,6 @@
 			y: 8.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "2BC2DF161C41AE17"
 			tasks: [{
 				id: "25D5EB40C91E2775"
@@ -118,8 +82,6 @@
 			y: 5.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "005ADB81E38D0BD4"
 			tasks: [{
 				id: "098DD97B327848F8"
@@ -130,8 +92,6 @@
 			y: 3.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "3755E867519BA584"
 			tasks: [{
 				id: "5BB708CDE5F026BF"
@@ -142,8 +102,6 @@
 			y: 4.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "19C821025CD36EE9"
 			tasks: [{
 				id: "7AA2213DCC8550A5"
@@ -154,8 +112,6 @@
 			y: 5.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "4C7F4A0B2DB0738F"
 			tasks: [{
 				id: "16B8072019C7DA47"
@@ -166,8 +122,6 @@
 			y: 6.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "32E4F121979E8A30"
 			tasks: [{
 				id: "3C475190BB4F5847"
@@ -178,8 +132,6 @@
 			y: 7.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "5EC444D6E61E3B28"
 			tasks: [{
 				id: "5FA2F9779E30B0B3"
@@ -190,8 +142,6 @@
 			y: 8.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "11D0B6AA61EE36A7"
 			tasks: [{
 				id: "57F2F2404D2BA71E"
@@ -202,8 +152,6 @@
 			y: 3.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "07D4169C46EA8C38"
 			tasks: [{
 				id: "4ED12621F9201266"
@@ -214,8 +162,6 @@
 			y: 5.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "58F3A6B2E6D2CD86"
 			tasks: [{
 				id: "7BA2942064890A78"
@@ -226,8 +172,6 @@
 			y: 4.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "5EB5C4110AA42B96"
 			tasks: [{
 				id: "61B1B473F56AED14"
@@ -238,8 +182,6 @@
 			y: 6.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "23A9A7E6635B3309"
 			tasks: [{
 				id: "26115A26742958DD"
@@ -250,8 +192,6 @@
 			y: 7.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "0941B317277F2A0D"
 			tasks: [{
 				id: "249C821D35808215"
@@ -262,8 +202,6 @@
 			y: 3.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "4CE3A55C2ABAAF1D"
 			tasks: [{
 				id: "3F902410A68119F9"
@@ -274,8 +212,6 @@
 			y: 4.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "08D4D94E8D48868D"
 			tasks: [{
 				id: "7C243F707BC042E8"
@@ -286,8 +222,6 @@
 			y: 5.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "5C0B8348CFAE79E2"
 			tasks: [{
 				id: "10D629C1E5171C5B"
@@ -298,8 +232,6 @@
 			y: 6.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "6F41650C1341AD1C"
 			tasks: [{
 				id: "7EEC1023594DC533"
@@ -310,8 +242,6 @@
 			y: 7.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "501DB8474CE51602"
 			tasks: [{
 				id: "1A78AA3052CE3B47"
@@ -322,8 +252,6 @@
 			y: 8.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "0C2E581C04A31D71"
 			tasks: [{
 				id: "0C9DE76CC943C745"
@@ -334,8 +262,6 @@
 			y: 9.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "56715E0FEA15FC1C"
 			tasks: [{
 				id: "3EF8F82F6B5BED5D"
@@ -346,8 +272,6 @@
 			y: 3.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "259464F2CC145C86"
 			tasks: [{
 				id: "35EA285093F3438F"
@@ -358,8 +282,6 @@
 			y: 4.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "77D02BDA040F4FE3"
 			tasks: [{
 				id: "7C8E71EF8140A11B"
@@ -370,8 +292,6 @@
 			y: 5.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "79DFEDA599CD1E90"
 			tasks: [{
 				id: "37ACFDEC3C3F70FF"
@@ -382,8 +302,6 @@
 			y: 6.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "24FCCF9BEC6F10CE"
 			tasks: [{
 				id: "424DDF734340B416"
@@ -394,8 +312,6 @@
 			y: 7.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "67949AD2B518C634"
 			tasks: [{
 				id: "27319D5A026A5AB9"
@@ -406,8 +322,6 @@
 			y: 3.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "23929515E7CECC66"
 			tasks: [{
 				id: "6BF0416FF66669B9"
@@ -418,8 +332,6 @@
 			y: 4.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "09F5F3B2777C555D"
 			tasks: [{
 				id: "5E366A7F40CB6AE6"
@@ -430,8 +342,6 @@
 			y: 5.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "0BD76E12B5CB0C75"
 			tasks: [{
 				id: "2E3D009CECD7060C"
@@ -442,8 +352,6 @@
 			y: 6.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "30EDADC495357E2E"
 			tasks: [{
 				id: "5D2D4DB988826DA9"
@@ -454,8 +362,6 @@
 			y: 7.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "5499E8CC3CE7464E"
 			tasks: [{
 				id: "468BFEBF23106080"
@@ -466,8 +372,6 @@
 			y: 8.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "78C0EFFBE6E469B7"
 			tasks: [{
 				id: "3A1255D921A98940"
@@ -478,8 +382,6 @@
 			y: 9.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "1A7F28C7D6FA3C2E"
 			tasks: [{
 				id: "01174D3C315E817E"
@@ -490,8 +392,6 @@
 			y: 3.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "1C9D9CB23F6A7042"
 			tasks: [{
 				id: "658BD77A73358560"
@@ -502,8 +402,6 @@
 			y: 4.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "052190EDBBB41D97"
 			tasks: [{
 				id: "640C018B7A125322"
@@ -514,8 +412,6 @@
 			y: 5.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "0CB2391FBED8C786"
 			tasks: [{
 				id: "10A7CDCD3445D2B7"
@@ -526,8 +422,6 @@
 			y: 6.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "560F1F3FCBD576E6"
 			tasks: [{
 				id: "3A066D8B31241EBC"
@@ -538,8 +432,6 @@
 			y: 7.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "0D9165EB4210301D"
 			tasks: [{
 				id: "5E9A2B4EBF2197E7"
@@ -550,8 +442,6 @@
 			y: 3.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "009963C59E1035D9"
 			tasks: [{
 				id: "633A4AD3BCACD7A1"
@@ -562,8 +452,6 @@
 			y: 4.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "31290E9DF4C7398B"
 			tasks: [{
 				id: "2632EE5A042ECCDD"
@@ -574,8 +462,6 @@
 			y: 5.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "050598F283C3E8CB"
 			tasks: [{
 				id: "57CD35E071C20C31"
@@ -586,8 +472,6 @@
 			y: 6.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "24337237D7499800"
 			tasks: [{
 				id: "5D75B90D4D700F2F"
@@ -598,8 +482,6 @@
 			y: 7.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "6E9E07A4CF8B3CFC"
 			tasks: [{
 				id: "679053E3BFB65D33"
@@ -610,8 +492,6 @@
 			y: 8.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "658788492398DFEA"
 			tasks: [{
 				id: "317A714474B676A6"
@@ -622,8 +502,6 @@
 			y: 3.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "700DA252A1CC1C37"
 			tasks: [{
 				id: "350F95709E9D8363"
@@ -634,8 +512,6 @@
 			y: 4.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "50E7FEABBC4F410D"
 			tasks: [{
 				id: "037407FDCB3D245A"
@@ -646,8 +522,6 @@
 			y: 5.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "10956DF85BA5957A"
 			tasks: [{
 				id: "1BE04AD1EE01D10E"
@@ -658,8 +532,6 @@
 			y: 6.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "0204D0BD6244261A"
 			tasks: [{
 				id: "433F041DABACBB64"
@@ -670,8 +542,6 @@
 			y: 7.5d
 		}
 		{
-			dependencies: ["57C010F4D395EDBA"]
-			hide_dependency_lines: true
 			id: "133FBBED81C2B6C9"
 			tasks: [{
 				id: "4E8D9A21A0D24110"
@@ -873,6 +743,303 @@
 				type: "item"
 			}]
 			x: -3.0d
+			y: 1.0d
+		}
+		{
+			id: "5ED426F10E0A6163"
+			tasks: [{
+				id: "7E4EFD4305B9F0E2"
+				item: { count: 1, id: "twilightsoul:fire_iron_soul" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.5d
+		}
+		{
+			id: "5D4B0C8EF627550A"
+			tasks: [{
+				id: "59B1C025426C3206"
+				item: { count: 1, id: "twilightsoul:giant_soul" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 4.5d
+		}
+		{
+			id: "16C1661188A4832C"
+			tasks: [{
+				id: "4F547BB54AB2D4A7"
+				item: { count: 1, id: "twilightsoul:iron_wood_soul" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 5.5d
+		}
+		{
+			id: "36279CFE8D928E7B"
+			tasks: [{
+				id: "0FD920211199026C"
+				item: { count: 1, id: "twilightsoul:keeper_soul" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 6.5d
+		}
+		{
+			id: "6D9929E736340B4E"
+			tasks: [{
+				id: "37929F37B72FC325"
+				item: { count: 1, id: "twilightsoul:life_soul" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 7.5d
+		}
+		{
+			id: "6F2110CB48341904"
+			tasks: [{
+				id: "52028C7AB4778820"
+				item: { count: 1, id: "twilightsoul:moonlight_soul" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 8.5d
+		}
+		{
+			id: "3F1705E922045FDD"
+			tasks: [{
+				id: "2896FF3BF6DA5E85"
+				item: { count: 1, id: "twilightsoul:steel_leaf_soul" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"5ED426F10E0A6163"
+				"16C1661188A4832C"
+				"3F1705E922045FDD"
+			]
+			hide_dependency_lines: true
+			id: "3B480663A8EA65EF"
+			shape: "circle"
+			tasks: [{
+				id: "4CF1F1503296987F"
+				item: { count: 1, id: "twilightsoul:guardian_power" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			id: "4E12C638C05CB65F"
+			tasks: [{
+				id: "35160A76756C0068"
+				item: { count: 1, id: "twilightsoul:ember_soul" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			id: "3CE121382A4975B7"
+			tasks: [{
+				id: "199A3370B70954CF"
+				item: { count: 1, id: "twilightsoul:hydra_soul" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			id: "0503573C0AD96EE3"
+			tasks: [{
+				id: "36E34EFBE864228F"
+				item: { count: 1, id: "twilightsoul:minotaur_soul" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.5d
+		}
+		{
+			id: "1E54F58528B120C1"
+			tasks: [{
+				id: "2D4ABDE1AC4F129A"
+				item: { count: 1, id: "twilightsoul:naga_soul" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 6.5d
+		}
+		{
+			id: "49C1A1842B20650D"
+			tasks: [{
+				id: "0B5C7D293E1882B9"
+				item: { count: 1, id: "twilightsoul:puzzle_ram_soul" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"4E12C638C05CB65F"
+				"0503573C0AD96EE3"
+				"1E54F58528B120C1"
+			]
+			hide_dependency_lines: true
+			id: "42AE3986C5B86F3C"
+			shape: "circle"
+			tasks: [{
+				id: "21E76DACE36DB2F8"
+				item: { count: 1, id: "twilightsoul:myth_power" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			id: "71F044421D5CEA1E"
+			tasks: [{
+				id: "0AAF8820EB0A8D46"
+				item: { count: 1, id: "twilightsoul:cloud_soul" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			id: "06A7C866B5BCC635"
+			tasks: [{
+				id: "161B4470417C4EBD"
+				item: { count: 1, id: "twilightsoul:knight_soul" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 4.5d
+		}
+		{
+			id: "22C7464DCFE631FF"
+			tasks: [{
+				id: "1D22B81F8B5333EC"
+				item: { count: 1, id: "twilightsoul:phantom_knight_soul" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 5.5d
+		}
+		{
+			id: "001BA7F7754C981B"
+			tasks: [{
+				id: "7800AFE3B930456E"
+				item: { count: 1, id: "twilightsoul:twilight_ghast_soul" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 6.5d
+		}
+		{
+			id: "3638DF63A18A4305"
+			tasks: [{
+				id: "35B867365772751D"
+				item: { count: 1, id: "twilightsoul:twilight_lich_soul" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"71F044421D5CEA1E"
+				"06A7C866B5BCC635"
+				"22C7464DCFE631FF"
+				"3638DF63A18A4305"
+			]
+			hide_dependency_lines: true
+			id: "6AE109A9D7AD3B0F"
+			shape: "circle"
+			tasks: [{
+				id: "45BEB94B51E98B3C"
+				item: { count: 1, id: "twilightsoul:twilight_power" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			id: "3DBE18F3C725E049"
+			tasks: [{
+				id: "7F582DCA9B0D3CC4"
+				item: { count: 1, id: "twilightsoul:ice_queen_soul" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			id: "71139685E9E8EBEE"
+			tasks: [{
+				id: "724E4050EC7A4CC0"
+				item: { count: 1, id: "twilightsoul:polar_soul" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 4.5d
+		}
+		{
+			id: "14D6F9AFD7C7C62F"
+			tasks: [{
+				id: "6A09634AADC66405"
+				item: { count: 1, id: "twilightsoul:yeti_alpha_soul" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 5.5d
+		}
+		{
+			id: "29BAAD214C3D08E9"
+			tasks: [{
+				id: "38F4B89EBD3BE324"
+				item: { count: 1, id: "twilightsoul:yeti_soul" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"3DBE18F3C725E049"
+				"14D6F9AFD7C7C62F"
+			]
+			hide_dependency_lines: true
+			id: "632F2C2D3CC10A16"
+			shape: "circle"
+			tasks: [{
+				id: "4E7E4D7EE655D5B3"
+				item: { count: 1, id: "twilightsoul:winter_power" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"6AE109A9D7AD3B0F"
+				"632F2C2D3CC10A16"
+				"3B480663A8EA65EF"
+				"42AE3986C5B86F3C"
+			]
+			hide_dependency_lines: true
+			id: "30CCF020BE46AA7C"
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "38787AA1C13C0681"
+				item: { count: 1, id: "twilightsoul:twilight_soul" }
+				type: "item"
+			}]
+			x: 6.75d
 			y: 1.0d
 		}
 	]

@@ -27,7 +27,24 @@ StartupEvents.registry('item', event => {
                     if (!player || !player.isPlayer() || player.level.isClientSide()) return
                     player.persistentData.putInt(PDK_LUCKY_HITS, 0)
                 })
-                .canEquip((slotContext, stack) => true)
+                .canEquip((slotContext, stack) => {
+                    const player = slotContext.entity()
+                    if (!player || !player.isPlayer()) return true
+                    try {
+                        return !player.isCuriosEquipped('kubejs:lucky_seven')
+                    } catch (e) {
+                        return true
+                    }
+                })
+                .canEquipFromUse((slotContext, stack) => {
+                    const player = slotContext.entity()
+                    if (!player || !player.isPlayer()) return true
+                    try {
+                        return !player.isCuriosEquipped('kubejs:lucky_seven')
+                    } catch (e) {
+                        return true
+                    }
+                })
                 .canUnequip((slotContext, stack) => true)
         )
 })

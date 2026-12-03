@@ -1,0 +1,55 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bow",
+          "functions": [
+            {
+              "function": "minecraft:set_name",
+              "entity": "this",
+              "name": {
+                "translate": "Ancient Bow",
+                "color": "#FFAA00",
+                "italic": false
+              }
+            },
+            {
+              "function": "minecraft:set_lore",
+              "entity": "this",
+              "lore": [
+                {
+                  "translate": "Arrow Strength",
+                  "color": "#AAAAAA",
+                  "italic": false
+                },
+                {
+                  "translate": "x1.5 Arrow Damage",
+                  "color": "#555555",
+                  "italic": false
+                }
+              ],
+              "mode": "append"
+            },
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:custom_model_data": 4040001
+              }
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{dnl:{name:\"ancient_bow\",item:1,id:1}}"
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{dnl:{lvl:1}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

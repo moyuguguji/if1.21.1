@@ -7,5 +7,8 @@
   "fieldguide.name.environmental.pink_wisteria_sapling": "粉紫藤树",
   "fieldguide.name.environmental.plum_sapling": "李树",
   "fieldguide.name.environmental.cheerful_plum_sapling": "欢快李树",
-  "fieldguide.name.environmental.moody_plum_sapling": "忧郁李树"
+  "fieldguide.name.environmental.moody_plum_sapling": "忧郁李树",
+  "fieldguide.name.environmental.plum_sapling.plum": "李树",
+  "fieldguide.name.environmental.plum_sapling.cheerful_plum": "明媚李树",
+  "fieldguide.name.environmental.plum_sapling.moody_plum": "幽暗李树"
 }

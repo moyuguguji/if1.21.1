@@ -1,0 +1,48 @@
+{
+  "id": "tiered:awkward",
+  "verifiers": [
+    {
+      "tag": "c:tools/bow"
+    },
+    {
+      "tag": "minecraft:enchantable/bow"
+    },
+    {
+      "tag": "c:tools/crossbow"
+    },
+    {
+      "tag": "minecraft:enchantable/crossbow"
+    },
+    {
+      "tag": "c:tools/ranged_weapon"
+    }
+  ],
+  "weight": 300,
+  "style": {
+    "color": "light_purple"
+  },
+  "attributes": [
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "id": "tiered:awkward_generic_durable",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": -0.2
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "minecraft:generic.movement_speed",
+      "modifier": {
+        "id": "tiered:awkward_generic_movement_speed",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": -0.1
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    }
+  ]
+}

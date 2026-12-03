@@ -1,0 +1,69 @@
+{
+  "id": "tiered:legendary",
+  "verifiers": [
+    {
+      "tag": "tiered:melee_weapons"
+    }
+  ],
+  "weight": 50,
+  "style": {
+    "color": "gold"
+  },
+  "attributes": [
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "id": "tiered:legendary_generic_durable",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": 0.15
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "minecraft:generic.attack_damage",
+      "modifier": {
+        "id": "tiered:legendary_generic_attack_damage",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": 0.15
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "cataclysm:additional_critical_damage",
+      "modifier": {
+        "id": "tiered:legendary_additional_critical_damage",
+        "operation": "ADD_VALUE",
+        "amount": 10
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "minecraft:generic.attack_speed",
+      "modifier": {
+        "id": "tiered:legendary_generic_attack_speed",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": 0.1
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "combatevolved:crit_chance",
+      "modifier": {
+        "id": "tiered:legendary_crit_chance",
+        "operation": "ADD_VALUE",
+        "amount": 0.05
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    }
+  ]
+}

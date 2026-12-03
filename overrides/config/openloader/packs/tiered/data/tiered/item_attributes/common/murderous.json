@@ -1,0 +1,64 @@
+{
+  "id": "tiered:murderous",
+  "verifiers": [
+    {
+      "tag": "minecraft:swords"
+    },
+    {
+      "tag": "tiered:melee_weapons"
+    },
+    {
+      "tag": "tiered:ranged_weapons"
+    }
+  ],
+  "weight": 75,
+  "style": {
+    "color": "green"
+  },
+  "attributes": [
+    {
+      "type": "minecraft:generic.attack_damage",
+      "modifier": {
+        "id": "tiered:murderous_generic_attack_damage",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": 0.07
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "minecraft:generic.attack_speed",
+      "modifier": {
+        "id": "tiered:murderous_generic_attack_speed",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": 0.06
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "tiered:generic.range_attack_damage",
+      "modifier": {
+        "id": "tiered:murderous_generic_range_attack_damage",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": 0.035
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "combatevolved:crit_chance",
+      "modifier": {
+        "id": "tiered:murderous_crit_chance",
+        "operation": "ADD_VALUE",
+        "amount": 0.03
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    }
+  ]
+}

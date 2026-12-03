@@ -1,0 +1,28 @@
+{
+  "id": "tiered:forceful",
+  "verifiers": [
+    {
+      "tag": "minecraft:swords"
+    },
+    {
+      "tag": "tiered:melee_weapons"
+    }
+  ],
+  "weight": 80,
+  "style": {
+    "color": "white"
+  },
+  "attributes": [
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "id": "tiered:forceful_generic_durable",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": 0.15
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    }
+  ]
+}

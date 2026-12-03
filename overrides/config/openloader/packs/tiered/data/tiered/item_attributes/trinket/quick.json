@@ -1,0 +1,22 @@
+{
+  "id": "tiered:quick",
+  "verifiers": [
+    {
+      "tag": "tiered:curios"
+    }
+  ],
+  "weight": 50,
+  "style": {
+    "color": "dark_purple"
+  },
+  "attributes": [
+    {
+      "type": "minecraft:generic.movement_speed",
+      "modifier": {
+        "id": "tiered:quick_generic_movement_speed",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": 0.04
+      }
+    }
+  ]
+}

@@ -36,7 +36,6 @@ execute if score @s dnl.health matches ..4 if score @s dnl.timer matches 240 at 
 scoreboard players reset @s[scores={dnl.timer=240}] dnl.timer
 
 ### Phase Transition ###
-execute if score @s dnl.health matches 9 run function dnl:mobs/sinkhole/slimecore/core/phase/transition/1
 execute if score @s dnl.health matches 8 run function dnl:mobs/sinkhole/slimecore/core/phase/transition/2
 execute if score @s dnl.health matches 6 run function dnl:mobs/sinkhole/slimecore/core/phase/transition/3
 execute if score @s dnl.health matches 4 run function dnl:mobs/sinkhole/slimecore/core/phase/transition/4

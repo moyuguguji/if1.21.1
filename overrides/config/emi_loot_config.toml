@@ -13,7 +13,7 @@ skippedKeys = [
     "emi_loot.function.limit_count",
     "emi_loot.function.set_count_add"
 ]
-chestLootAlwaysStackSame = false
+chestLootAlwaysStackSame = true
 splitChestLootByTrial = false
 chanceDecimalPlaces = 3
 conditionStyle = "default"

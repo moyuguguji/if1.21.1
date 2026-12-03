@@ -159,5 +159,6 @@
   "netherdepthsupgrade.advancement.root": "炽海生机",
   "netherdepthsupgrade.advancement.root.desc": "熔岩下的新世界在等着你！",
   "netherdepthsupgrade.advancement.turn_wet_lava_sponge": "干熔岩绵？",
-  "netherdepthsupgrade.advancement.turn_wet_lava_sponge.desc": "在水下放置湿熔岩绵来弄干它"
+  "netherdepthsupgrade.advancement.turn_wet_lava_sponge.desc": "在水下放置湿熔岩绵来弄干它",
+  "item.minecraft.tipped_arrow.effect.long_lava_vision": "熔岩视觉之箭"
 }

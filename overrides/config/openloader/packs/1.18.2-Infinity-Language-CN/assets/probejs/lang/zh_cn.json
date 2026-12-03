@@ -1,0 +1,12 @@
+{
+  "probejs.already_running": "已有一个导出线程正在运行，请稍候。",
+  "probejs.interactive": "ProbeJS 交互式服务器正在监听端口 %s。",
+  "probejs.complete": "ProbeJS 现在将导出所有复杂类型，但这会降低 VSCode 的性能。",
+  "probejs.no_complete": "ProbeJS 现在将在导出时禁用部分类型，因此你的 VSCode 应该会运行得更快。对于缺失的类型，请使用代码片段。",
+  "probejs.performance": "你安装了 %s 个模组！为了保证性能，部分功能已被禁用，但影响不大。如果你想要完整（但较慢）的导出，请使用 /probejs config complete_dump 进行切换！",
+  "probejs.decompile": "ProbeJS 将在下次导出时反编译模组源码，模组列表变更时也会触发反编译。",
+  "probejs.no_decompile": "ProbeJS 现在将不会反编译模组源码。",
+  "probejs.generate_beans": "ProbeJS 现在将为 getXX、isXX 和 setXX 方法生成 Bean。",
+  "probejs.no_generate_beans": "ProbeJS 现在将不会生成 Bean。",
+  "probejs.modified_give_command": "[ProbeJS] 这不是原版行为，请仅在开发中使用！"
+}

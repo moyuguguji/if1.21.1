@@ -1,0 +1,69 @@
+{
+  "id": "tiered:meide_qinfen",
+  "verifiers": [
+    {
+      "tag": "tiered:melee_weapons"
+    }
+  ],
+  "weight": 5,
+  "style": {
+    "color": "aqua"
+  },
+  "attributes": [
+    {
+      "type": "combatevolved:crit_chance",
+      "modifier": {
+        "id": "tiered:meide_qinfen_crit_chance",
+        "operation": "ADD_VALUE",
+        "amount": -0.25
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "minecraft:generic.attack_damage",
+      "modifier": {
+        "id": "tiered:meide_qinfen_generic_attack_damage",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": 0.2
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "minecraft:generic.luck",
+      "modifier": {
+        "id": "tiered:meide_qinfen_generic_luck",
+        "operation": "ADD_VALUE",
+        "amount": 5
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "minecraft:generic.attack_speed",
+      "modifier": {
+        "id": "tiered:meide_qinfen_generic_attack_speed",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": 1.2
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "cataclysm:additional_critical_damage",
+      "modifier": {
+        "id": "tiered:meide_qinfen_additional_critical_damage",
+        "operation": "ADD_VALUE",
+        "amount": -90
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    }
+  ]
+}

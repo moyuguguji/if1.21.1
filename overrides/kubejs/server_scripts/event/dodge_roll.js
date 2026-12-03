@@ -1,18 +1,10 @@
 /**
  * 极限闪避 — 服务端
- * 顶层 NativeEvents 注册所需类本地声明(不依赖加载顺序)
+ * Java 类引用见 util/import.js($LivingIncomingDamageEvent / $ProjectileImpactEvent)
+ * 共享常量见 util/constdef.js(PD_KEY_PRECOG_CHARGES / PD_KEY_IS_OVERHEAT 等)
  */
 
-let $LivingIncomingDamageEvent = Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent')
-let $ProjectileImpactEvent      = Java.loadClass('net.neoforged.neoforge.event.entity.ProjectileImpactEvent')
-
-// 预知眼持久化键（与 startup_scripts 保持一致）
-let PDK_PRECOG_CHARGES = 'kubejs:precog_charges'
-let PDK_IS_OVERHEAT    = 'kubejs:is_overheat'
-let DODGE_COST          = 5
-let MAX_CHARGES         = 30
-
-const BYPASS_LIST = [
+let DODGE_BYPASS_LIST = [
     'minecraft:out_of_world', 'minecraft:generic_kill', 'minecraft:starve',
     'minecraft:in_wall', 'minecraft:cramming', 'minecraft:outside_border',
     'minecraft:on_fire', 'minecraft:in_fire', 'minecraft:lava',
@@ -24,38 +16,46 @@ const BYPASS_LIST = [
 // ==================== 闪避条件检查 ====================
 
 function canDodge(player) {
-    if (player.persistentData.getBoolean(PDK_IS_OVERHEAT)) return false
-    return Math.min(player.persistentData.getInt(PDK_PRECOG_CHARGES), MAX_CHARGES) >= DODGE_COST
+    if (player.persistentData.getBoolean(PD_KEY_IS_OVERHEAT)) return false
+    return Math.min(player.persistentData.getInt(PD_KEY_PRECOG_CHARGES), PRECOG_MAX_CHARGES) >= PRECOG_DODGE_COST
 }
 
 function consumeDodgeCharges(player) {
-    let charges = Math.min(player.persistentData.getInt(PDK_PRECOG_CHARGES), MAX_CHARGES)
-    charges -= DODGE_COST
-    player.persistentData.putInt(PDK_PRECOG_CHARGES, charges)
+    let charges = Math.min(player.persistentData.getInt(PD_KEY_PRECOG_CHARGES), PRECOG_MAX_CHARGES)
+    charges -= PRECOG_DODGE_COST
+    player.persistentData.putInt(PD_KEY_PRECOG_CHARGES, charges)
 
-    let name = player.gameProfile.name
+    // 先清除再重施加(原版 addEffect 只在 amplifier 更高时才更新)
+    player.removeEffect('kubejs:precognition_eye')
     if (charges <= 0) {
         // 进入过热
-        player.persistentData.putBoolean(PDK_IS_OVERHEAT, true)
-        player.persistentData.putLong('kubejs:overheat_end_time', player.server.tickCount + 1200)
-        player.server.runCommandSilent(`effect clear ${name} kubejs:precognition_eye`)
-        player.potionEffects.add('kubejs:overheat', 1200, 29, true, false)
+        player.persistentData.putBoolean(PD_KEY_IS_OVERHEAT, true)
+        player.persistentData.putLong(PD_KEY_OVERHEAT_END, player.server.tickCount + PRECOG_OVERHEAT_TICKS)
+        player.potionEffects.add('kubejs:overheat', PRECOG_OVERHEAT_TICKS, PRECOG_OVERHEAT_CHARGES - 1, true, false)
     } else {
-        // 先清除再重施加（原版 addEffect 只在 amplifier 更高时才更新）
-        player.server.runCommandSilent(`effect clear ${name} kubejs:precognition_eye`)
         player.potionEffects.add('kubejs:precognition_eye', -1, charges - 1, true, false)
     }
 }
 
-// ==================== 路径 1: 弹射物 ====================
+// ==================== 路径 1: 弹射物命中前拦截 ====================
 
 NativeEvents.onEvent($ProjectileImpactEvent, event => {
-    let target = event.rayTraceResult ? event.rayTraceResult.entity : null
-    const { entity, source, damage } = event
-    if (!source) return
-    //console.log(`${source}`)
+    const projectile = event.projectile
+    if (!projectile || projectile.level.isClientSide()) return
+
+    const hitResult = event.rayTraceResult
+    if (!hitResult || String(hitResult.type) !== 'ENTITY') return
+
+    const target = hitResult.entity
     if (!target || !target.isPlayer()) return
-    if (!source.getImmediate() && !source.getActual()) return
+
+    // 跳过玩家自身射出的弹射物(防止起手误触发)
+    let owner = null
+    try {
+        owner = projectile.getOwner()
+    } catch (e) { }
+    if (owner === target) return
+
     let player = target
     if (!player.isAlive() || player.isPassenger() || player.isSleeping()) return
     if (!canDodge(player)) return
@@ -64,21 +64,17 @@ NativeEvents.onEvent($ProjectileImpactEvent, event => {
     event.setCanceled(true)
     player.sendData('dodge_roll', {})
 })
-// ==================== 路径 2: 通用伤害 ====================
+
+// ==================== 路径 2: 通用实体伤害 ====================
 
 NativeEvents.onEvent($LivingIncomingDamageEvent, event => {
-    const { entity, source, damage } = event
-    //let entity = event.entity
-    if (!entity || !entity.isPlayer()) return
-    if (!source) return
-    console.log(`${source}`)
-    console.log(`${source.getImmediate()}`)
-    console.log(`${source.getActual()}`)
+    const { entity, source } = event
+    if (!entity || !entity.isPlayer() || !source) return
     /** @type {Internal.LivingEntity} */
     let player = entity
     if (!player.isAlive() || player.isPassenger() || player.isSleeping()) return
-    if (isUndodgeableSource(event.source)) return
-    // 仅闪避来自实体的伤害（仙人掌、陷阱、环境等跳过）
+    if (isUndodgeableSource(source)) return
+    // 仅闪避来自实体的伤害(仙人掌、陷阱、环境等跳过)
     if (!source.getImmediate() && !source.getActual()) return
     if (!canDodge(player)) return
 
@@ -91,8 +87,8 @@ NativeEvents.onEvent($LivingIncomingDamageEvent, event => {
 
 function isUndodgeableSource(source) {
     let type = source.getType()
-    for (let bypass of BYPASS_LIST) {
-        if (type === bypass) return true
+    for (let i = 0; i < DODGE_BYPASS_LIST.length; i++) {
+        if (type === DODGE_BYPASS_LIST[i]) return true
     }
     return false
 }

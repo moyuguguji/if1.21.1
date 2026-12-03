@@ -11,6 +11,6 @@ ServerEvents.recipes(event =>{
         {output:'refinedstorage:raw_advanced_processor'},
         {output:'darkutils:charm_sloth'},
         {output:'darkutils:charm_pride'},
-        {output:'servantry:survey_drone_remote'}
+        {output:'summoner:survey_drone_remote'}
     ])
 })

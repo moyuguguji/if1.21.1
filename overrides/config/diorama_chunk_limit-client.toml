@@ -1,0 +1,24 @@
+[big_map_display]
+	#Enable limiting displayed chunks on Diorama's fullscreen big map (MapScreen).
+	#This ONLY affects big map display via Diorama's fog mask and does NOT slow down chunk baking or affect the minimap.
+	enabled = false
+	#Number of chunks per side revealed around the player (N x N).
+	#Examples: 1 = 1x1 (current chunk only), 3 = 3x3 (1 chunk around player), 5 = 5x5 (2 chunks around player).
+	#Even numbers (e.g. 2 = 2x2, 4 = 4x4) are centered dynamically using the player's sub-chunk position.
+	# Default: 3
+	# Range: 1 ~ 65
+	chunkGridSize = 10
+	#How chunks are revealed on the big map.
+	#EXPLORED: As you move, N x N chunks around you are permanently revealed and saved per world/dimension; previously explored areas stay visible.
+	#AROUND_PLAYER: Only the live N x N chunks currently around the player are visible on the big map.
+	#Allowed Values: EXPLORED, AROUND_PLAYER
+	displayMode = "EXPLORED"
+	#Shape of the revealed chunk region around the player.
+	#SQUARE: Exact N x N square of chunks (recommended).
+	#CIRCLE: Circular region of diameter N chunks.
+	#Allowed Values: SQUARE, CIRCLE
+	rangeShape = "SQUARE"
+	#Hide mobs, items, and other players on the big map when they are inside fogged/unrevealed chunks (does not affect minimap).
+	hideRadarInFog = true
+	#Hide cursor block coordinate and biome tooltips on the big map when hovering over fogged/unrevealed chunks.
+	hideTooltipInFog = true

@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "#dnl:consumables",
+          "predicates": {
+            "minecraft:custom_data": "{dnl:{item:1}}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "dnl:util/consume_item/trigger"
+  }
+}

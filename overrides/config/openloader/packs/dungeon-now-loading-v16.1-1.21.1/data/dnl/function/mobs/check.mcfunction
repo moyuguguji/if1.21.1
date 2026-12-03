@@ -16,12 +16,10 @@ execute as @e[type=armor_stand,tag=dnl.hunters_bow] run function dnl:mobs/hunter
 
 # railway outpost
 execute as @e[type=minecraft:pillager,tag=station_chief] run function dnl:mobs/railway_outpost/station_chief
-execute as @e[type=item,nbt={Item:{components:{"minecraft:custom_data":{station_chief_killed:1b}}}}] run function dnl:mobs/railway_outpost/station_chief_killed
 
 # watcher_camp
 execute as @e[type=minecraft:stray,tag=frost_watcher] run function dnl:mobs/watcher_camp/frost_watcher
 execute as @e[type=minecraft:arrow,tag=frost_watcher_arrow] run function dnl:mobs/watcher_camp/frost_watcher_arrow
-execute as @e[type=item,nbt={Item:{components:{"minecraft:custom_data":{frost_watcher_killed:1b}}}}] run function dnl:mobs/watcher_camp/frost_watcher_killed
 
 # crawlers_lair
 execute as @e[type=minecraft:cave_spider,tag=dnl.poison_eyes] run function dnl:mobs/crawlers_lair/poison_eyes/main

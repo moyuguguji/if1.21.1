@@ -1,0 +1,1 @@
+summon drowned ~ ~ ~ {DeathLootTable:"dnl:entity/posaidon/death",Tags:["dnl.boss","dnl.mob","dnl.tick","dnl.posaidon"],PersistenceRequired:1b,Health:100.0f,attributes:[{id:"minecraft:generic.max_health",base:100}],HandItems:[{id:"minecraft:trident",count:1},{id:"minecraft:shield",count:1}]}

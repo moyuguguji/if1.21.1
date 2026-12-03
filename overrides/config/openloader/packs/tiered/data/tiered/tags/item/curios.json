@@ -1,0 +1,89 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#curios:curio",
+      "required": false
+    },
+    {
+      "id": "#curios:ring",
+      "required": false
+    },
+    {
+      "id": "#curios:rings",
+      "required": false
+    },
+    {
+      "id": "#curios:necklace",
+      "required": false
+    },
+    {
+      "id": "#curios:charm",
+      "required": false
+    },
+    {
+      "id": "#curios:belt",
+      "required": false
+    },
+    {
+      "id": "#curios:waist",
+      "required": false
+    },
+    {
+      "id": "#curios:hands",
+      "required": false
+    },
+    {
+      "id": "#curios:head",
+      "required": false
+    },
+    {
+      "id": "#curios:face",
+      "required": false
+    },
+    {
+      "id": "#curios:feet",
+      "required": false
+    },
+    {
+      "id": "#curios:body",
+      "required": false
+    },
+    {
+      "id": "#curios:back",
+      "required": false
+    },
+    {
+      "id": "#curios:bracelet",
+      "required": false
+    },
+    {
+      "id": "#curios:talisman",
+      "required": false
+    },
+    {
+      "id": "#curios:palette",
+      "required": false
+    },
+    {
+      "id": "#curios:pin",
+      "required": false
+    },
+    {
+      "id": "#curios:hookshot",
+      "required": false
+    },
+    {
+      "id": "#curios:album",
+      "required": false
+    },
+    {
+      "id": "#curios:echo",
+      "required": false
+    },
+    {
+      "id": "#curios:reminiscence",
+      "required": false
+    }
+  ]
+}

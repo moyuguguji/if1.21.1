@@ -5,7 +5,7 @@ bossbar set dnl:bee_swarm visible false
 setblock ~ ~1 ~-1 chest[facing=north]{LootTable:"dnl:structures/hivenest/mobs/bee_swarm"}
 advancement grant @a[distance=..50] only dnl:story/structures/hivenest/bee_swarm
 
-stopsound @a[distance=..32] master minecraft:dnl.hivenest.bee_swarm
+stopsound @a[distance=..32] master dnl:jake_williams.bees
 playsound minecraft:ui.toast.challenge_complete master @a[distance=..32] ~ ~ ~ 1 1 1
 
 kill @s

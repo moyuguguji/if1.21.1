@@ -1,7 +1,7 @@
 {
   "name": "血契召唤",
   "description": "完成召唤模块后获得。以 15% 护甲为代价，永久提升 20% 仆从伤害。",
-  "item_icon": "servantry:tempest_staff",
+  "item_icon": "summoner:tempest_staff",
   "condition": {
     "type": "epiphany:module_completed",
     "module": "summon:summon"
@@ -17,7 +17,7 @@
     },
     {
       "type": "epiphany:attribute",
-      "attribute": "lyra:servant_damage",
+      "attribute": "lyra:summon_damage",
       "amount": 0.2,
       "operation": "add_multiplied_base"
     }

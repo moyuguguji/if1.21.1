@@ -1,0 +1,31 @@
+{
+  "id": "tiered:lazy",
+  "verifiers": [
+    {
+      "tag": "minecraft:swords"
+    },
+    {
+      "tag": "tiered:melee_weapons"
+    },
+    {
+      "tag": "tiered:ranged_weapons"
+    }
+  ],
+  "weight": 60,
+  "style": {
+    "color": "dark_gray"
+  },
+  "attributes": [
+    {
+      "type": "minecraft:generic.attack_speed",
+      "modifier": {
+        "id": "tiered:lazy_generic_attack_speed",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": -0.08
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    }
+  ]
+}

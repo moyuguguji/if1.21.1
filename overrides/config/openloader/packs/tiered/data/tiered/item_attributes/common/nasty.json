@@ -1,0 +1,75 @@
+{
+  "id": "tiered:nasty",
+  "verifiers": [
+    {
+      "tag": "minecraft:swords"
+    },
+    {
+      "tag": "tiered:melee_weapons"
+    },
+    {
+      "tag": "tiered:ranged_weapons"
+    }
+  ],
+  "weight": 75,
+  "style": {
+    "color": "green"
+  },
+  "attributes": [
+    {
+      "type": "minecraft:generic.attack_damage",
+      "modifier": {
+        "id": "tiered:nasty_generic_attack_damage",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": 0.05
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "minecraft:generic.attack_speed",
+      "modifier": {
+        "id": "tiered:nasty_generic_attack_speed",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": 0.1
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "tiered:generic.range_attack_damage",
+      "modifier": {
+        "id": "tiered:nasty_generic_range_attack_damage",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": 0.0025
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "combatevolved:crit_chance",
+      "modifier": {
+        "id": "tiered:nasty_crit_chance",
+        "operation": "ADD_VALUE",
+        "amount": 0.02
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "cataclysm:additional_critical_damage",
+      "modifier": {
+        "id": "tiered:nasty_additional_critical_damage",
+        "operation": "ADD_VALUE",
+        "amount": -10
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    }
+  ]
+}

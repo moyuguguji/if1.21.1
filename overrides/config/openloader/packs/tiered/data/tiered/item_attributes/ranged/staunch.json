@@ -1,0 +1,48 @@
+{
+  "id": "tiered:staunch",
+  "verifiers": [
+    {
+      "tag": "c:tools/bow"
+    },
+    {
+      "tag": "minecraft:enchantable/bow"
+    },
+    {
+      "tag": "c:tools/crossbow"
+    },
+    {
+      "tag": "minecraft:enchantable/crossbow"
+    },
+    {
+      "tag": "c:tools/ranged_weapon"
+    }
+  ],
+  "weight": 300,
+  "style": {
+    "color": "light_purple"
+  },
+  "attributes": [
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "id": "tiered:staunch_generic_durable",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": 0.15
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "tiered:generic.range_attack_damage",
+      "modifier": {
+        "id": "tiered:staunch_generic_range_attack_damage",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": 0.1
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    }
+  ]
+}

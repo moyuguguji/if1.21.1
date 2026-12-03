@@ -19,7 +19,7 @@
             },
             {
               "function": "minecraft:set_custom_data",
-              "tag": "{dnl.item:1b,dnl.memento:1b,dnl.poppy_of_flanders:1b}"
+              "tag": "{dnl.item:1b,dnl.memento:1b,dnl.poppy_of_flanders:1b,dnl:{name:\"poppy_of_memories\",item:1,id:8005}}"
             }
           ]
         }

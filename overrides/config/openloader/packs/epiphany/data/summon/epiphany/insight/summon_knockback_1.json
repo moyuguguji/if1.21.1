@@ -1,11 +1,11 @@
 {
   "name": "击退强化 I",
   "description": "永久提升 15% 仆从击退",
-  "item_icon": "servantry:imp_staff",
+  "item_icon": "summoner:imp_staff",
   "cost": 1,
   "reward": {
     "type": "epiphany:attribute",
-    "attribute": "lyra:servant_knockback",
+    "attribute": "lyra:summon_knockback",
     "amount": 0.15,
     "operation": "add_multiplied_base"
   },

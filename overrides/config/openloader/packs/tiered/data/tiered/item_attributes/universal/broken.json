@@ -1,0 +1,39 @@
+{
+  "id": "tiered:broken_weapon",
+  "verifiers": [
+    {
+      "tag": "minecraft:swords"
+    },
+    {
+      "tag": "tiered:melee_weapons"
+    }
+  ],
+  "weight": 60,
+  "style": {
+    "color": "dark_gray"
+  },
+  "attributes": [
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "id": "tiered:broken_weapon_generic_durable",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": -0.2
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "minecraft:generic.attack_damage",
+      "modifier": {
+        "id": "tiered:broken_weapon_generic_attack_damage",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": -0.3
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    }
+  ]
+}

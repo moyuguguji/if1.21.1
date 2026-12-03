@@ -1,6 +1,9 @@
 {
     "replace": false,
     "values": [
-        "dnl:init","rng:init","dnl.lib:load"
+        "dnl:init",
+        "rng:init",
+        "dnl.lib:load",
+        "reaper_framework:__internal__/event_handler/on_server_load/load"
     ]
 }

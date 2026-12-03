@@ -1,4 +1,4 @@
-setblock ~ ~ ~ minecraft:structure_block{mode:"LOAD",posX:-1,posY:-5,posZ:-1,name:"dnl:temple_of_tears/pillar_of_relic/bar"}
-setblock ~ ~1 ~ minecraft:redstone_block
+
+place template dnl:temple_of_tears/pillar_of_relic/bar ~-1 ~-5 ~-1
 setblock ~ ~1 ~ minecraft:bookshelf
 setblock ~ ~ ~ minecraft:bookshelf

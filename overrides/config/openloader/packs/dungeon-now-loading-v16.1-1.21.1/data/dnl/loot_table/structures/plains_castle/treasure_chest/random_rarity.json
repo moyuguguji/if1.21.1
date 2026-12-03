@@ -1,0 +1,24 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "weight": 20,
+          "value": "dnl:structures/plains_castle/treasure_chest/raid_common"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "weight": 4,
+          "value": "dnl:structures/plains_castle/treasure_chest/raid_rare"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "weight": 1,
+          "value": "dnl:structures/plains_castle/treasure_chest/raid_legendary"
+        }
+      ]
+    }
+  ]
+}

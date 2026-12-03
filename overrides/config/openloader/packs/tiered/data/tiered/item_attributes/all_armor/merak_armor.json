@@ -1,0 +1,58 @@
+{
+  "id": "tiered:merak_armor",
+  "verifiers": [
+    {
+      "tag": "minecraft:chest_armor"
+    }
+  ],
+  "weight": 1,
+  "style": {
+    "color": "light_purple"
+  },
+  "attributes": [
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "id": "tiered:merak_armor_generic_durable",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": 1
+      },
+      "optional_equipment_slots": [
+        "chest"
+      ]
+    },
+    {
+      "type": "minecraft:generic.armor",
+      "modifier": {
+        "id": "tiered:merak_armor_generic_armor",
+        "operation": "ADD_VALUE",
+        "amount": 6
+      },
+      "optional_equipment_slots": [
+        "chest"
+      ]
+    },
+    {
+      "type": "minecraft:generic.armor_toughness",
+      "modifier": {
+        "id": "tiered:merak_armor_generic_armor_toughness",
+        "operation": "ADD_VALUE",
+        "amount": 8
+      },
+      "optional_equipment_slots": [
+        "chest"
+      ]
+    },
+    {
+      "type": "additionalentityattributes:generic.magic_protection",
+      "modifier": {
+        "id": "tiered:merak_armor_generic_magic_protection",
+        "operation": "ADD_VALUE",
+        "amount": 8
+      },
+      "optional_equipment_slots": [
+        "chest"
+      ]
+    }
+  ]
+}

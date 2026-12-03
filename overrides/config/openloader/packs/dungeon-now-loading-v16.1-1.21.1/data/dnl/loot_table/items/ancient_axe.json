@@ -42,6 +42,10 @@
             {
               "function": "minecraft:set_custom_data",
               "tag": "{dnl.item:1b,dnl.ancient_axe:1b}"
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{dnl:{name:\"ancient_axe\",item:1,id:1001}}"
             }
           ]
         }

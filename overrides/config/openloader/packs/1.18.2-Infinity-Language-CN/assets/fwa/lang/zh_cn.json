@@ -47,5 +47,10 @@
   "fwa.config.value.texture": "纹理",
   "fwa.config.value.start": "开始",
   "fwa.config.value.end": "结束",
-  "fwa.config.done": "完成"
+  "fwa.config.done": "完成",
+  "fwa.config.category.swinging": "摇摆动画",
+  "fwa.config.category.hanging_sign": "悬挂式告示牌",
+  "fwa.config.option.redstone.name": "红石充能时播放动画",
+  "fwa.config.option.weather.name": "天气影响摇摆动画",
+  "fwa.config.option.intensity.name": "动画强度倍率"
 }

@@ -1,0 +1,42 @@
+{
+  "id": "tiered:agile",
+  "verifiers": [
+    {
+      "tag": "minecraft:swords"
+    },
+    {
+      "tag": "tiered:melee_weapons"
+    },
+    {
+      "tag": "tiered:ranged_weapons"
+    }
+  ],
+  "weight": 75,
+  "style": {
+    "color": "green"
+  },
+  "attributes": [
+    {
+      "type": "combatevolved:crit_chance",
+      "modifier": {
+        "id": "tiered:agile_crit_chance",
+        "operation": "ADD_VALUE",
+        "amount": 0.03
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "minecraft:generic.attack_speed",
+      "modifier": {
+        "id": "tiered:agile_generic_attack_speed",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": 0.1
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    }
+  ]
+}

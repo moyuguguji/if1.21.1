@@ -17,7 +17,7 @@
     },
     {
       "type": "epiphany:attribute",
-      "attribute": "fargo_soul:critical_damage",
+      "attribute": "cataclysm:additional_critical_damage",
       "amount": 0.1,
       "operation": "add_value"
     },

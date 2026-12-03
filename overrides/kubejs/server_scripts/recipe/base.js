@@ -3,7 +3,6 @@ ServerEvents.recipes(event => {
     event.shapeless('kubejs:difficulty_changer', ['minecraft:clock'])
 
     let post = PostBuilder.create()
-    let contextual = ContextualBuilder.create()
 
     function armorBurning(output, input) {
         event.recipes.lychee.item_burning(
@@ -115,15 +114,6 @@ event.shaped('refinedstorage:1k_storage_part', [
         D: 'minecraft:iron_ingot'
     }).id('refinedstorage:1k_storage_part')
 
-event.shaped('servantry:mithril_anvil', [
-        'AAA',
-        ' B ',
-        'BBB'
-    ], {
-        A: 'minecraft:emerald_block',
-        B: 'minecraft:iron_ingot'
-    })
-
 event.shaped('refinedstorage:64b_fluid_storage_part', [
         'ADA',
         'BCB',
@@ -216,72 +206,4 @@ event.shaped('refinedstorage:64b_fluid_storage_part', [
         "result": { "id": "minecraft:crafting_table", "count": 1 },
         "required_advancement": "spectrum:collect_gemstone_powder"
     })
-
-    event.custom({
-         "type": "fargo_soul:integration",
-  "ingredients": [
-    {
-      "count": 1,
-      "id": 'spectrum:topaz_shard'
-    },
-    {
-      "count": 1,
-      "id": 'spectrum:citrine_shard'
-    },
-    {
-      "count": 1,
-      "id": 'spectrum:onyx_shard'
-    },
-    {
-      "count": 1,
-      "id": 'spectrum:shimmerstone_gem'
-    },
-    {
-      "count": 1,
-      "id": "minecraft:amethyst_shard"
-    },
-    {
-      "count": 1,
-      "id": 'spectrum:stratine_fragments'
-    },
-    {
-      "count": 1,
-      "id": 'spectrum:frostbite_essence'
-    },
-    {
-      "count": 1,
-      "id": 'spectrum:incandescent_essence'
-    }
-  ],
-  "result": {
-    "count": 1,
-    "id": "fargo_soul:soul"
-  }
-    }).id("fargo_soul:soul")
-    event.custom({ 
-    "type": "servantry:mithril_anvil",
-  "ingredients": [
-    {
-      "count": 8,
-      "ingredient": {
-        "item": 'minecraft:gold_ingot'
-      }
-    },
-    {
-      "count": 8,
-      "ingredient": {
-        "item": "minecraft:diamond"
-      }
-    },
-    {
-      "count": 8,
-      "ingredient": {
-        "item": 'minecraft:golden_carrot'
-      }
-    }
-  ],
-  "result": {
-    "id": "servantry:survey_drone_remote"
-  }
-}).id("servantry:survey_drone_remote")
 })

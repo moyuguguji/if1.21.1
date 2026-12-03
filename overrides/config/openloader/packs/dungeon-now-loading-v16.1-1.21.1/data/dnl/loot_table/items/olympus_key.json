@@ -18,6 +18,10 @@
             {
               "function": "minecraft:set_custom_data",
               "tag": "{dnl.item:1b,dnl.olympus_key:1b}"
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{dnl:{name:\"olympus_key\",item:1,id:4004}}"
             }
           ]
         }

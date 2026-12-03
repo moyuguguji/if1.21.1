@@ -20,12 +20,9 @@
       "conditions": {
         "items": [
           {
-            "item": "minecraft:bow",
-            "components": {
-              "minecraft:custom_data": {
-                "dnl.ancient_bow": 1,
-                "dnl.relic.red": 1
-              }
+            "items": "minecraft:bow",
+            "predicates": {
+              "minecraft:custom_data": "{\"dnl.ancient_bow\":1,\"dnl.relic.red\":1}"
             }
           }
         ]
@@ -36,12 +33,9 @@
       "conditions": {
         "items": [
           {
-            "item": "minecraft:bow",
-            "components": {
-              "minecraft:custom_data": {
-                "dnl.ancient_bow": 1,
-                "dnl.relic.blue": 1
-              }
+            "items": "minecraft:bow",
+            "predicates": {
+              "minecraft:custom_data": "{\"dnl.ancient_bow\":1,\"dnl.relic.blue\":1}"
             }
           }
         ]
@@ -52,12 +46,9 @@
       "conditions": {
         "items": [
           {
-            "item": "minecraft:bow",
-            "components": {
-              "minecraft:custom_data": {
-                "dnl.ancient_bow": 1,
-                "dnl.relic.yellow": 1
-              }
+            "items": "minecraft:bow",
+            "predicates": {
+              "minecraft:custom_data": "{\"dnl.ancient_bow\":1,\"dnl.relic.yellow\":1}"
             }
           }
         ]

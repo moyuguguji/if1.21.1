@@ -1,0 +1,36 @@
+{
+  "id": "tiered:uncommon_shield",
+  "verifiers": [
+    {
+      "tag": "c:tools/shield"
+    }
+  ],
+  "weight": 350,
+  "style": {
+    "color": "dark_green"
+  },
+  "attributes": [
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "id": "tiered:uncommon_shield_generic_durable",
+        "operation": "ADD_VALUE",
+        "amount": 120
+      },
+      "optional_equipment_slots": [
+        "offhand"
+      ]
+    },
+    {
+      "type": "additionalentityattributes:generic.magic_protection",
+      "modifier": {
+        "id": "tiered:uncommon_shield_generic_magic_protection",
+        "operation": "ADD_VALUE",
+        "amount": 1.5
+      },
+      "optional_equipment_slots": [
+        "offhand"
+      ]
+    }
+  ]
+}

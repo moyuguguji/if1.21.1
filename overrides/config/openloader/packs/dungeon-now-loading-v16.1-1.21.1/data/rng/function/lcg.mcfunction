@@ -1,3 +1,1 @@
-scoreboard players operation #lcg math *= #lcg constant
-scoreboard players add #lcg math 12345
-scoreboard players operation out math = #lcg math
+execute store result score out math run random value 0..2147483647

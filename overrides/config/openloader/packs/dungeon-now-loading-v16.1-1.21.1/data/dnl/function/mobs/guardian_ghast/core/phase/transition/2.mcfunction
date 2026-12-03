@@ -1,24 +1,22 @@
 ### Timer ###
 scoreboard players add @s dnl.timer 1
 
-### Tag Other Entities ###
-tag @e[type=minecraft:area_effect_cloud,tag=dnl.guardian_ghast,tag=dnl.platform,distance=..80] add dnl.generate.pillar_of_relic
-tag @e[type=minecraft:area_effect_cloud,tag=dnl.guardian_ghast,tag=dnl.platform,distance=..80] add dnl.tops
-execute as @s[scores={dnl.timer=190}] run tag @e[type=minecraft:ghast,tag=dnl.guardian_ghast,tag=dnl.main,distance=..80] add dnl.transition.awoken
+### At Tick 1: Lock Transition State, Reset Counters Before Pillars Spawn, Tag Platforms ONCE ###
+execute if score @s dnl.timer matches 1 run scoreboard players set @s dnl.phase 12
+execute if score @s dnl.timer matches 1 run scoreboard players set @s dnl.health 12
+execute if score @s dnl.timer matches 1 run scoreboard players set @s dnl.variable 0
+execute if score @s dnl.timer matches 1 run tag @e[type=minecraft:area_effect_cloud,tag=dnl.guardian_ghast,tag=dnl.platform,distance=..80] add dnl.generate.pillar_of_relic
+execute if score @s dnl.timer matches 1 run tag @e[type=minecraft:area_effect_cloud,tag=dnl.guardian_ghast,tag=dnl.platform,distance=..80] add dnl.tops
 
-### Phase Change ###
-scoreboard players add @s[scores={dnl.timer=190}] dnl.phase 1
-scoreboard players set @e[type=minecraft:ghast,tag=dnl.guardian_ghast,tag=dnl.main,distance=..80] dnl.phase 2
+### Start Boss Music ###
+execute if score @s dnl.timer matches 20 run stopsound @a voice dnl:ruddymuddyclod.woodland_fountain
+execute if score @s dnl.timer matches 20 run schedule function dnl:music/start 1d replace
+execute if score @s dnl.timer matches 210 run playsound dnl:ruddymuddyclod.meirah voice @a[distance=..1050] ~ 1000 ~ 1000000 1 1
+tag @s[scores={dnl.timer=210}] add dnl.music.temple_of_tears.boss
 
-### Bossbar Visibility ###
-execute as @s[scores={dnl.timer=190}] run bossbar set dnl:guardian_ghast visible true
-
-### Start "dnl.temple_of_tears.boss" Music ###
-execute as @s[scores={dnl.timer=20}] run stopsound @a voice minecraft:dnl.temple_of_tears.ambient
-execute as @s[scores={dnl.timer=20}] run schedule function dnl:music/start 1d replace
-execute as @s[scores={dnl.timer=190}] run playsound minecraft:dnl.temple_of_tears.boss voice @a[distance=..1050] ~ 1000 ~ 1000000 1 1
-tag @s[scores={dnl.timer=190}] add dnl.music.temple_of_tears.boss
-
-### Resets ###
-scoreboard players reset @s[scores={dnl.timer=190}] dnl.variable
-scoreboard players reset @s[scores={dnl.timer=190}] dnl.timer
+### Complete Transition & Awaken Ghasts (preserving any early pillar damage!) ###
+execute if score @s dnl.timer matches 210 run tag @e[type=minecraft:ghast,tag=dnl.guardian_ghast,tag=dnl.main,distance=..100] add dnl.transition.awoken
+execute if score @s dnl.timer matches 210 run scoreboard players set @e[type=minecraft:ghast,tag=dnl.guardian_ghast,tag=dnl.main,distance=..100] dnl.phase 2
+execute if score @s dnl.timer matches 210 run scoreboard players set @s dnl.phase 2
+execute if score @s dnl.timer matches 210 run bossbar set dnl:guardian_ghast visible true
+scoreboard players reset @s[scores={dnl.timer=210..}] dnl.timer

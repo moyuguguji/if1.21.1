@@ -1,0 +1,30 @@
+{
+  "id": "tiered:jagged",
+  "verifiers": [
+    {
+      "tag": "tiered:curios"
+    }
+  ],
+  "weight": 60,
+  "style": {
+    "color": "white"
+  },
+  "attributes": [
+    {
+      "type": "minecraft:generic.attack_damage",
+      "modifier": {
+        "id": "tiered:jagged_generic_attack_damage",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": 0.01
+      }
+    },
+    {
+      "type": "tiered:generic.range_attack_damage",
+      "modifier": {
+        "id": "tiered:jagged_generic_range_attack_damage",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": 0.0025
+      }
+    }
+  ]
+}

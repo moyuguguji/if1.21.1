@@ -116,13 +116,13 @@
                   "Health": 20,
                   "Size": 0,
                   "CustomName": "{\"text\":\" \"}",
-                  "Attributes": [
+                  "id": "minecraft:slime",
+                  "attributes": [
                     {
                       "id": "minecraft:generic.max_health",
                       "base": 20
                     }
-                  ],
-                  "id": "minecraft:slime"
+                  ]
                 }
               }
             },
@@ -158,7 +158,7 @@
                 "min": 0,
                 "max": 10
               },
-              "treasure": false
+              "options": "#minecraft:in_enchanting_table"
             }
           ]
         },
@@ -177,7 +177,7 @@
                 "min": 0,
                 "max": 10
               },
-              "treasure": true
+              "options": "#minecraft:on_random_loot"
             }
           ]
         }

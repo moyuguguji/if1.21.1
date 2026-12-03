@@ -15,7 +15,7 @@
             },
             {
               "function": "minecraft:enchant_randomly",
-              "enchantments": [
+              "options": [
                 "minecraft:thorns",
                 "minecraft:aqua_affinity",
                 "minecraft:respiration"
@@ -64,7 +64,7 @@
           "functions": [
             {
               "function": "minecraft:enchant_randomly",
-              "enchantments": [
+              "options": [
                 "minecraft:thorns",
                 "minecraft:depth_strider"
               ]
@@ -174,7 +174,7 @@
                 "min": 0,
                 "max": 10
               },
-              "treasure": false
+              "options": "#minecraft:in_enchanting_table"
             }
           ]
         }
@@ -330,7 +330,7 @@
             },
             {
               "function": "minecraft:enchant_randomly",
-              "enchantments": [
+              "options": [
                 "minecraft:lure",
                 "minecraft:channeling",
                 "minecraft:riptide",

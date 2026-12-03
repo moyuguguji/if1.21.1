@@ -1,0 +1,47 @@
+{
+  "id": "tiered:infinity_melee",
+  "verifiers": [
+    {
+      "tag": "tiered:melee_weapons"
+    }
+  ],
+  "weight": -1,
+  "style": {
+    "color": "aqua"
+  },
+  "attributes": [
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "id": "tiered:infinity_melee_generic_durable",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": -1
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "minecraft:generic.attack_damage",
+      "modifier": {
+        "id": "tiered:infinity_melee_generic_attack_damage",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": 1
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "minecraft:generic.attack_speed",
+      "modifier": {
+        "id": "tiered:infinity_melee_generic_attack_speed",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": 0.5
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    }
+  ]
+}

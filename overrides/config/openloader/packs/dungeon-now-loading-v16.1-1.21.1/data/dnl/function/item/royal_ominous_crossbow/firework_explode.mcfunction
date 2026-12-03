@@ -1,0 +1,23 @@
+data merge entity @s {FireworksItem:{id:"minecraft:firework_rocket",count:1,components:{"minecraft:fireworks":{explosions:[{shape:"large_ball",colors:[I;3392577],fade_colors:[I;3931969],has_trail:true,has_twinkle:true},{shape:"large_ball"},{shape:"large_ball"}]}}}}
+summon arrow ~ ~ ~ {damage:6.0d,life:1100,Motion:[0.0d,-1.0d,0.0d]}
+summon arrow ~ ~ ~ {damage:6.0d,life:1100,Motion:[1.0d,-1.0d,0.0d]}
+summon arrow ~ ~ ~ {damage:6.0d,life:1100,Motion:[0.0d,-1.0d,1.0d]}
+summon arrow ~ ~ ~ {damage:6.0d,life:1100,Motion:[-1.0d,-1.0d,0.0d]}
+summon arrow ~ ~ ~ {damage:6.0d,life:1100,Motion:[0.0d,-1.0d,-1.0d]}
+summon arrow ~ ~ ~ {damage:6.0d,life:1100,Motion:[1.0d,-1.0d,1.0d]}
+summon arrow ~ ~ ~ {damage:6.0d,life:1100,Motion:[-1.0d,-1.0d,1.0d]}
+summon arrow ~ ~ ~ {damage:6.0d,life:1100,Motion:[1.0d,-1.0d,-1.0d]}
+summon arrow ~ ~ ~ {damage:6.0d,life:1100,Motion:[0.5d,-1.0d,0.0d]}
+summon arrow ~ ~ ~ {damage:6.0d,life:1100,Motion:[0.0d,-1.0d,0.5d]}
+summon arrow ~ ~ ~ {damage:6.0d,life:1100,Motion:[-0.5d,-1.0d,0.0d]}
+summon arrow ~ ~ ~ {damage:6.0d,life:1100,Motion:[0.0d,-1.0d,-0.5d]}
+summon arrow ~ ~ ~ {damage:6.0d,life:1100,Motion:[0.5d,-1.0d,0.5d]}
+summon arrow ~ ~ ~ {damage:6.0d,life:1100,Motion:[-0.5d,-1.0d,0.5d]}
+summon arrow ~ ~ ~ {damage:6.0d,life:1100,Motion:[0.5d,-1.0d,-0.5d]}
+summon arrow ~ ~ ~ {damage:6.0d,life:1100,Motion:[0.3d,-1.0d,0.0d]}
+summon arrow ~ ~ ~ {damage:6.0d,life:1100,Motion:[0.0d,-1.0d,0.3d]}
+summon arrow ~ ~ ~ {damage:6.0d,life:1100,Motion:[-0.3d,-1.0d,0.0d]}
+summon arrow ~ ~ ~ {damage:6.0d,life:1100,Motion:[0.0d,-1.0d,-0.3d]}
+summon arrow ~ ~ ~ {damage:6.0d,life:1100,Motion:[0.3d,-1.0d,0.3d]}
+summon arrow ~ ~ ~ {damage:6.0d,life:1100,Motion:[-0.3d,-1.0d,0.3d]}
+summon arrow ~ ~ ~ {damage:6.0d,life:1100,Motion:[0.3d,-1.0d,-0.3d]}

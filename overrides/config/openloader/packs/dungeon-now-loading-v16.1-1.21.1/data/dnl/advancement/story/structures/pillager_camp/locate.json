@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:gray_wool",
+      "components": {
+        "minecraft:custom_model_data": 600018
+      }
+    },
+    "title": "掠夺者营地",
+    "description": "找到一座平原掠夺者营地",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "dnl:story/themes/illager/locate",
+  "criteria": {
+    "locate_pillager_camp": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structures": "dnl:plains_pillager_camp"
+          }
+        }
+      }
+    },
+    "locate_pillager_camp_boss": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structures": "dnl:plains_pillager_camp_boss"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "locate_pillager_camp",
+      "locate_pillager_camp_boss"
+    ]
+  ]
+}

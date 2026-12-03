@@ -1080,7 +1080,6 @@
 	quest.4ED84A65F59D6212.title: "{quest.E1CF783788172148.title}"
 	quest.4EF5AD0030EED009.quest_desc: [
 		"{chapter.19.quest.23.description.1}"
-		"{image:kubejs:textures/ftbq/kibe.png width:200 height:100 align:1}"
 		"{chapter.19.quest.23.description.2}"
 	]
 	quest.4F309FFEA518F32C.quest_desc: [

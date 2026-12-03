@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:player_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:custom_name": "{\"translate\":\"Bla5tb0t's Head\",\"color\":\"yellow\",\"italic\":false}",
+                "minecraft:lore": [
+                  "{\"translate\":\"Why do they call it oven when you of in\",\"color\":\"gray\",\"italic\":false}",
+                  "{\"translate\":\"the cold food of out hot eat the food\",\"color\":\"gray\",\"italic\":false}"
+                ],
+                "minecraft:profile": {
+                  "name": "Bla5tb0t"
+                }
+              }
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{dnl:{name:\"checkpoint_player_head\",item:1,id:4001}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

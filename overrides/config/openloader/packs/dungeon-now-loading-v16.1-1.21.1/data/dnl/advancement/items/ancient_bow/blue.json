@@ -3,17 +3,20 @@
     "requirement": {
       "trigger": "minecraft:player_hurt_entity",
       "conditions": {
-        "player": [],
         "damage": {
           "type": {
-            "is_projectile": true,
+            "tags": [
+              {
+                "id": "minecraft:is_projectile",
+                "expected": true
+              }
+            ],
             "direct_entity": {
               "type": "#minecraft:arrows",
               "nbt": "{Tags:['dnl.item.projectile','dnl.ancient_bow.blue_arrow']}"
             }
           }
-        },
-        "entity": []
+        }
       }
     }
   },

@@ -1,0 +1,1 @@
+summon skeleton ~ ~ ~ {Tags:["dnl.mob","dnl.frost_watcher_pumpkin"],PersistenceRequired:1b,HandItems:[{id:"minecraft:golden_sword",count:1,components:{"minecraft:enchantments":{levels:{"minecraft:sharpness":5}}}},{}],HandDropChances:[0.0f,0.0f],ArmorItems:[{},{},{},{id:"minecraft:jack_o_lantern",count:1}],ArmorDropChances:[0.0f,0.0f,0.0f,0.0f]}

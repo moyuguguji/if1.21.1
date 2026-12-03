@@ -1,6 +1,10 @@
 {
     "pack": {
         "pack_format": 48,
-        "description": "Dungeon - Now Loading v16.1"
+        "supported_formats": [
+            34,
+            48
+        ],
+        "description": "Dungeon Now Loading v18+16.1 Hybrid (1.21.1 Full Port)"
     }
 }

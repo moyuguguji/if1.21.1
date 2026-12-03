@@ -1,7 +1,7 @@
 {
   "name": "召唤",
   "description": "强化仆从军团的召唤之道。第一行心得互相独立，第二行心得需要第一行全部点亮。",
-  "item_icon": "servantry:imp_staff",
+  "item_icon": "summoner:imp_staff",
   "initial_state": "selectable",
   "insights": [
     { "id": "summon:summon_damage_1",   "depth": 0 },

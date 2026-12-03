@@ -192,6 +192,8 @@
     "minecraft:white_wall_banner",
     "minecraft:wither_rose",
     "minecraft:yellow_banner",
-    "minecraft:yellow_wall_banner"
+    "minecraft:yellow_wall_banner",
+    "#minecraft:wool_carpets",
+    "minecraft:sea_pickle"
   ]
 }

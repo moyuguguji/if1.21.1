@@ -1,0 +1,13 @@
+[
+  {
+    "function": "minecraft:set_components",
+    "components": {
+      "minecraft:unbreakable": {}
+    }
+  },
+  {
+    "function": "minecraft:set_damage",
+    "damage": 0,
+    "add": false
+  }
+]

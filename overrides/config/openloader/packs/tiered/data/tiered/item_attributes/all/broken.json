@@ -1,0 +1,41 @@
+{
+  "id": "tiered:broken",
+  "verifiers": [
+    {
+      "tag": "minecraft:shovels"
+    },
+    {
+      "tag": "minecraft:pickaxes"
+    },
+    {
+      "tag": "minecraft:hoes"
+    },
+    {
+      "tag": "minecraft:axes"
+    },
+    {
+      "tag": "tiered:multi_tool"
+    }
+  ],
+  "weight": 100,
+  "style": {
+    "color": "dark_gray"
+  },
+  "attributes": [
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "id": "tiered:broken_generic_durable",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": -0.1
+      },
+      "optional_equipment_slots": [
+        "mainhand",
+        "feet",
+        "legs",
+        "chest",
+        "head"
+      ]
+    }
+  ]
+}

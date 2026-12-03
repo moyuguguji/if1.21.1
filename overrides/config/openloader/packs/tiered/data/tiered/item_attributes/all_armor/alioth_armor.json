@@ -1,0 +1,58 @@
+{
+  "id": "tiered:alioth_armor",
+  "verifiers": [
+    {
+      "tag": "minecraft:foot_armor"
+    }
+  ],
+  "weight": 1,
+  "style": {
+    "color": "light_purple"
+  },
+  "attributes": [
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "id": "tiered:alioth_armor_generic_durable",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": 1
+      },
+      "optional_equipment_slots": [
+        "feet"
+      ]
+    },
+    {
+      "type": "minecraft:generic.armor",
+      "modifier": {
+        "id": "tiered:alioth_armor_generic_armor",
+        "operation": "ADD_VALUE",
+        "amount": 6
+      },
+      "optional_equipment_slots": [
+        "feet"
+      ]
+    },
+    {
+      "type": "minecraft:generic.movement_speed",
+      "modifier": {
+        "id": "tiered:alioth_armor_generic_movement_speed",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": 0.1
+      },
+      "optional_equipment_slots": [
+        "feet"
+      ]
+    },
+    {
+      "type": "artifacts:generic.invincibility_ticks",
+      "modifier": {
+        "id": "tiered:alioth_armor_generic_invincibility_ticks",
+        "operation": "ADD_VALUE",
+        "amount": 8
+      },
+      "optional_equipment_slots": [
+        "feet"
+      ]
+    }
+  ]
+}

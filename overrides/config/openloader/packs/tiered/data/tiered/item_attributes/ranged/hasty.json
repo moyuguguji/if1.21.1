@@ -1,0 +1,48 @@
+{
+  "id": "tiered:hasty_ranged",
+  "verifiers": [
+    {
+      "tag": "c:tools/bow"
+    },
+    {
+      "tag": "minecraft:enchantable/bow"
+    },
+    {
+      "tag": "c:tools/crossbow"
+    },
+    {
+      "tag": "minecraft:enchantable/crossbow"
+    },
+    {
+      "tag": "c:tools/ranged_weapon"
+    }
+  ],
+  "weight": 300,
+  "style": {
+    "color": "light_purple"
+  },
+  "attributes": [
+    {
+      "type": "cataclysm:additional_critical_damage",
+      "modifier": {
+        "id": "tiered:hasty_ranged_additional_critical_damage",
+        "operation": "ADD_VALUE",
+        "amount": 15
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "minecraft:generic.movement_speed",
+      "modifier": {
+        "id": "tiered:hasty_ranged_generic_movement_speed",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": 0.1
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    }
+  ]
+}

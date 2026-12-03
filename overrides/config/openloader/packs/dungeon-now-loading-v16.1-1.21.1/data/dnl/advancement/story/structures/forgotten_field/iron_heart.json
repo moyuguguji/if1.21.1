@@ -24,10 +24,8 @@
             "items": [
               "minecraft:iron_helmet"
             ],
-            "components": {
-              "minecraft:custom_data": {
-                "dnl.golem_heart_helmet": 1
-              }
+            "predicates": {
+              "minecraft:custom_data": "{\"dnl.golem_heart_helmet\":1}"
             }
           }
         ]
@@ -41,10 +39,8 @@
             "items": [
               "minecraft:iron_chestplate"
             ],
-            "components": {
-              "minecraft:custom_data": {
-                "dnl.golem_heart_chestplate": 1
-              }
+            "predicates": {
+              "minecraft:custom_data": "{\"dnl.golem_heart_chestplate\":1}"
             }
           }
         ]
@@ -58,10 +54,8 @@
             "items": [
               "minecraft:iron_leggings"
             ],
-            "components": {
-              "minecraft:custom_data": {
-                "dnl.golem_heart_leggings": 1
-              }
+            "predicates": {
+              "minecraft:custom_data": "{\"dnl.golem_heart_leggings\":1}"
             }
           }
         ]
@@ -75,10 +69,8 @@
             "items": [
               "minecraft:iron_boots"
             ],
-            "components": {
-              "minecraft:custom_data": {
-                "dnl.golem_heart_boots": 1
-              }
+            "predicates": {
+              "minecraft:custom_data": "{\"dnl.golem_heart_boots\":1}"
             }
           }
         ]

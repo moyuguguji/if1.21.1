@@ -1,0 +1,55 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:crossbow",
+      "components": {
+        "minecraft:custom_model_data": 4040007
+      }
+    },
+    "title": "不祥进化",
+    "description": "将不祥之斧或不祥之弩升至满级并进化为皇家版本",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "dnl:story/structures/pillager_camp/obtain_all_ominous_tools",
+  "criteria": {
+    "royal ominous axe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:diamond_axe"
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{dnl:{name:\"royal_ominous_axe\"}}"
+            }
+          }
+        ]
+      }
+    },
+    "royal ominous crossbow": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:crossbow"
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{dnl:{name:\"royal_ominous_crossbow\"}}"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "royal ominous axe",
+      "royal ominous crossbow"
+    ]
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:map",
+          "functions": [
+            {
+              "function": "minecraft:exploration_map",
+              "destination": "dnl:plains_pillager_camp_boss",
+              "decoration": "red_x",
+              "zoom": 1,
+              "skip_existing_chunks": false
+            },
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:custom_name": "{\"translate\":\"Dungeon Map\",\"color\":\"#008709\",\"italic\":false}",
+                "minecraft:lore": [
+                  "{\"translate\":\"Pillager Camp Boss\",\"color\":\"gray\",\"italic\":false}"
+                ],
+                "minecraft:hide_additional_tooltip": {},
+                "minecraft:custom_model_data": 4040018
+              }
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{dnl.map:1b,dnl.plains_pillager_camp_boss:1b}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,9 +1,13 @@
+// priority: 900
+// server_scripts 共享业务常量(顶层统一用 let, 避免 Rhino 跨文件 const 冲突)
+
 let PD_KEY_FIRST_LOGIN = 'first_login'
 let PD_KEY_DIFFICULTY = 'difficulty'
 let PD_KEY_present = 'present'
 
-/** 
- * @type {Record<number, {name: string, color: number, attackMul: number, hurtMul: number}>} 
+/**
+ * 难度配置表(0=旅途 1=经典 2=专家 3=大师 4=死亡 5=永恒)
+ * @type {Record<number, {name: string, color: number, attackMul: number, hurtMul: number}>}
  */
 let LIST_DIFFICULTIES = [
     { name: 'journey', color: 0x55FF55, attackMul: 1, hurtMul: 1 },
@@ -15,6 +19,7 @@ let LIST_DIFFICULTIES = [
 ]
 
 /**
+ * 显式 Boss 名单(额外补充实体标签 c:bosses 等)
  * @type {string[]}
  */
 let LIST_BOSSES = [
@@ -37,25 +42,18 @@ let LIST_BOSSES = [
     'cataclysm:ender_golem',
     'cataclysm:netherite_monstrosity',
 ]
-
-/**
- * @type {string[]}
- */
-let LIST_ZOMBIES = [
-    'minecraft:zombie',
-    'minecraft:zombie_villager',
-    'minecraft:husk',
-    'minecraft:drowned'
-]
-
 // ========== 预知眼 ==========
-let PD_KEY_PRECOG_CHARGES  = 'kubejs:precog_charges'
-let PD_KEY_OVERHEAT_END    = 'kubejs:overheat_end_time'
-let PD_KEY_IS_OVERHEAT     = 'kubejs:is_overheat'
+let PD_KEY_PRECOG_CHARGES   = 'kubejs:precog_charges'
+let PD_KEY_OVERHEAT_END     = 'kubejs:overheat_end_time'
+let PD_KEY_IS_OVERHEAT      = 'kubejs:is_overheat'
 let PRECOG_DODGE_COST       = 5
 let PRECOG_DEFAULT_CHARGES  = 30
+let PRECOG_MAX_CHARGES      = 30
 let PRECOG_OVERHEAT_CHARGES = 30
 let PRECOG_OVERHEAT_TICKS   = 1200
+
+// ========== 幸运 7 ==========
+let PD_KEY_LUCKY_HITS = 'kubejs:lucky_seven_hits'
 
 // ========== 哔哔机 ==========
 let PD_KEY_BEEPER_NEXT = 'kubejs:beeper_next'
@@ -67,11 +65,11 @@ let PD_KEY_BEEPER_RESULT_TYPE = 'kubejs:beeper_result_type'
 let PD_KEY_BEEPER_COMPLETED_MASK = 'kubejs:beeper_completed_mask'
 let PD_KEY_COMMAND_PROTECTION = 'kubejs:command_protection'
 let PD_KEY_KARMA = 'kubejs:karma'
-const CP_MAX = 9
-const TICKS_1MIN = 1200  // 1 分钟
+let CP_MAX = 9
+let TICKS_1MIN = 1200  // 1 分钟
 
 /** @type {string[]} */
-const BEEPER_TASKS = [
+let BEEPER_TASKS = [
     'msg.beeper.task.destroy_grass',
     'msg.beeper.task.kill_zombie',
     'msg.beeper.task.collect_flower',
@@ -92,4 +90,47 @@ const BEEPER_TASKS = [
     'msg.beeper.task.milk_cow',
     'msg.beeper.task.craft_chest',
     'msg.beeper.task.dig_hole',
+]
+
+// ========== 回声腰带 & 原版敌对生物回声 ==========
+let ECHO_BELT_ID = 'kubejs:echo'
+let ECHO_DROP_CHANCE = 0.01
+let ECHO_HOSTILE_MOB_IDS = [
+    'blaze',
+    'bogged',
+    'breeze',
+    'cave_spider',
+    'creeper',
+    'drowned',
+    'elder_guardian',
+    'ender_dragon',
+    'enderman',
+    'endermite',
+    'evoker',
+    'ghast',
+    'guardian',
+    'hoglin',
+    'husk',
+    'magma_cube',
+    'phantom',
+    'piglin',
+    'piglin_brute',
+    'pillager',
+    'ravager',
+    'shulker',
+    'silverfish',
+    'skeleton',
+    'slime',
+    'spider',
+    'stray',
+    'vex',
+    'vindicator',
+    'warden',
+    'witch',
+    'wither',
+    'wither_skeleton',
+    'zoglin',
+    'zombie',
+    'zombie_villager',
+    'zombified_piglin',
 ]

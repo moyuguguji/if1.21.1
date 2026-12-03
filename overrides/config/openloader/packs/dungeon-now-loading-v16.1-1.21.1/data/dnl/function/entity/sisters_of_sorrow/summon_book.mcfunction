@@ -1,0 +1,4 @@
+summon item ~ ~2 ~ {Tags:["dnl.item","dnl.sealed_relic","dnl.new"],NoGravity:1b,Age:-32768,Item:{id:"minecraft:enchanted_book",count:1,components:{"minecraft:custom_name":'{"translate":"Sealed Relic","color":"aqua","italic":false}',"minecraft:lore":['{"translate":"Curse of Sorrow","color":"red","italic":false}','{"translate":""}','{"translate":"\\"Causes the ghastly tears to","color":"gray","italic":false}','{"translate":"fall endlessly. Lightning","color":"gray","italic":false}','{"translate":"strikes the land more often\\"","color":"gray","italic":false}'],"minecraft:enchantment_glint_override":true,"minecraft:custom_data":{SealedRelic:1b}}}}
+summon marker ~ ~ ~ {Tags:["dnl.marker","dnl.sisters_of_sorrow.disable_book_summon","dnl.new"]}
+scoreboard players operation @e[type=item, tag=dnl.new] dnl.lid = @s dnl.lid
+tag @e[type=item, tag=dnl.new] remove dnl.new

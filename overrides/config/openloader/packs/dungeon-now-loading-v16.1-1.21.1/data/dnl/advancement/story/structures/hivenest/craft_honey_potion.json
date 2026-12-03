@@ -23,10 +23,8 @@
       "conditions": {
         "items": [
           {
-            "components": {
-              "minecraft:custom_data": {
-                "dnl.honey_potion": 1
-              }
+            "predicates": {
+              "minecraft:custom_data": "{\"dnl.honey_potion\":1}"
             }
           }
         ]

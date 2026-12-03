@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:player_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:custom_name": "{\"translate\":\"Mitchy_Moo's Head\",\"color\":\"yellow\",\"italic\":false}",
+                "minecraft:lore": [
+                  "{\"translate\":\"Get me out of this chest! PLEASE!\",\"color\":\"gray\",\"italic\":false}"
+                ],
+                "minecraft:profile": {
+                  "name": "Mitchy_Moo"
+                }
+              }
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{dnl:{name:\"checkpoint_player_head\",item:1,id:4001}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

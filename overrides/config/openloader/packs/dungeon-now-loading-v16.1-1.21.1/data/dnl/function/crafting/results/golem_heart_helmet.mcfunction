@@ -3,6 +3,7 @@ execute if entity @s[nbt={Item:{id:"minecraft:iron_ingot"}}] at @s positioned ~ 
 execute if entity @s[nbt={Item:{id:"minecraft:iron_block"}}] at @s positioned ~ ~1.5 ~ as @e[type=minecraft:item_frame,tag=dnl.material,tag=!dnl.material.used,tag=dnl.iron_block,distance=..2.1,sort=random,limit=1] at @s run function dnl:crafting/material_used
 execute if entity @s[nbt={Item:{id:"minecraft:vine"}}] at @s positioned ~ ~1.5 ~ as @e[type=minecraft:item_frame,tag=dnl.material,tag=!dnl.material.used,tag=dnl.vine,distance=..2.1,sort=random,limit=1] at @s run function dnl:crafting/material_used
 execute if entity @s[nbt={Item:{id:"minecraft:poppy",components:{"minecraft:custom_data":{"dnl.poppy_of_flanders":1b}}}}] at @s positioned ~ ~1.5 ~ as @e[type=minecraft:item_frame,tag=dnl.material,tag=!dnl.material.used,tag=dnl.poppy_of_flanders,distance=..2.1,sort=random,limit=1] at @s run function dnl:crafting/material_used
+execute if entity @s[nbt={Item:{id:"minecraft:poppy",components:{"minecraft:custom_data":{dnl:{name:"poppy_of_memories"}}}}}] at @s positioned ~ ~1.5 ~ as @e[type=minecraft:item_frame,tag=dnl.material,tag=!dnl.material.used,tag=dnl.poppy_of_flanders,distance=..2.1,sort=random,limit=1] at @s run function dnl:crafting/material_used
 
 
 ### Reset Crafter ###

@@ -1,0 +1,1 @@
+summon creeper ~ ~ ~ {Tags:["dnl.mob","dnl.gallery_of_illusion","dnl.creeper"],PersistenceRequired:1b,Health:24.0f,attributes:[{id:"minecraft:generic.max_health",base:24},{id:"minecraft:generic.movement_speed",base:0.5d}]}

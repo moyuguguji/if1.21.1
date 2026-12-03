@@ -20,11 +20,8 @@
       "conditions": {
         "items": [
           {
-            "components": {
-              "minecraft:custom_data": {
-                "dnl.castle": 1,
-                "dnl.treasure": 1
-              }
+            "predicates": {
+              "minecraft:custom_data": "{\"dnl.castle\":1,\"dnl.treasure\":1}"
             }
           }
         ]

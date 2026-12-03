@@ -3,15 +3,28 @@
     "requirement": {
       "trigger": "minecraft:item_used_on_block",
       "conditions": {
-        "item": {
-          "item": "minecraft:music_disc_strad",
-          "components": {
-            "minecraft:lore": [
-              "{\"text\":\"C418 - Alpha\",\"color\":\"gray\",\"italic\":false}"
-            ],
-            "minecraft:hide_tooltip": {}
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "minecraft:jukebox"
+              }
+            }
+          },
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": "minecraft:music_disc_strad",
+              "components": {
+                "minecraft:lore": [
+                  "{\"text\":\"C418 - Alpha\",\"color\":\"gray\",\"italic\":false}"
+                ],
+                "minecraft:hide_tooltip": {}
+              }
+            }
           }
-        }
+        ]
       }
     }
   },

@@ -1,7 +1,7 @@
 {
   "name": "召唤精通",
   "description": "完成召唤模块全部心得后获得。仆从栏 +2、哨戒仆从栏 +1，仆从伤害 +15%、击退 +15%、索敌范围 +10%。",
-  "item_icon": "servantry:stardust_fragment",
+  "item_icon": "summoner:stardust_fragment",
   "condition": {
     "type": "epiphany:module_completed",
     "module": "summon:summon"
@@ -11,31 +11,31 @@
   "reward": [
     {
       "type": "epiphany:attribute",
-      "attribute": "lyra:servant_max_count",
+      "attribute": "lyra:minion_max_count",
       "amount": 2.0,
       "operation": "add_value"
     },
     {
       "type": "epiphany:attribute",
-      "attribute": "lyra:sentry_servant_max_count",
+      "attribute": "lyra:sentry_max_count",
       "amount": 1.0,
       "operation": "add_value"
     },
     {
       "type": "epiphany:attribute",
-      "attribute": "lyra:servant_damage",
+      "attribute": "lyra:summon_damage",
       "amount": 0.15,
       "operation": "add_multiplied_base"
     },
     {
       "type": "epiphany:attribute",
-      "attribute": "lyra:servant_knockback",
+      "attribute": "lyra:summon_knockback",
       "amount": 0.15,
       "operation": "add_multiplied_base"
     },
     {
       "type": "epiphany:attribute",
-      "attribute": "lyra:servant_search_range",
+      "attribute": "lyra:summon_search_range",
       "amount": 0.1,
       "operation": "add_multiplied_base"
     }

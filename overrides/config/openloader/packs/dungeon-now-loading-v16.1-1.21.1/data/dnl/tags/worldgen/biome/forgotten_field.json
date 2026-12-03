@@ -1,8 +1,9 @@
 {
-    "replace": false,
-    "values": [
-        "minecraft:plains",
-        "minecraft:snowy_plains",
-        "#dnl:terralith/is_plains"
-    ]
+  "replace": false,
+  "values": [
+    "minecraft:plains",
+    "minecraft:snowy_plains",
+    "#dnl:terralith/is_plains",
+    "minecraft:sunflower_plains"
+  ]
 }

@@ -1,6 +1,6 @@
 #built using mc-build (https://github.com/mc-build/mc-build)
 
-execute as @a[dx=20,dy=13,dz=20] run title @s actionbar {"text":"Defeat All the Mobs!","color":"red","italic":false}
+execute as @a[dx=20,dy=13,dz=20] run title @s actionbar {"text":"击败所有怪物！","color":"red","italic":false}
 tag @e[type=minecraft:marker,dx=20,dy=13,dz=20,tag=dnl.raid_mob_spawner] add dnl.spawn_raid
 scoreboard players set #dnl.difficulty_1 dnl.difficulty 0
 scoreboard players set #dnl.difficulty_2 dnl.difficulty 0
@@ -11,15 +11,15 @@ scoreboard players set #dnl.difficulty_6 dnl.difficulty 0
 scoreboard players set #dnl.difficulty_7 dnl.difficulty 0
 scoreboard players set #dnl.difficulty_8 dnl.difficulty 0
 scoreboard players set #dnl.difficulty_9 dnl.difficulty 0
-execute store result score #dnl.difficulty_1 dnl.difficulty run execute if entity @e[type=minecraft:marker,dx=20,dy=13,dz=20,tag=dnl.raid_mob_spawner,tag=dnl.difficulty_1]
-execute store result score #dnl.difficulty_2 dnl.difficulty run execute if entity @e[type=minecraft:marker,dx=20,dy=13,dz=20,tag=dnl.raid_mob_spawner,tag=dnl.difficulty_2]
-execute store result score #dnl.difficulty_3 dnl.difficulty run execute if entity @e[type=minecraft:marker,dx=20,dy=13,dz=20,tag=dnl.raid_mob_spawner,tag=dnl.difficulty_3]
-execute store result score #dnl.difficulty_4 dnl.difficulty run execute if entity @e[type=minecraft:marker,dx=20,dy=13,dz=20,tag=dnl.raid_mob_spawner,tag=dnl.difficulty_4]
-execute store result score #dnl.difficulty_5 dnl.difficulty run execute if entity @e[type=minecraft:marker,dx=20,dy=13,dz=20,tag=dnl.raid_mob_spawner,tag=dnl.difficulty_5]
-execute store result score #dnl.difficulty_6 dnl.difficulty run execute if entity @e[type=minecraft:marker,dx=20,dy=13,dz=20,tag=dnl.raid_mob_spawner,tag=dnl.difficulty_6]
-execute store result score #dnl.difficulty_7 dnl.difficulty run execute if entity @e[type=minecraft:marker,dx=20,dy=13,dz=20,tag=dnl.raid_mob_spawner,tag=dnl.difficulty_7]
-execute store result score #dnl.difficulty_8 dnl.difficulty run execute if entity @e[type=minecraft:marker,dx=20,dy=13,dz=20,tag=dnl.raid_mob_spawner,tag=dnl.difficulty_8]
-execute store result score #dnl.difficulty_9 dnl.difficulty run execute if entity @e[type=minecraft:marker,dx=20,dy=13,dz=20,tag=dnl.raid_mob_spawner,tag=dnl.difficulty_9]
+execute store result score #dnl.difficulty_1 dnl.difficulty if entity @e[type=minecraft:marker,dx=20,dy=13,dz=20,tag=dnl.raid_mob_spawner,tag=dnl.difficulty_1]
+execute store result score #dnl.difficulty_2 dnl.difficulty if entity @e[type=minecraft:marker,dx=20,dy=13,dz=20,tag=dnl.raid_mob_spawner,tag=dnl.difficulty_2]
+execute store result score #dnl.difficulty_3 dnl.difficulty if entity @e[type=minecraft:marker,dx=20,dy=13,dz=20,tag=dnl.raid_mob_spawner,tag=dnl.difficulty_3]
+execute store result score #dnl.difficulty_4 dnl.difficulty if entity @e[type=minecraft:marker,dx=20,dy=13,dz=20,tag=dnl.raid_mob_spawner,tag=dnl.difficulty_4]
+execute store result score #dnl.difficulty_5 dnl.difficulty if entity @e[type=minecraft:marker,dx=20,dy=13,dz=20,tag=dnl.raid_mob_spawner,tag=dnl.difficulty_5]
+execute store result score #dnl.difficulty_6 dnl.difficulty if entity @e[type=minecraft:marker,dx=20,dy=13,dz=20,tag=dnl.raid_mob_spawner,tag=dnl.difficulty_6]
+execute store result score #dnl.difficulty_7 dnl.difficulty if entity @e[type=minecraft:marker,dx=20,dy=13,dz=20,tag=dnl.raid_mob_spawner,tag=dnl.difficulty_7]
+execute store result score #dnl.difficulty_8 dnl.difficulty if entity @e[type=minecraft:marker,dx=20,dy=13,dz=20,tag=dnl.raid_mob_spawner,tag=dnl.difficulty_8]
+execute store result score #dnl.difficulty_9 dnl.difficulty if entity @e[type=minecraft:marker,dx=20,dy=13,dz=20,tag=dnl.raid_mob_spawner,tag=dnl.difficulty_9]
 scoreboard players operation #dnl.difficulty_1 dnl.difficulty *= #1 dnl.constant
 scoreboard players operation #dnl.difficulty_2 dnl.difficulty *= #2 dnl.constant
 scoreboard players operation #dnl.difficulty_3 dnl.difficulty *= #3 dnl.constant
@@ -44,7 +44,7 @@ scoreboard players reset @s dnl.timer
 scoreboard players set #dnl.raidbar_id dnl.raidbar_id 0
 scoreboard players set #dnl.raidbar_count dnl.count 0
 function dnl.plains_castle:raid/__generated__/while/4
-execute if score #dnl.raidbar_count dnl.count matches 10.. run tellraw @a[distance=..50] {"text":"Raid cannot start, since there's more then 10 raids running in the world.","color":"red"}
+execute if score #dnl.raidbar_count dnl.count matches 10.. run tellraw @a[distance=..50] {"text":"无法开始袭击：世界中同时进行的袭击已超过 10 场。","color":"red"}
 scoreboard players operation @s dnl.raidbar_id = #dnl.raidbar_id dnl.raidbar_id
 execute if score @s dnl.raidbar_id matches 0 run function dnl.plains_castle:raid/__generated__/execute/134
 execute if score @s dnl.raidbar_id matches 1 run function dnl.plains_castle:raid/__generated__/execute/138

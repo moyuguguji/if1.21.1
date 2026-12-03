@@ -1,0 +1,47 @@
+{
+  "id": "tiered:rare_shield",
+  "verifiers": [
+    {
+      "tag": "c:tools/shield"
+    }
+  ],
+  "weight": 152,
+  "style": {
+    "color": "blue"
+  },
+  "attributes": [
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "id": "tiered:rare_shield_generic_durable",
+        "operation": "ADD_VALUE",
+        "amount": 200
+      },
+      "optional_equipment_slots": [
+        "offhand"
+      ]
+    },
+    {
+      "type": "additionalentityattributes:generic.magic_protection",
+      "modifier": {
+        "id": "tiered:rare_shield_generic_magic_protection",
+        "operation": "ADD_VALUE",
+        "amount": 2
+      },
+      "optional_equipment_slots": [
+        "offhand"
+      ]
+    },
+    {
+      "type": "lyra:health_regen",
+      "modifier": {
+        "id": "tiered:rare_shield_health_regen",
+        "operation": "ADD_VALUE",
+        "amount": 0.4
+      },
+      "optional_equipment_slots": [
+        "offhand"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "tiered:shoddy",
+  "verifiers": [
+    {
+      "tag": "minecraft:swords"
+    },
+    {
+      "tag": "tiered:melee_weapons"
+    }
+  ],
+  "weight": 60,
+  "style": {
+    "color": "dark_gray"
+  },
+  "attributes": [
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "id": "tiered:shoddy_generic_durable",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": -0.15
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "minecraft:generic.attack_damage",
+      "modifier": {
+        "id": "tiered:shoddy_generic_attack_damage",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": -0.1
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    }
+  ]
+}

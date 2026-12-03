@@ -1,4 +1,4 @@
-summon witch ~ ~ ~ {Health:78f,PersistenceRequired:1b,Attributes:[{id:"minecraft:generic.max_health",base:78}]}
+summon witch ~ ~ ~ {Health:78f,PersistenceRequired:1b,attributes:[{id:"minecraft:generic.max_health",base:78}]}
 data merge entity @e[type=witch,limit=1,sort=nearest] {Health:78f}
 
 ### Minion Mobs ###

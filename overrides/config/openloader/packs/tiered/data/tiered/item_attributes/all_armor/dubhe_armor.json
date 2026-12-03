@@ -1,0 +1,58 @@
+{
+  "id": "tiered:dubhe_armor",
+  "verifiers": [
+    {
+      "tag": "minecraft:leg_armor"
+    }
+  ],
+  "weight": 1,
+  "style": {
+    "color": "light_purple"
+  },
+  "attributes": [
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "id": "tiered:dubhe_armor_generic_durable",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": 1
+      },
+      "optional_equipment_slots": [
+        "legs"
+      ]
+    },
+    {
+      "type": "minecraft:generic.armor",
+      "modifier": {
+        "id": "tiered:dubhe_armor_generic_armor",
+        "operation": "ADD_VALUE",
+        "amount": 6
+      },
+      "optional_equipment_slots": [
+        "legs"
+      ]
+    },
+    {
+      "type": "minecraft:generic.attack_damage",
+      "modifier": {
+        "id": "tiered:dubhe_armor_generic_attack_damage",
+        "operation": "ADD_VALUE",
+        "amount": 5
+      },
+      "optional_equipment_slots": [
+        "legs"
+      ]
+    },
+    {
+      "type": "artifacts:generic.sprinting_speed",
+      "modifier": {
+        "id": "tiered:dubhe_armor_generic_sprinting_speed",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": 0.4
+      },
+      "optional_equipment_slots": [
+        "legs"
+      ]
+    }
+  ]
+}

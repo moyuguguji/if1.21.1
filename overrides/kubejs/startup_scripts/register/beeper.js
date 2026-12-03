@@ -1,11 +1,9 @@
 // priority: 100
 // 哔哔机 - 腰部饰品
-// 常量见 ../util/beeper_const.js
+// 常量见 ../util/beeper_const.js, Java 类引用见 ../util/import.js
 
-const $SoundEvent = Java.loadClass('net.minecraft.sounds.SoundEvent')
-const $ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
-const SOUND_SEND = $SoundEvent.createVariableRangeEvent($ResourceLocation.parse('kubejs:beeper_send'))
-const SOUND_COMPLETE = $SoundEvent.createVariableRangeEvent($ResourceLocation.parse('kubejs:beeper_complete'))
+let SOUND_SEND = $SoundEvent.createVariableRangeEvent($ResourceLocation.parse('kubejs:beeper_send'))
+let SOUND_COMPLETE = $SoundEvent.createVariableRangeEvent($ResourceLocation.parse('kubejs:beeper_complete'))
 
 // ============================================================
 // 辅助函数
@@ -166,18 +164,34 @@ StartupEvents.registry("item", event => {
                     if (!player || !player.isPlayer() || player.level.isClientSide()) return
                     initState(player, player.server.tickCount)
                 })
-                .canEquip((slotContext, stack) => true)
-                .canUnequip((slotContext, stack) => {
+                .onUnequip((slotContext, oldStack, newStack) => {
                     const player = slotContext.entity()
                     if (player && player.isPlayer() && !player.level.isClientSide()) {
-                        const s = player.server
-                        s.runCommandSilent(`effect clear ${player.gameProfile.name} kubejs:command_protection`)
-                        s.runCommandSilent(`effect clear ${player.gameProfile.name} kubejs:karma`)
+                        player.removeEffect(EFFECT_CP)
+                        player.removeEffect(EFFECT_KARMA)
                         player.persistentData.putInt(PDK_TASK, -1)
                         player.persistentData.putInt(PDK_PROGRESS, 0)
                         player.persistentData.putInt(PDK_GARBLED_END, 0)
                     }
-                    return true
                 })
+                .canEquip((slotContext, stack) => {
+                    const player = slotContext.entity()
+                    if (!player || !player.isPlayer()) return true
+                    try {
+                        return !player.isCuriosEquipped('kubejs:beeper')
+                    } catch (e) {
+                        return true
+                    }
+                })
+                .canEquipFromUse((slotContext, stack) => {
+                    const player = slotContext.entity()
+                    if (!player || !player.isPlayer()) return true
+                    try {
+                        return !player.isCuriosEquipped('kubejs:beeper')
+                    } catch (e) {
+                        return true
+                    }
+                })
+                .canUnequip((slotContext, stack) => true)
         )
 })

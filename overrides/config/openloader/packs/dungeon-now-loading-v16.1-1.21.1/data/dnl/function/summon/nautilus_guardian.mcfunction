@@ -1,0 +1,1 @@
+summon elder_guardian ~ ~ ~ {DeathLootTable:"dnl:entity/nautilus_guardian/death",Tags:["dnl.boss","dnl.mob","dnl.tick","dnl.nautilus_guardian"],PersistenceRequired:1b,Health:90.0f,attributes:[{id:"minecraft:generic.max_health",base:90}]}

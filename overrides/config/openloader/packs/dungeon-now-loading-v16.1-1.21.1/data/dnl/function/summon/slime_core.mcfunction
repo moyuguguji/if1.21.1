@@ -1,0 +1,1 @@
+summon slime ~ ~ ~ {DeathLootTable:"dnl:entity/slime_core/death",Tags:["dnl.boss","dnl.mob","dnl.tick","dnl.slime_core"],PersistenceRequired:1b,Health:"386b",attributes:[{id:"minecraft:generic.knockback_resistance",base:1},{id:"minecraft:generic.movement_speed",base:0}],Size:9}

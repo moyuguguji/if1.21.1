@@ -1,0 +1,22 @@
+{
+  "id": "tiered:lucky",
+  "verifiers": [
+    {
+      "tag": "tiered:curios"
+    }
+  ],
+  "weight": 50,
+  "style": {
+    "color": "dark_purple"
+  },
+  "attributes": [
+    {
+      "type": "combatevolved:crit_chance",
+      "modifier": {
+        "id": "tiered:lucky_crit_chance",
+        "operation": "ADD_VALUE",
+        "amount": 0.04
+      }
+    }
+  ]
+}

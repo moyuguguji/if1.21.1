@@ -1,0 +1,2180 @@
+{
+  "id": "ponderer:spectrum_fusion_shrine",
+  "items": [
+    "spectrum:fusion_shrine_basalt",
+    "spectrum:fusion_shrine_calcite"
+  ],
+  "title": {
+    "zh_cn": "融合圣坛",
+    "en_us": "Fusion Shrine"
+  },
+  "structures": [
+    "ponderer:spectrum_fusion_shrine",
+    "ponderer:spectrum_fusion_shrine_base",
+    "ponderer:spectrum_fusion_shrine_up"
+  ],
+  "tags": [],
+  "scenes": [
+    {
+      "id": "structure",
+      "title": {
+        "zh_cn": "结构：融合圣坛",
+        "en_us": "Structure: Fusion Shrine"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:spectrum_fusion_shrine_base",
+          "scale": 0.6,
+          "rotation": 90,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            0,
+            0,
+            2
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            2,
+            0,
+            0
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            3,
+            0,
+            0
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            4,
+            0,
+            0
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            5,
+            0,
+            0
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            6,
+            0,
+            0
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            1,
+            0,
+            1
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            2,
+            0,
+            1
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            3,
+            0,
+            1
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            4,
+            0,
+            1
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            5,
+            0,
+            1
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            6,
+            0,
+            1
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            7,
+            0,
+            1
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            1,
+            0,
+            2
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:chiseled_polished_basalt",
+          "blockPos": [
+            2,
+            0,
+            2
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            3,
+            0,
+            2
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            4,
+            0,
+            2
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            5,
+            0,
+            2
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:chiseled_polished_basalt",
+          "blockPos": [
+            6,
+            0,
+            2
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            7,
+            0,
+            2
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            8,
+            0,
+            2
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            0,
+            0,
+            3
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            1,
+            0,
+            3
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            2,
+            0,
+            3
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt_slab",
+          "blockPos": [
+            3,
+            0,
+            3
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt_slab",
+          "blockPos": [
+            4,
+            0,
+            3
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt_slab",
+          "blockPos": [
+            5,
+            0,
+            3
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            6,
+            0,
+            3
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            7,
+            0,
+            3
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            8,
+            0,
+            3
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            0,
+            0,
+            4
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            1,
+            0,
+            4
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            2,
+            0,
+            4
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt_slab",
+          "blockPos": [
+            3,
+            0,
+            4
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            4,
+            0,
+            4
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt_slab",
+          "blockPos": [
+            5,
+            0,
+            4
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            6,
+            0,
+            4
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            7,
+            0,
+            4
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            8,
+            0,
+            4
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            0,
+            0,
+            5
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            1,
+            0,
+            5
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            2,
+            0,
+            5
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt_slab",
+          "blockPos": [
+            3,
+            0,
+            5
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt_slab",
+          "blockPos": [
+            4,
+            0,
+            5
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt_slab",
+          "blockPos": [
+            5,
+            0,
+            5
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            6,
+            0,
+            5
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            7,
+            0,
+            5
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            8,
+            0,
+            5
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            0,
+            0,
+            6
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            1,
+            0,
+            6
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:chiseled_polished_basalt",
+          "blockPos": [
+            2,
+            0,
+            6
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            3,
+            0,
+            6
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            4,
+            0,
+            6
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            5,
+            0,
+            6
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:chiseled_polished_basalt",
+          "blockPos": [
+            6,
+            0,
+            6
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            7,
+            0,
+            6
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            8,
+            0,
+            6
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            1,
+            0,
+            7
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            2,
+            0,
+            7
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            3,
+            0,
+            7
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            4,
+            0,
+            7
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            5,
+            0,
+            7
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            6,
+            0,
+            7
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            7,
+            0,
+            7
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            2,
+            0,
+            8
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            3,
+            0,
+            8
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            4,
+            0,
+            8
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            5,
+            0,
+            8
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            6,
+            0,
+            8
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "type": "text",
+          "duration": 55,
+          "text": {
+            "zh_cn": "第 1 层：57 × 磨制玄武岩、8 × 磨制玄武岩台阶、4 × 雕纹磨制玄武岩。",
+            "en_us": "Layer 1: 57 × Polished Basalt, 8 × Polished Basalt Slab, 4 × Chiseled Polished Basalt."
+          },
+          "point": [
+            4.5,
+            0.8,
+            4.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 65
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            2,
+            1,
+            0
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            3,
+            1,
+            0
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            4,
+            1,
+            0
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            5,
+            1,
+            0
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            6,
+            1,
+            0
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt_pillar",
+          "blockProperties": {
+            "axis": "y"
+          },
+          "blockPos": [
+            1,
+            1,
+            1
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt_pillar",
+          "blockProperties": {
+            "axis": "y"
+          },
+          "blockPos": [
+            7,
+            1,
+            1
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            0,
+            1,
+            2
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            8,
+            1,
+            2
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            0,
+            1,
+            3
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            8,
+            1,
+            3
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            0,
+            1,
+            4
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:fusion_shrine_basalt",
+          "blockPos": [
+            4,
+            1,
+            4
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            8,
+            1,
+            4
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            0,
+            1,
+            5
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            8,
+            1,
+            5
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            0,
+            1,
+            6
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            8,
+            1,
+            6
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt_pillar",
+          "blockProperties": {
+            "axis": "y"
+          },
+          "blockPos": [
+            1,
+            1,
+            7
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt_pillar",
+          "blockProperties": {
+            "axis": "y"
+          },
+          "blockPos": [
+            7,
+            1,
+            7
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            2,
+            1,
+            8
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            3,
+            1,
+            8
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            4,
+            1,
+            8
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            5,
+            1,
+            8
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt",
+          "blockPos": [
+            6,
+            1,
+            8
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "type": "text",
+          "duration": 55,
+          "text": {
+            "zh_cn": "第 2 层：20 × 磨制玄武岩、4 × 磨制玄武岩柱、1 × 融合圣坛。",
+            "en_us": "Layer 2: 20 × Polished Basalt, 4 × Polished Basalt Pillar, 1 × Fusion Shrine."
+          },
+          "point": [
+            4.5,
+            1.8,
+            4.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 65
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt_pillar",
+          "blockProperties": {
+            "axis": "y"
+          },
+          "blockPos": [
+            1,
+            2,
+            1
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt_pillar",
+          "blockProperties": {
+            "axis": "y"
+          },
+          "blockPos": [
+            7,
+            2,
+            1
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt_pillar",
+          "blockProperties": {
+            "axis": "y"
+          },
+          "blockPos": [
+            1,
+            2,
+            7
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt_pillar",
+          "blockProperties": {
+            "axis": "y"
+          },
+          "blockPos": [
+            7,
+            2,
+            7
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "type": "text",
+          "duration": 55,
+          "text": {
+            "zh_cn": "第 3 层：4 × 磨制玄武岩柱。",
+            "en_us": "Layer 3: 4 × Polished Basalt Pillar."
+          },
+          "point": [
+            4.5,
+            2.8,
+            4.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 65
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_amethyst",
+          "blockPos": [
+            1,
+            3,
+            1
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_amethyst",
+          "blockPos": [
+            7,
+            3,
+            1
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_amethyst",
+          "blockPos": [
+            1,
+            3,
+            7
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_amethyst",
+          "blockPos": [
+            7,
+            3,
+            7
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "type": "text",
+          "duration": 55,
+          "text": {
+            "zh_cn": "第 4 层：4 × 磨制紫水晶块。",
+            "en_us": "Layer 4: 4 × Polished Amethyst."
+          },
+          "point": [
+            4.5,
+            3.8,
+            4.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 65
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt_slab",
+          "blockPos": [
+            1,
+            4,
+            1
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt_slab",
+          "blockPos": [
+            7,
+            4,
+            1
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt_slab",
+          "blockPos": [
+            1,
+            4,
+            7
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:polished_basalt_slab",
+          "blockPos": [
+            7,
+            4,
+            7
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 1
+        },
+        {
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "type": "text",
+          "duration": 55,
+          "text": {
+            "zh_cn": "第 5 层：4 × 磨制玄武岩台阶。",
+            "en_us": "Layer 5: 4 × Polished Basalt Slab."
+          },
+          "point": [
+            4.5,
+            4.8,
+            4.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 65
+        },
+        {
+          "type": "text",
+          "duration": 55,
+          "text": {
+            "zh_cn": "融合圣坛：9×9×5，需露天。用于融合配方，例如合成缟玛瑙碎片。",
+            "en_us": "Fusion Shrine: 9×9×5 blocks, requires a clear view of the sky. Used for fusion recipes such as crafting Onyx Shards."
+          },
+          "point": [
+            4.5,
+            2.5,
+            4.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 65
+        },
+        {
+          "type": "idle",
+          "duration": 40
+        }
+      ]
+    },
+    {
+      "id": "usage",
+      "title": {
+        "zh_cn": "功能与使用",
+        "en_us": "Function & Usage"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:spectrum_fusion_shrine",
+          "scale": 0.6,
+          "rotation": 90,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "show_controls",
+          "point": [
+            4.5,
+            2,
+            4.5
+          ],
+          "direction": "down",
+          "item": "spectrum:topaz_shard",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "show_controls",
+          "point": [
+            4.5,
+            2,
+            4.5
+          ],
+          "direction": "down",
+          "item": "minecraft:amethyst_shard",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "show_controls",
+          "point": [
+            4.5,
+            2,
+            4.5
+          ],
+          "direction": "down",
+          "item": "spectrum:citrine_shard",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "show_controls",
+          "point": [
+            4.5,
+            2,
+            4.5
+          ],
+          "direction": "down",
+          "item": "minecraft:lava_bucket",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "缟玛瑙碎片配方：托帕石碎片 + 紫水晶碎片 + 黄水晶碎片，另需 1 桶岩浆。",
+            "en_us": "Onyx Shard: Topaz Shard + Amethyst Shard + Citrine Shard, plus 1 bucket of Lava."
+          },
+          "point": [
+            4.5,
+            2,
+            4.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 65
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            4,
+            1,
+            4
+          ],
+          "nbt": "{Items:[{Slot:0b,count:1,id:\"spectrum:citrine_shard\"},{Slot:1b,count:1,id:\"minecraft:amethyst_shard\"},{Slot:2b,count:1,id:\"spectrum:topaz_shard\"}],CraftingTime:0s,CraftingTimeTotal:480s,CurrentRecipe:\"spectrum:fusion_shrine/onyx_shard\",Fluid:{amount:1000,id:\"minecraft:lava\"},OwnerUUID:[I;-1015466589,-1697168830,-1474266886,36528245],Upgrades:[],id:\"spectrum:fusion_shrine_block_entity\"}",
+          "reDrawBlocks": true
+        },
+        {
+          "type": "idle",
+          "duration": 30
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "材料放在圣坛上即可。配方还要求露天、午夜与新月。",
+            "en_us": "Place the ingredients on the shrine. The recipe also requires open sky, midnight and a new moon."
+          },
+          "point": [
+            4.5,
+            2.6,
+            4.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 65
+        },
+        {
+          "type": "spawn_particles",
+          "particle": "minecraft:end_rod",
+          "pos": [
+            4.5,
+            2.2,
+            4.5
+          ],
+          "distribution": "sphere",
+          "spread": [
+            0.5,
+            0.7,
+            0.5
+          ],
+          "count": 8,
+          "duration": 30,
+          "motion": [
+            0,
+            0.06,
+            0
+          ],
+          "attachKeyFrame": true
+        },
+        {
+          "type": "indicate_success",
+          "blockPos": [
+            4,
+            1,
+            4
+          ]
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "条件满足时融合开始，产物为缟玛瑙碎片。",
+            "en_us": "When the conditions are met the fusion starts and yields an Onyx Shard."
+          },
+          "point": [
+            4.5,
+            3,
+            4.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true,
+          "color": "green"
+        },
+        {
+          "type": "idle",
+          "duration": 40
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            4,
+            1,
+            4
+          ],
+          "nbt": "{Items:[],CraftingTime:0s,CraftingTimeTotal:0s,Fluid:{amount:0,id:\"minecraft:empty\"},Upgrades:[],id:\"spectrum:fusion_shrine_block_entity\"}",
+          "reDrawBlocks": true
+        },
+        {
+          "type": "create_item_entity",
+          "item": "spectrum:onyx_shard",
+          "pos": [
+            4.5,
+            2.4,
+            4.5
+          ],
+          "motion": [
+            0,
+            0.05,
+            0
+          ],
+          "count": 1,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 40
+        }
+      ]
+    },
+    {
+      "id": "upgrades",
+      "title": {
+        "zh_cn": "升级组件",
+        "en_us": "Upgrades"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:spectrum_fusion_shrine_up",
+          "scale": 0.6,
+          "rotation": 90,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 55,
+          "text": {
+            "zh_cn": "升级组件放置在结构内部四个角落。",
+            "en_us": "Upgrades go in the four inner corners of the structure."
+          },
+          "point": [
+            4.5,
+            2.4,
+            4.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 65
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:upgrade_speed",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:upgrade_speed",
+          "blockPos": [
+            6,
+            1,
+            2
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:upgrade_speed",
+          "blockPos": [
+            2,
+            1,
+            6
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "set_block",
+          "block": "spectrum:upgrade_speed",
+          "blockPos": [
+            6,
+            1,
+            6
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "idle",
+          "duration": 10
+        },
+        {
+          "type": "idle",
+          "duration": 40
+        }
+      ]
+    },
+    {
+      "id": "rs_automation",
+      "title": {
+        "zh_cn": "RS 自动化（精致光谱）",
+        "en_us": "RS Automation (Refined Spectrum)"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:spectrum_fusion_shrine",
+          "scale": 0.6,
+          "rotation": 90,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "set_block",
+          "block": "refinedstorage:cable",
+          "blockPos": [
+            5,
+            1,
+            4
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            5,
+            1,
+            4
+          ],
+          "nbt": "{West:1b}",
+          "reDrawBlocks": true
+        },
+        {
+          "type": "idle",
+          "duration": 8
+        },
+        {
+          "type": "set_block",
+          "block": "refinedstorage:cable",
+          "blockPos": [
+            6,
+            1,
+            4
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            5,
+            1,
+            4
+          ],
+          "nbt": "{West:1b,East:1b}",
+          "reDrawBlocks": true
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            6,
+            1,
+            4
+          ],
+          "nbt": "{West:1b}",
+          "reDrawBlocks": true
+        },
+        {
+          "type": "idle",
+          "duration": 8
+        },
+        {
+          "type": "set_block",
+          "block": "refinedstorage:autocrafter",
+          "blockProperties": {
+            "active": "true",
+            "direction": "west"
+          },
+          "blockPos": [
+            7,
+            1,
+            4
+          ],
+          "spawnParticles": true
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            5,
+            1,
+            4
+          ],
+          "nbt": "{West:1b,East:1b}",
+          "reDrawBlocks": true
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockPos": [
+            6,
+            1,
+            4
+          ],
+          "nbt": "{West:1b,East:1b}",
+          "reDrawBlocks": true
+        },
+        {
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "用 RS 线缆连接融合圣坛（或将自动合成仓直接朝向它），即可接入精致存储网络。",
+            "en_us": "Connect the Fusion Shrine with RS Cable (or face an Autocrafter directly into it)."
+          },
+          "point": [
+            5.5,
+            1.7,
+            4.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "type": "show_controls",
+          "duration": 55,
+          "point": [
+            7.5,
+            2.0,
+            4.5
+          ],
+          "direction": "down",
+          "action": "right",
+          "item": "refinedstorage:pattern",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "text",
+          "duration": 65,
+          "text": {
+            "zh_cn": "在样板终端右侧切换为「融合圣坛」模式编码样板，放入同网络的自动合成仓。",
+            "en_us": "In a Pattern Grid, select the Fusion Shrine tab on the right to encode a pattern, then place it in an Autocrafter on the same network."
+          },
+          "point": [
+            7.5,
+            1.8,
+            4.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 75
+        },
+        {
+          "type": "indicate_success",
+          "blockPos": [
+            4,
+            1,
+            4
+          ]
+        },
+        {
+          "type": "text",
+          "duration": 70,
+          "text": {
+            "zh_cn": "下单后自动填入材料与所需液体，成品与余物自动回收到 RS 网络。",
+            "en_us": "Auto-inserts items and required fluid, and returns outputs and remainders to the RS network."
+          },
+          "point": [
+            4.5,
+            1.9,
+            4.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true,
+          "color": "green"
+        },
+        {
+          "type": "idle",
+          "duration": 80
+        }
+      ]
+    }
+  ]
+}

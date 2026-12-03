@@ -1,0 +1,22 @@
+{
+  "id": "tiered:hard",
+  "verifiers": [
+    {
+      "tag": "tiered:curios"
+    }
+  ],
+  "weight": 60,
+  "style": {
+    "color": "white"
+  },
+  "attributes": [
+    {
+      "type": "minecraft:generic.armor",
+      "modifier": {
+        "id": "tiered:hard_generic_armor",
+        "operation": "ADD_VALUE",
+        "amount": 1
+      }
+    }
+  ]
+}

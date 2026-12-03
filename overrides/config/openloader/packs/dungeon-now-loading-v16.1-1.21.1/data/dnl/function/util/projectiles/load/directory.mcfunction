@@ -1,0 +1,3 @@
+function #dnl:reaper_framework/event_handler/on_projectile_load
+execute unless score #dnl.remove_unluck dnl.boolean matches 1 if data entity @s item.components."minecraft:potion_contents".custom_effects run data modify entity @s item.components."minecraft:potion_contents".custom_effects append value {id:"minecraft:unluck",duration:10000,amplifier:0b,show_particles:0b}
+execute unless score #dnl.remove_unluck dnl.boolean matches 1 if data entity @s item.components."minecraft:potion_contents".custom_effects store result entity @s item.components."minecraft:potion_contents".custom_effects[{id:"minecraft:unluck",duration:10000}].amplifier byte 1 run scoreboard players get #dnl.pid dnl.bow

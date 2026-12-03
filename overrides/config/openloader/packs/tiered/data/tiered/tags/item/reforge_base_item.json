@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:flint",
+    {
+      "id": "spectrum:spectral_shard",
+      "required": false
+    }
+  ]
+}

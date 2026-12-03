@@ -3,12 +3,6 @@
   "entity": "this",
   "predicate": {
     "type": "minecraft:item",
-    "components": {
-      "minecraft:custom_data": {
-        "dnl.sinkhole": 1,
-        "dnl.slimecore": 1,
-        "dnl.healthdown": 1
-      }
-    }
+    "nbt": "{Item:{components:{\"minecraft:custom_data\":{\"dnl.sinkhole\":1b,\"dnl.slimecore\":1b,\"dnl.healthdown\":1b}}}}"
   }
 }

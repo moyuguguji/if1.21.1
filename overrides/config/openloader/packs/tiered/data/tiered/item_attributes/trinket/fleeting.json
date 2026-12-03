@@ -1,0 +1,22 @@
+{
+  "id": "tiered:fleeting",
+  "verifiers": [
+    {
+      "tag": "tiered:curios"
+    }
+  ],
+  "weight": 55,
+  "style": {
+    "color": "green"
+  },
+  "attributes": [
+    {
+      "type": "minecraft:generic.movement_speed",
+      "modifier": {
+        "id": "tiered:fleeting_generic_movement_speed",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": 0.02
+      }
+    }
+  ]
+}

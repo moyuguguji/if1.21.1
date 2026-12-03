@@ -1,0 +1,22 @@
+{
+  "id": "tiered:guarding",
+  "verifiers": [
+    {
+      "tag": "tiered:curios"
+    }
+  ],
+  "weight": 55,
+  "style": {
+    "color": "green"
+  },
+  "attributes": [
+    {
+      "type": "minecraft:generic.armor",
+      "modifier": {
+        "id": "tiered:guarding_generic_armor",
+        "operation": "ADD_VALUE",
+        "amount": 2
+      }
+    }
+  ]
+}

@@ -1,17 +1,20 @@
 {
-    "criteria": {
-        "requirement": {
-            "trigger": "minecraft:item_used_on_block",
-            "conditions": {
-                "location": {
-                    "block": {
-                        "blocks": [
-                            "minecraft:chest"
-                        ],
-                        "nbt": "{Lock:\"Spawner Chest§r\"}"
-                    }
-                }
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "minecraft:chest",
+                "nbt": "{Lock:\"Spawner Chest§r\"}"
+              }
             }
-        }
+          }
+        ]
+      }
     }
+  }
 }

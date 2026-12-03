@@ -24,10 +24,8 @@
             "items": [
               "minecraft:iron_ingot"
             ],
-            "components": {
-              "minecraft:custom_data": {
-                "dnl.knightly_sword_fragment": 1
-              }
+            "predicates": {
+              "minecraft:custom_data": "{\"dnl.knightly_sword_fragment\":1}"
             }
           }
         ]

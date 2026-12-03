@@ -21,7 +21,7 @@
             },
             {
               "function": "minecraft:set_custom_data",
-              "tag": "{dnl.item:1b,dnl.knightly_sword_fragment:1b,dnl.unconvertable:1b}"
+              "tag": "{dnl.item:1b,dnl.knightly_sword_fragment:1b,dnl.unconvertable:1b,dnl:{name:\"knightly_sword_fragment\",item:1,id:8003}}"
             }
           ]
         }

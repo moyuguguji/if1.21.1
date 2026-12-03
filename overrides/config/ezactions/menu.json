@@ -93,7 +93,7 @@
     "icon": "waystones:waystone",
     "action": {
       "type": "KEY",
-      "name": "gui.xaero_new_waypoint",
+      "name": "key.diorama.new_waypoint",
       "toggle": false,
       "mode": "AUTO"
     }
@@ -332,6 +332,28 @@
     "action": {
       "type": "KEY",
       "name": "key.twilightforest.item_display_map_cycle",
+      "toggle": false,
+      "mode": "AUTO"
+    }
+  },
+  {
+    "id": "key_1a23b57bbf3",
+    "title": "切换钩爪发射模式",
+    "icon": "hookshot:white_hookshot",
+    "action": {
+      "type": "KEY",
+      "name": "key.hookshot.toggle_mode",
+      "toggle": false,
+      "mode": "AUTO"
+    }
+  },
+  {
+    "id": "key_1a23b583846",
+    "title": "打开时间树",
+    "icon": "minecraft:clock",
+    "action": {
+      "type": "KEY",
+      "name": "key.rewind.tree",
       "toggle": false,
       "mode": "AUTO"
     }

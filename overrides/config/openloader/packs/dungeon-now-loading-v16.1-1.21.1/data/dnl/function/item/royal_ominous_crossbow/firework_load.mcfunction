@@ -1,0 +1,1 @@
+data merge entity @s {LifeTime:10,FireworksItem:{id:"minecraft:firework_rocket",count:1,components:{"minecraft:fireworks":{explosions:[{shape:"burst",colors:[I;9946289],fade_colors:[I;4754055],has_trail:true,has_twinkle:true},{shape:"burst",colors:[I;9946289],fade_colors:[I;4754055],has_trail:true,has_twinkle:true},{shape:"burst"},{shape:"burst"}]}}}}

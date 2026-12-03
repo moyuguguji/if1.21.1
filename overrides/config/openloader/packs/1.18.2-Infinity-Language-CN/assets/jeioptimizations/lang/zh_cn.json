@@ -1,0 +1,8 @@
+{
+  "jeioptimizations.toast.title": "JEI 正在加载",
+  "jeioptimizations.toast.recipes": "配方 %s%%",
+  "jeioptimizations.toast.search": "搜索索引 %s%%",
+  "jeioptimizations.finishing.title": "正在完成 JEI 加载…",
+  "jeioptimizations.finishing.progress": "%s%%",
+  "jeioptimizations.finishing.hint": "按 Esc 继续游玩，JEI 将在后台完成加载"
+}

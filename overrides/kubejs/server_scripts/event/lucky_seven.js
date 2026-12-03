@@ -4,9 +4,8 @@
 //   幸运 0~6 → 7% | 7~13 → 14% | 14~20 → 21% | ...
 // 饰品注册见 startup_scripts/register/lucky_seven.js
 
-// ======================== 常量（与 startup_scripts 保持一致） ========================
+// ======================== 常量（持久化键见 util/constdef.js） ========================
 
-let PDK_LUCKY_HITS = 'kubejs:lucky_seven_hits'
 let LUCKY_HITS_REQUIRED = 7
 let LUCKY_DAMAGE_MIN = 0.77
 let LUCKY_DAMAGE_MAX = 7.77
@@ -34,13 +33,13 @@ EntityEvents.beforeHurt(event => {
     if (entity === player) return
     if (!player.isCuriosEquipped('kubejs:lucky_seven')) return
 
-    let hits = player.persistentData.getInt(PDK_LUCKY_HITS) + 1
+    let hits = player.persistentData.getInt(PD_KEY_LUCKY_HITS) + 1
     if (hits < LUCKY_HITS_REQUIRED) {
-        player.persistentData.putInt(PDK_LUCKY_HITS, hits)
+        player.persistentData.putInt(PD_KEY_LUCKY_HITS, hits)
         return
     }
     // 第 7 次攻击: 判定概率, 无论是否触发都重新计数
-    player.persistentData.putInt(PDK_LUCKY_HITS, 0)
+    player.persistentData.putInt(PD_KEY_LUCKY_HITS, 0)
 
     let chance = luckySevenChance(player)
     if (Math.random() * 100 >= chance) return  // 未触发

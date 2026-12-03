@@ -4,31 +4,23 @@
   "predicate": {
     "equipment": {
       "head": {
-        "components": {
-          "minecraft:custom_data": {
-            "dnl.item": 1
-          }
+        "predicates": {
+          "minecraft:custom_data": "{\"dnl.item\":1}"
         }
       },
       "chest": {
-        "components": {
-          "minecraft:custom_data": {
-            "dnl.item": 1
-          }
+        "predicates": {
+          "minecraft:custom_data": "{\"dnl.item\":1}"
         }
       },
       "legs": {
-        "components": {
-          "minecraft:custom_data": {
-            "dnl.item": 1
-          }
+        "predicates": {
+          "minecraft:custom_data": "{\"dnl.item\":1}"
         }
       },
       "feet": {
-        "components": {
-          "minecraft:custom_data": {
-            "dnl.item": 1
-          }
+        "predicates": {
+          "minecraft:custom_data": "{\"dnl.item\":1}"
         }
       }
     }

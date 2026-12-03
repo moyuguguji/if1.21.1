@@ -1,0 +1,30 @@
+{
+  "id": "tiered:armored",
+  "verifiers": [
+    {
+      "tag": "tiered:curios"
+    }
+  ],
+  "weight": 50,
+  "style": {
+    "color": "light_purple"
+  },
+  "attributes": [
+    {
+      "type": "minecraft:generic.armor",
+      "modifier": {
+        "id": "tiered:armored_generic_armor",
+        "operation": "ADD_VALUE",
+        "amount": 3
+      }
+    },
+    {
+      "type": "minecraft:generic.armor_toughness",
+      "modifier": {
+        "id": "tiered:armored_generic_armor_toughness",
+        "operation": "ADD_VALUE",
+        "amount": 1
+      }
+    }
+  ]
+}

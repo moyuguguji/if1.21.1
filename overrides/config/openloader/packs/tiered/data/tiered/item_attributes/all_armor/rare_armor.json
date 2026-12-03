@@ -1,0 +1,100 @@
+{
+  "id": "tiered:rare_armor",
+  "verifiers": [
+    {
+      "tag": "c:armors"
+    }
+  ],
+  "weight": 150,
+  "style": {
+    "color": "blue"
+  },
+  "attributes": [
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "id": "tiered:rare_armor_generic_durable",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": 0.2
+      },
+      "optional_equipment_slots": [
+        "feet",
+        "legs",
+        "chest",
+        "head"
+      ]
+    },
+    {
+      "type": "minecraft:generic.armor",
+      "modifier": {
+        "id": "tiered:rare_armor_generic_armor",
+        "operation": "ADD_VALUE",
+        "amount": 2
+      },
+      "optional_equipment_slots": [
+        "feet",
+        "legs",
+        "chest",
+        "head"
+      ]
+    },
+    {
+      "type": "minecraft:generic.armor_toughness",
+      "modifier": {
+        "id": "tiered:rare_armor_generic_armor_toughness",
+        "operation": "ADD_VALUE",
+        "amount": 0.75
+      },
+      "optional_equipment_slots": [
+        "feet",
+        "legs",
+        "chest",
+        "head"
+      ]
+    },
+    {
+      "type": "artifacts:generic.invincibility_ticks",
+      "modifier": {
+        "id": "tiered:rare_armor_generic_invincibility_ticks",
+        "operation": "ADD_VALUE",
+        "amount": 2
+      },
+      "optional_equipment_slots": [
+        "feet"
+      ]
+    },
+    {
+      "type": "artifacts:generic.sprinting_speed",
+      "modifier": {
+        "id": "tiered:rare_armor_generic_sprinting_speed",
+        "operation": "ADD_MULTIPLIED_BASE",
+        "amount": 0.05
+      },
+      "optional_equipment_slots": [
+        "legs"
+      ]
+    },
+    {
+      "type": "additionalentityattributes:generic.magic_protection",
+      "modifier": {
+        "id": "tiered:rare_armor_generic_magic_protection",
+        "operation": "ADD_VALUE",
+        "amount": 2
+      },
+      "optional_equipment_slots": [
+        "chest"
+      ]
+    },
+    {
+      "type": "minecraft:generic.luck",
+      "modifier": {
+        "id": "tiered:rare_armor_generic_luck",
+        "operation": "ADD_VALUE",
+        "amount": 2
+      },
+      "optional_equipment_slots": [
+        "head"
+      ]
+    }
+  ]
+}

@@ -23,11 +23,8 @@
             "items": [
               "minecraft:diamond_sword"
             ],
-            "components": {
-              "minecraft:custom_data": {
-                "dnl.castle": 1,
-                "dnl.treasure": 1
-              }
+            "predicates": {
+              "minecraft:custom_data": "{\"dnl.castle\":1,\"dnl.treasure\":1}"
             }
           }
         ]
@@ -41,11 +38,8 @@
             "items": [
               "minecraft:bow"
             ],
-            "components": {
-              "minecraft:custom_data": {
-                "dnl.castle": 1,
-                "dnl.treasure": 1
-              }
+            "predicates": {
+              "minecraft:custom_data": "{\"dnl.castle\":1,\"dnl.treasure\":1}"
             }
           }
         ]
@@ -59,11 +53,8 @@
             "items": [
               "minecraft:diamond_helmet"
             ],
-            "components": {
-              "minecraft:custom_data": {
-                "dnl.castle": 1,
-                "dnl.treasure": 1
-              }
+            "predicates": {
+              "minecraft:custom_data": "{\"dnl.castle\":1,\"dnl.treasure\":1}"
             }
           }
         ]
@@ -77,11 +68,8 @@
             "items": [
               "minecraft:diamond_chestplate"
             ],
-            "components": {
-              "minecraft:custom_data": {
-                "dnl.castle": 1,
-                "dnl.treasure": 1
-              }
+            "predicates": {
+              "minecraft:custom_data": "{\"dnl.castle\":1,\"dnl.treasure\":1}"
             }
           }
         ]
@@ -95,11 +83,8 @@
             "items": [
               "minecraft:diamond_leggings"
             ],
-            "components": {
-              "minecraft:custom_data": {
-                "dnl.castle": 1,
-                "dnl.treasure": 1
-              }
+            "predicates": {
+              "minecraft:custom_data": "{\"dnl.castle\":1,\"dnl.treasure\":1}"
             }
           }
         ]
@@ -113,11 +98,8 @@
             "items": [
               "minecraft:diamond_boots"
             ],
-            "components": {
-              "minecraft:custom_data": {
-                "dnl.castle": 1,
-                "dnl.treasure": 1
-              }
+            "predicates": {
+              "minecraft:custom_data": "{\"dnl.castle\":1,\"dnl.treasure\":1}"
             }
           }
         ]

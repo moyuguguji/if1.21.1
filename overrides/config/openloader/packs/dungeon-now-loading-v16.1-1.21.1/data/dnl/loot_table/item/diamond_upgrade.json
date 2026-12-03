@@ -1,0 +1,56 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond",
+          "functions": [
+            {
+              "function": "minecraft:set_name",
+              "entity": "this",
+              "name": {
+                "translate": "Diamond Upgrade Template",
+                "color": "#FFAA00",
+                "italic": false
+              }
+            },
+            {
+              "function": "minecraft:set_lore",
+              "entity": "this",
+              "lore": [
+                {
+                  "translate": "Throw this item and an item that has",
+                  "color": "#555555",
+                  "italic": false
+                },
+                {
+                  "translate": "lower tier than diamond to upgrade",
+                  "color": "#555555",
+                  "italic": false
+                },
+                {
+                  "translate": "it to diamond tier.",
+                  "color": "#555555",
+                  "italic": false
+                }
+              ],
+              "mode": "append"
+            },
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:custom_model_data": 4044002
+              }
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{dnl:{name:\"diamond_upgrade\",item:1,id:4002}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

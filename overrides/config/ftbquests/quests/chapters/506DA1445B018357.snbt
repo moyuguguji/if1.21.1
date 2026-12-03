@@ -445,8 +445,11 @@
 				{
 					id: "58F8F33066C90433"
 					item: {
+						components: {
+							"ftbquests:missing_item": "fargo_soul:cosmic_crucible"
+						}
 						count: 1
-						id: "fargo_soul:cosmic_crucible"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}

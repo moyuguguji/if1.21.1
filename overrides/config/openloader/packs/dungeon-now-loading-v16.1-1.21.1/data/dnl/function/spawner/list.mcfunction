@@ -19,22 +19,17 @@ execute as @s[tag=dnl.hunters_grave] run function dnl:spawner/hunters_grave/list
 execute as @s[tag=dnl.deep_oasis] run function dnl:spawner/deep_oasis/list
 
 ### Cleric Hideout ###
-execute as @s[tag=dnl.cleric_hideout] run function dnl:spawner/cleric_hideout/list
 
 ### Railway Outpost ###
-execute as @s[tag=dnl.railway_outpost] run function dnl:spawner/railway_outpost/list
 
 ### Watcher Camp ###
-execute as @s[tag=dnl.watcher_camp] run function dnl:spawner/watcher_camp/list
 
 ### Crawler's Lair ###
 execute as @s[tag=dnl.crawlers_lair] run function dnl:spawner/crawlers_lair/list
 
 ### Gallery of Illusion ###
-execute as @s[tag=dnl.gallery_of_illusion] run function dnl:spawner/gallery_of_illusion/list
 
 ### Forgotten Field ###
-execute as @s[tag=dnl.forgotten_field_of_flanders] run function dnl:spawner/forgotten_field/list
 
 ### Temple of Tears ###
 # Guardian Ghast

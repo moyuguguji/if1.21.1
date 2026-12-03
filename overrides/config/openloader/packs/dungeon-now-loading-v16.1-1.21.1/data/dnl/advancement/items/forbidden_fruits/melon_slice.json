@@ -4,10 +4,8 @@
       "trigger": "minecraft:consume_item",
       "conditions": {
         "item": {
-          "components": {
-            "minecraft:custom_data": {
-              "dnl.forbidden_melon_slice": 1
-            }
+          "predicates": {
+            "minecraft:custom_data": "{\"dnl.forbidden_melon_slice\":1}"
           }
         }
       }

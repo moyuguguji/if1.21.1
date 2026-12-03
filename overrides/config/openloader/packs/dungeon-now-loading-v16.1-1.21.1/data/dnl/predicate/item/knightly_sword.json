@@ -1,0 +1,21 @@
+{
+  "condition": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "equipment": {
+      "mainhand": {
+        "items": [
+          "minecraft:iron_sword"
+        ],
+        "predicates": {
+          "minecraft:custom_data": "{\"dnl.knightly_sword\":1}"
+        }
+      },
+      "offhand": {
+        "items": [
+          "minecraft:shield"
+        ]
+      }
+    }
+  }
+}

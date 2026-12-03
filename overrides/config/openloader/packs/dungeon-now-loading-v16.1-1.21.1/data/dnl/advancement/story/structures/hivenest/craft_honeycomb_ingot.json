@@ -20,10 +20,8 @@
       "conditions": {
         "items": [
           {
-            "components": {
-              "minecraft:custom_data": {
-                "dnl.honeycomb_ingot": 1
-              }
+            "predicates": {
+              "minecraft:custom_data": "{\"dnl.honeycomb_ingot\":1}"
             }
           }
         ]

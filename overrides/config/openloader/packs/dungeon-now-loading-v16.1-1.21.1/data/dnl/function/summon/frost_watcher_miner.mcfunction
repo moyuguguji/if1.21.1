@@ -1,0 +1,1 @@
+summon skeleton ~ ~ ~ {Tags:["dnl.mob","dnl.frost_watcher_miner"],PersistenceRequired:1b,HandItems:[{id:"minecraft:iron_pickaxe",count:1},{}],HandDropChances:[0.0f,0.0f],ArmorItems:[{},{},{},{id:"minecraft:chainmail_helmet",count:1}],ArmorDropChances:[0.0f,0.0f,0.0f,0.0f]}

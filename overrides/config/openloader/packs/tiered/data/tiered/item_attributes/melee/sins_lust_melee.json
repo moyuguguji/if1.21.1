@@ -1,0 +1,36 @@
+{
+  "id": "tiered:sins_lust_melee",
+  "verifiers": [
+    {
+      "tag": "tiered:melee_weapons"
+    }
+  ],
+  "weight": 10,
+  "style": {
+    "color": "dark_red"
+  },
+  "attributes": [
+    {
+      "type": "minecraft:generic.attack_damage",
+      "modifier": {
+        "id": "tiered:sins_lust_melee_generic_attack_damage",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": 0.4
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "minecraft:generic.max_health",
+      "modifier": {
+        "id": "tiered:sins_lust_melee_generic_max_health",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": -0.25
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    }
+  ]
+}

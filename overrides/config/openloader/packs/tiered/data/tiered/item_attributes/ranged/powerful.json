@@ -1,0 +1,59 @@
+{
+  "id": "tiered:powerful",
+  "verifiers": [
+    {
+      "tag": "c:tools/bow"
+    },
+    {
+      "tag": "minecraft:enchantable/bow"
+    },
+    {
+      "tag": "c:tools/crossbow"
+    },
+    {
+      "tag": "minecraft:enchantable/crossbow"
+    },
+    {
+      "tag": "c:tools/ranged_weapon"
+    }
+  ],
+  "weight": 300,
+  "style": {
+    "color": "light_purple"
+  },
+  "attributes": [
+    {
+      "type": "tiered:generic.range_attack_damage",
+      "modifier": {
+        "id": "tiered:powerful_generic_range_attack_damage",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": 0.15
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "minecraft:generic.movement_speed",
+      "modifier": {
+        "id": "tiered:powerful_generic_movement_speed",
+        "operation": "ADD_MULTIPLIED_TOTAL",
+        "amount": -0.1
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    },
+    {
+      "type": "combatevolved:crit_chance",
+      "modifier": {
+        "id": "tiered:powerful_crit_chance",
+        "operation": "ADD_VALUE",
+        "amount": 0.1
+      },
+      "optional_equipment_slots": [
+        "mainhand"
+      ]
+    }
+  ]
+}

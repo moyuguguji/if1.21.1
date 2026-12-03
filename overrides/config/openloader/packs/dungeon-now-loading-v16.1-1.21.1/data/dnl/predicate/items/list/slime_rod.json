@@ -4,10 +4,8 @@
   "predicate": {
     "equipment": {
       "mainhand": {
-        "components": {
-          "minecraft:custom_data": {
-            "dnl.slime_rod": 1
-          }
+        "predicates": {
+          "minecraft:custom_data": "{\"dnl.slime_rod\":1}"
         }
       },
       "offhand": {

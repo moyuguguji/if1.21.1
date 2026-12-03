@@ -1,0 +1,22 @@
+{
+  "id": "tiered:precise",
+  "verifiers": [
+    {
+      "tag": "tiered:curios"
+    }
+  ],
+  "weight": 55,
+  "style": {
+    "color": "green"
+  },
+  "attributes": [
+    {
+      "type": "combatevolved:crit_chance",
+      "modifier": {
+        "id": "tiered:precise_crit_chance",
+        "operation": "ADD_VALUE",
+        "amount": 0.02
+      }
+    }
+  ]
+}
