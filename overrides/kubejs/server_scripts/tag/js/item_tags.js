@@ -13,6 +13,8 @@ ServerEvents.tags('item', event => {
     event.add('artifacts:artifacts', 'kubejs:lucky_seven')
     event.removeAll('twilightforest:portal/activator')
 	event.add('twilightforest:portal/activator', ['kubejs:dusk_bell'])
+    event.add('limbus_combat:slash',['summoner:terraprism'])
+    event.add('limbus_combat:pierce',['summoner:terraprism'])
     // 多个物品同时加 tag: event.add(tag, [物品1, 物品2, ...])
     // event.add('curios:charm', ['kubejs:lucky_seven', 'kubejs:beeper'])
 

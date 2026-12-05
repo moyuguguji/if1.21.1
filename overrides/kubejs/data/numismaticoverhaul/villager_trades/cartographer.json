@@ -1,0 +1,1323 @@
+{
+  "profession": "cartographer",
+  "trades": {
+    "novice": [
+      {
+        "type": "numismaticoverhaul:sell_stack",
+        "price": 500,
+        "sell": {
+          "item": "map",
+          "count": 1
+        },
+        "max_uses": 999,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 800,
+        "structure": "juztsys_structure:plains_watchtower",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 800,
+        "structure": "juztsys_structure:stony_watchtower",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 800,
+        "structure": "juztsys_structure:taiga_watchtower",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 900,
+        "structure": "juztsys_structure:small_villager_boat",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 900,
+        "structure": "nova_structures:mangrove_witch_hut",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1000,
+        "structure": "graveyard:altar",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1000,
+        "structure": "graveyard:small_savanna_grave",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1000,
+        "structure": "juztsys_structure:hot_air_ballon_blue",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1000,
+        "structure": "juztsys_structure:hot_air_ballon_red",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1000,
+        "structure": "nova_structures:remnant_medium_remnant",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1000,
+        "structure": "nova_structures:remnant_medium_remnant_2",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1200,
+        "structure": "dnl:plains_pillager_camp",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1200,
+        "structure": "graveyard:small_desert_grave",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1200,
+        "structure": "graveyard:small_mountain_grave",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1200,
+        "structure": "juztsys_structure:wandering_trader_camp",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1200,
+        "structure": "minecraft:igloo",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1200,
+        "structure": "minecraft:village_plains",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1200,
+        "structure": "minecraft:village_snowy",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1200,
+        "structure": "nova_structures:illager_camp",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1200,
+        "structure": "nova_structures:remnant_big_remnant_2",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1200,
+        "structure": "nova_structures:remnant_big_remnant_3",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1200,
+        "structure": "nova_structures:tavern_acacia",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1200,
+        "structure": "nova_structures:tavern_birch",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1200,
+        "structure": "nova_structures:tavern_cherry",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1200,
+        "structure": "nova_structures:tavern_desert",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1200,
+        "structure": "nova_structures:tavern_jungle",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1200,
+        "structure": "nova_structures:tavern_mangrove",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1200,
+        "structure": "nova_structures:tavern_oak",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1200,
+        "structure": "nova_structures:tavern_snowy",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1200,
+        "structure": "nova_structures:tavern_spruce",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1200,
+        "structure": "nova_structures:tavern_swamp",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1400,
+        "structure": "minecraft:village_savanna",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1400,
+        "structure": "minecraft:village_taiga",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1500,
+        "structure": "dnl:deep_oasis",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1500,
+        "structure": "graveyard:small_grave",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1500,
+        "structure": "minecraft:village_desert",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1500,
+        "structure": "nova_structures:firewatch_tower_birch",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1500,
+        "structure": "nova_structures:firewatch_tower_cherry",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1500,
+        "structure": "nova_structures:firewatch_tower_dark_oak",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1500,
+        "structure": "nova_structures:firewatch_tower_forest",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1500,
+        "structure": "nova_structures:firewatch_tower_jungle",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1500,
+        "structure": "nova_structures:firewatch_tower_mangrove",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1500,
+        "structure": "nova_structures:firewatch_tower_savanna",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1500,
+        "structure": "nova_structures:firewatch_tower_swamp",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1500,
+        "structure": "nova_structures:firewatch_tower_taiga",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1500,
+        "structure": "nova_structures:remnant_classic_village",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1500,
+        "structure": "nova_structures:village_birch",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1500,
+        "structure": "nova_structures:village_jungle",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1500,
+        "structure": "nova_structures:village_swamp",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1500,
+        "structure": "spectrum:pedestal_ruins_deepslate",
+        "max_uses": 1,
+        "villager_experience": 100
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 1500,
+        "structure": "spectrum:pedestal_ruins_stone",
+        "max_uses": 1,
+        "villager_experience": 100
+      }
+    ],
+    "apprentice": [
+      {
+        "type": "numismaticoverhaul:buy_stack",
+        "price": 50,
+        "buy": {
+          "item": "glass_pane",
+          "count": 12
+        },
+        "max_uses": 16
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2000,
+        "structure": "graveyard:small_desert_graveyard",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2000,
+        "structure": "juztsys_structure:witch_tower",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2000,
+        "structure": "minecraft:ocean_ruin_cold",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2000,
+        "structure": "minecraft:ocean_ruin_warm",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2200,
+        "structure": "abridged:bridge",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2200,
+        "structure": "graveyard:giant_mushroom",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2200,
+        "structure": "graveyard:memorial_tree",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2200,
+        "structure": "graveyard:mushroom_grave",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2200,
+        "structure": "graveyard:overrun_plains_village",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2200,
+        "structure": "graveyard:overrun_snowy_village",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2200,
+        "structure": "juztsys_structure:giant_beehive",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2200,
+        "structure": "juztsys_structure:graveyard",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2200,
+        "structure": "juztsys_structure:living_tree",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2200,
+        "structure": "nova_structures:remnant_graveyard",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2200,
+        "structure": "nova_structures:remnant_zombie_horse_ranch",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2200,
+        "structure": "nova_structures:tavern_dark_oak",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2400,
+        "structure": "nova_structures:remnant_frog_ranch",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2400,
+        "structure": "nova_structures:remnant_miner_hut",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2400,
+        "structure": "nova_structures:remnant_school_remnant",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2500,
+        "structure": "dnl:forgotten_field",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2500,
+        "structure": "ecologics:desert_ruin",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2500,
+        "structure": "graveyard:overrun_savanna_village",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2500,
+        "structure": "graveyard:overrun_taiga_village",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2500,
+        "structure": "juztsys_structure:exposed_dungeon_plains_1",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2500,
+        "structure": "juztsys_structure:exposed_dungeon_plains_2",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2500,
+        "structure": "minecraft:pillager_outpost",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2500,
+        "structure": "minecraft:ruined_portal",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2500,
+        "structure": "minecraft:ruined_portal_desert",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2500,
+        "structure": "minecraft:ruined_portal_jungle",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2500,
+        "structure": "minecraft:ruined_portal_mountain",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2500,
+        "structure": "minecraft:ruined_portal_ocean",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2500,
+        "structure": "minecraft:ruined_portal_swamp",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2500,
+        "structure": "minecraft:shipwreck",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2500,
+        "structure": "minecraft:shipwreck_beached",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2500,
+        "structure": "mowziesmobs:umvuthana_grove",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2500,
+        "structure": "nova_structures:wild_ruin",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2600,
+        "structure": "nova_structures:remnant_ruin_farmer",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2800,
+        "structure": "dnl:railway_outpost",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2800,
+        "structure": "graveyard:ruins",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2800,
+        "structure": "hopo:mineshaft/acacia_mineshaft",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2800,
+        "structure": "hopo:mineshaft/bamboo_mineshaft",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2800,
+        "structure": "hopo:mineshaft/birch_mineshaft",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2800,
+        "structure": "hopo:mineshaft/cherry_mineshaft",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2800,
+        "structure": "hopo:mineshaft/dark_oak_mineshaft",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2800,
+        "structure": "hopo:mineshaft/jungle_mineshaft",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2800,
+        "structure": "hopo:mineshaft/mangrove_mineshaft",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2800,
+        "structure": "hopo:mineshaft/mud_mineshaft",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2800,
+        "structure": "hopo:mineshaft/oak_mineshaft",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2800,
+        "structure": "hopo:mineshaft/spruce_mineshaft",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2800,
+        "structure": "juztsys_structure:exposed_dungeon_desert_1",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2800,
+        "structure": "minecraft:mineshaft",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2800,
+        "structure": "nova_structures:remnant_forest_smith",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 2800,
+        "structure": "nova_structures:undead_crypt",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3000,
+        "structure": "dnl:plains_pillager_camp_boss",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3000,
+        "structure": "dnl:sinkhole",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3000,
+        "structure": "graveyard:overrun_desert_village",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3000,
+        "structure": "hopo:mineshaft/stone_mineshaft",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3000,
+        "structure": "juztsys_structure:illager_campsite",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3000,
+        "structure": "juztsys_structure:illusioner_tower",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3000,
+        "structure": "minecraft:mineshaft_mesa",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3000,
+        "structure": "minecraft:trail_ruins",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3000,
+        "structure": "nova_structures:remnant_birch_graveyard",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3000,
+        "structure": "nova_structures:remnant_ruin_smith",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3000,
+        "structure": "nova_structures:remnant_sawmill",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3000,
+        "structure": "nova_structures:ruin_town",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3200,
+        "structure": "betterjungletemples:jungle_temple",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3200,
+        "structure": "graveyard:dead_tree",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3200,
+        "structure": "hopo:mineshaft/biomes/dripstone_mineshaft",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3200,
+        "structure": "hopo:mineshaft/biomes/lush_mineshaft",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3200,
+        "structure": "minecraft:desert_pyramid",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3200,
+        "structure": "nova_structures:deepslate_camp",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3200,
+        "structure": "nova_structures:remnant_big_remnant",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3200,
+        "structure": "nova_structures:remnant_bunny_base",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3200,
+        "structure": "nova_structures:remnant_desert_remnant",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3200,
+        "structure": "the_ancients:dripstone_town",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3200,
+        "structure": "the_ancients:lush_town",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3500,
+        "structure": "graveyard:small_graveyard",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3500,
+        "structure": "hopo:mineshaft/deepslate_mineshaft",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3500,
+        "structure": "juztsys_structure:mangrove_temple",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3500,
+        "structure": "minecraft:buried_treasure",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3500,
+        "structure": "mowziesmobs:monastery",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3500,
+        "structure": "nova_structures:remnant_taiga_castle",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3500,
+        "structure": "nova_structures:shrine_combat_tier_1",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3500,
+        "structure": "nova_structures:stray_fort",
+        "max_uses": 1,
+        "villager_experience": 200
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 3500,
+        "structure": "nova_structures:underground_house",
+        "max_uses": 1,
+        "villager_experience": 200
+      }
+    ],
+    "journeyman": [
+      {
+        "type": "numismaticoverhaul:buy_stack",
+        "price": 500,
+        "buy": {
+          "item": "compass",
+          "count": 1
+        }
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 5500,
+        "structure": "cataclysm:abandoned_spire",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 5500,
+        "structure": "cataclysm:abandoned_temple",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 5500,
+        "structure": "dnl:cleric_hideout",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 6000,
+        "structure": "cataclysm:abandoned_village",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 6000,
+        "structure": "cataclysm:amethyst_nest",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 6000,
+        "structure": "graveyard:medium_graveyard",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 6000,
+        "structure": "nova_structures:shrine_combat_tier_2",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 6500,
+        "structure": "cataclysm:desert_site",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 6500,
+        "structure": "dnl:temple_of_tears",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 6500,
+        "structure": "graveyard:haunted_house",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 7000,
+        "structure": "cataclysm:desert_temple",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 7000,
+        "structure": "dnl:plains_castle",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 7000,
+        "structure": "nova_structures:conduit_ruin",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 7500,
+        "structure": "cataclysm:desert_occupied_village",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 7500,
+        "structure": "dnl:crawlers_lair",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 7500,
+        "structure": "dnl:hivenest",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 7500,
+        "structure": "graveyard:crypt",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 7500,
+        "structure": "nova_structures:bunker",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 7500,
+        "structure": "nova_structures:desert_ruins",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 7500,
+        "structure": "nova_structures:jungle_ruins",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 8000,
+        "structure": "minecraft:stronghold",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 8000,
+        "structure": "nova_structures:badlands_miner_outpost",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 8000,
+        "structure": "spectrum:preservation_ruins",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 8500,
+        "structure": "dnl:watcher_camp",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 8500,
+        "structure": "graveyard:large_graveyard",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 8500,
+        "structure": "juztsys_structure:illager_fortress",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 8500,
+        "structure": "nova_structures:witch_villa",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 9000,
+        "structure": "nova_structures:creeping_crypt",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 9000,
+        "structure": "nova_structures:illager_hideout",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 9500,
+        "structure": "nova_structures:shrine_combat_tier_3",
+        "max_uses": 1,
+        "villager_experience": 300
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 10000,
+        "structure": "minecraft:mansion",
+        "max_uses": 1,
+        "villager_experience": 300
+      }
+    ],
+    "expert": [
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 14000,
+        "structure": "dnl:hivenest_boss",
+        "max_uses": 1,
+        "villager_experience": 400
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 14000,
+        "structure": "envelope:collapsed_mail_hub",
+        "max_uses": 1,
+        "villager_experience": 400
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 14000,
+        "structure": "the_ancients:deepslate_town",
+        "max_uses": 1,
+        "villager_experience": 400
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 15000,
+        "structure": "dnl:olympus",
+        "max_uses": 1,
+        "villager_experience": 400
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 15000,
+        "structure": "dungeoncrawl:dungeon",
+        "max_uses": 1,
+        "villager_experience": 400
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 15000,
+        "structure": "nova_structures:shrine_combat_tier_4",
+        "max_uses": 1,
+        "villager_experience": 400
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 15000,
+        "structure": "nova_structures:toxic_lair",
+        "max_uses": 1,
+        "villager_experience": 400
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 16000,
+        "structure": "minecraft:trial_chambers",
+        "max_uses": 1,
+        "villager_experience": 400
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 16000,
+        "structure": "nova_structures:illager_manor",
+        "max_uses": 1,
+        "villager_experience": 400
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 16000,
+        "structure": "nova_structures:lone_citadel",
+        "max_uses": 1,
+        "villager_experience": 400
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 18000,
+        "structure": "dungeonnowloading:temple_of_duality",
+        "max_uses": 1,
+        "villager_experience": 400
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 18000,
+        "structure": "minecraft:ancient_city",
+        "max_uses": 1,
+        "villager_experience": 400
+      }
+    ],
+    "master": [
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 25000,
+        "structure": "nova_structures:shrine_combat_tier_5",
+        "max_uses": 1,
+        "villager_experience": 400
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 26000,
+        "structure": "dungeonnowloading:labyrinth",
+        "max_uses": 1,
+        "villager_experience": 400
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 28000,
+        "structure": "nova_structures:trident_trial_monument",
+        "max_uses": 1,
+        "villager_experience": 400
+      },
+      {
+        "type": "numismaticoverhaul:sell_map",
+        "price": 38000,
+        "structure": "dnl:gallery_of_illusion",
+        "max_uses": 1,
+        "villager_experience": 400
+      }
+    ]
+  }
+}
