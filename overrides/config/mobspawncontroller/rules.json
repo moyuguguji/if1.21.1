@@ -1,4 +1,22 @@
 {
+  "mowziesmobs:elokosa_howler": {
+    "NATURAL": false,
+    "CHUNK_GENERATION": false,
+    "SPAWNER": false,
+    "STRUCTURE": false,
+    "BREEDING": false,
+    "MOB_SUMMONED": false,
+    "JOCKEY": false,
+    "EVENT": false,
+    "CONVERSION": false,
+    "REINFORCEMENT": false,
+    "TRIGGERED": false,
+    "BUCKET": false,
+    "COMMAND": false,
+    "DISPENSER": false,
+    "PATROL": false,
+    "TRIAL_SPAWNER": false
+  },
   "distantfriends:friend": {
     "NATURAL": true,
     "CHUNK_GENERATION": true,
@@ -17,8 +35,8 @@
     "DISPENSER": true,
     "PATROL": true,
     "TRIAL_SPAWNER": true,
-    "spawn_restrictions": {
-      "chance": 0.5,
+    "vanilla_spawn": {
+      "chance": 0.1,
       "min_player_distance": 16.0,
       "max_player_distance": 64.0,
       "max_nearby": 5,

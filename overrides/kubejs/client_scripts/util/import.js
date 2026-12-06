@@ -31,3 +31,14 @@ const $ParticleTypes = Java.loadClass('net.minecraft.core.particles.ParticleType
 //   KeyUtils:    getKeyByDesc(desc) / isKeyPressedOfDesc(desc) / isKeyDisabled(desc)
 const SKP$PromptUtils = Java.loadClass("com.mafuyu404.smartkeyprompts.util.PromptUtils")
 const SKP$KeyUtils = Java.loadClass("com.mafuyu404.smartkeyprompts.util.KeyUtils")
+const SKP$KeyRenderer = Java.loadClass("com.mafuyu404.smartkeyprompts.init.KeyRenderer")
+const SKP$Config = Java.loadClass("com.mafuyu404.smartkeyprompts.Config")
+
+// 鞘翅飞行能力判定(兼容原版鞘翅 / ElytraSlot / Icarus 翅膀 / 灾变炎魔鞘翅胸甲等)
+const $CaelusApi = Java.loadClass("com.illusivesoulworks.caelus.api.CaelusApi")
+const $ElytraItem = Java.loadClass("net.minecraft.world.item.ElytraItem")
+
+// EMI Patternizer 样板编码界面判定与顶层渲染事件(避免被 EMI 按钮栏遮挡)
+const $EmiPatternizerApi = Java.loadClass("io.github.linkfgfgui.emi_patternizer.intergrated.Api")
+const $ScreenRenderPost = Java.loadClass("net.neoforged.neoforge.client.event.ScreenEvent$Render$Post")
+const $EventPriority = Java.loadClass("net.neoforged.bus.api.EventPriority")

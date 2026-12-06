@@ -44,6 +44,28 @@
     }
   },
   {
+    "id": "key_1a2495c14a9",
+    "title": "开启/关闭自动爬坡",
+    "icon": "minecraft:golden_boots",
+    "action": {
+      "type": "KEY",
+      "name": "key.accessiblestep.mode",
+      "toggle": false,
+      "mode": "AUTO"
+    }
+  },
+  {
+    "id": "key_1a23b583846",
+    "title": "打开时间树",
+    "icon": "minecraft:clock",
+    "action": {
+      "type": "KEY",
+      "name": "key.rewind.tree",
+      "toggle": false,
+      "mode": "AUTO"
+    }
+  },
+  {
     "id": "key_19d285a3c06",
     "title": "打开无限合成终端",
     "icon": "refinedstorage:wireless_grid",
@@ -348,12 +370,12 @@
     }
   },
   {
-    "id": "key_1a23b583846",
-    "title": "打开时间树",
-    "icon": "minecraft:clock",
+    "id": "key_1a24959c25e",
+    "title": "切换副手攻击模式",
+    "icon": "minecraft:golden_sword",
     "action": {
       "type": "KEY",
-      "name": "key.rewind.tree",
+      "name": "key.combatevolved.toggleOffhandAttack",
       "toggle": false,
       "mode": "AUTO"
     }

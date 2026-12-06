@@ -41,10 +41,8 @@ let EZ_SOUL_ITEMS = {
 // 饰品与装备轮盘涉及的物品(饰品/护甲/护目镜):id -> true
 let EZ_GEAR_ITEMS = {
     'artifacts:golden_hook': true,
-    'cataclysm:ignitium_helmet': true,
-    'cataclysm:ignitium_elytra_chestplate': true,
-    'cataclysm:ignitium_leggings': true,
-    'cataclysm:ignitium_boots': true,
+    'cataclysm:cursium_helmet': true,
+    'cataclysm:bloom_stone_pauldrons': true,
     'artifacts:charm_of_sinking': true,
     'artifacts:night_vision_goggles': true,
     'artifacts:universal_attractor': true,

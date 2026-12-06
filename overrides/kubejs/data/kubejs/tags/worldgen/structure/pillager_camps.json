@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "nova_structures:illager_camp",
+    "dnl:plains_pillager_camp",
+    "dnl:plains_pillager_camp_boss",
+    "juztsys_structure:illager_campsite"
+  ]
+}

@@ -24,17 +24,3 @@ const $GetEnchantmentLevelEvent = Java.loadClass('net.neoforged.neoforge.event.e
 // Rewind 模组 API
 const $RewindApi = Java.loadClass('cc.sighs.rewind.api.RewindApi')
 
-// 村民交易 & Numismatic Overhaul 货币转换
-const $JavaArray = Java.loadClass('java.lang.reflect.Array')
-const $Optional = Java.loadClass('java.util.Optional')
-const $Items = Java.loadClass('net.minecraft.world.item.Items')
-const $AbstractVillager = Java.loadClass('net.minecraft.world.entity.npc.AbstractVillager')
-const $Villager = Java.loadClass('net.minecraft.world.entity.npc.Villager')
-const $VillagerProfession = Java.loadClass('net.minecraft.world.entity.npc.VillagerProfession')
-const $VillagerTrades = Java.loadClass('net.minecraft.world.entity.npc.VillagerTrades')
-const $ItemListing = Java.loadClass('net.minecraft.world.entity.npc.VillagerTrades$ItemListing')
-const $MerchantOffer = Java.loadClass('net.minecraft.world.item.trading.MerchantOffer')
-const $CurrencyHelper = Java.loadClass('notsosig.numismaticoverhaul.currency.CurrencyHelper')
-const $CurrencyItem = Java.loadClass('notsosig.numismaticoverhaul.item.CurrencyItem')
-const $RemappingTradeWrapper = Java.loadClass('notsosig.numismaticoverhaul.villagers.data.RemappingTradeWrapper')
-const $NumOTrade = Java.loadClass('notsosig.numismaticoverhaul.villagers.json.adapters.NumOTrade')
